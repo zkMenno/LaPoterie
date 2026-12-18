@@ -1,0 +1,794 @@
+{
+  "id": 11,
+  "name": "House 11 (Tim & Chloe)",
+  "address": "House 11",
+  "parcels": [
+    "plot 11A",
+    "plot 11B"
+  ],
+  "habitableAreaM2": 187.42,
+  "annexAreaM2": 160.56,
+  "estimatedElevations": true,
+  "estimatedNote": "Estimated window heights, roof ridge, and slab elevation — awaiting architect facade & topo drawings.",
+  "placement": {
+    "x": -15.64,
+    "z": -40.37,
+    "yOffsetAboveTerrain": 0.35,
+    "rotationDeg": -86.7
+  },
+  "techOverlay": {
+    "width": 42.01,
+    "depth": 29.7,
+    "offsetX": 4.67,
+    "offsetZ": 0.76,
+    "rotationDeg": 0
+  },
+  "dimensions": {
+    "totalWidth": 23.68,
+    "totalDepth": 15.98,
+    "bodyWidth": 20.68,
+    "bodyDepth": 9.28,
+    "bodyOffsetX": 0,
+    "bodyOffsetZ": -0.25,
+    "wallHeight": 2.8,
+    "roofPitch": 0.33,
+    "wallThickness": 0.34,
+    "intWallThickness": 0.1
+  },
+  "materials": {
+    "extMain": "#e6dcc9",
+    "intWall": "#f1ece1",
+    "floor": "#d8ccb8",
+    "terraceDeck": "#cfc6b8",
+    "roof": "#b8623d",
+    "joinery": "#f2f0eb",
+    "frontDoor": "#7b1c24"
+  },
+  "rooms": [
+    {
+      "id": "salon",
+      "name": "Salon",
+      "areaM2": 37.24,
+      "bounds": [
+        -2.1,
+        -0.85,
+        5.5,
+        4.05
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "cuisine",
+      "name": "Cuisine",
+      "areaM2": 27.37,
+      "bounds": [
+        5.6,
+        -2.25,
+        10,
+        4.05
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "hall",
+      "name": "Hall",
+      "areaM2": 17.17,
+      "bounds": [
+        -10,
+        2.85,
+        -6.31,
+        6.15
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "coin-tele",
+      "name": "Coin télé",
+      "areaM2": 13.68,
+      "bounds": [
+        -6,
+        -0.85,
+        -2.2,
+        2.75
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "chambre-1",
+      "name": "Chambre 1",
+      "areaM2": 15.6,
+      "bounds": [
+        -10,
+        -1.25,
+        -6.1,
+        2.75
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "sde1",
+      "name": "Salle d'eau 1",
+      "areaM2": 9.6,
+      "bounds": [
+        -10,
+        -4.55,
+        -7,
+        -1.35
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige",
+        "walls": "wall-tile-porcelain-greige"
+      }
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "areaM2": 8.64,
+      "bounds": [
+        -6.9,
+        -4.55,
+        -4.4,
+        -0.95
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "chambre-2",
+      "name": "Chambre 2",
+      "areaM2": 12.92,
+      "bounds": [
+        -4.3,
+        -4.55,
+        -0.71,
+        -0.95
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "sde2",
+      "name": "Sde 2",
+      "areaM2": 5.02,
+      "bounds": [
+        -0.61,
+        -4.55,
+        0.8,
+        -0.95
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige",
+        "walls": "wall-tile-zellige-white"
+      }
+    },
+    {
+      "id": "sde3",
+      "name": "Sde 3",
+      "areaM2": 5.02,
+      "bounds": [
+        0.9,
+        -4.55,
+        2.31,
+        -0.95
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige",
+        "walls": "wall-tile-subway-white"
+      }
+    },
+    {
+      "id": "chambre-3",
+      "name": "Chambre 3",
+      "areaM2": 11.06,
+      "bounds": [
+        2.41,
+        -4.55,
+        5.5,
+        -0.95
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "buanderie",
+      "name": "Buanderie",
+      "areaM2": 9.68,
+      "bounds": [
+        5.6,
+        -4.55,
+        10,
+        -2.35
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "local-tech",
+      "name": "Local technique",
+      "areaM2": 6.6,
+      "bounds": [
+        5.6,
+        -6.15,
+        10,
+        -4.65
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "bureau",
+      "name": "Bureau",
+      "areaM2": 6,
+      "bounds": [
+        -5.2,
+        4.15,
+        -2.2,
+        6.15
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "wc",
+      "name": "WC",
+      "areaM2": 1.82,
+      "bounds": [
+        -6.21,
+        4.15,
+        -5.3,
+        6.15
+      ],
+      "defaultFinishes": {
+        "floor": "floor-porcelain-greige"
+      }
+    },
+    {
+      "id": "terrasse",
+      "name": "Terrasse couverte",
+      "areaM2": 160.56,
+      "bounds": [
+        -11.84,
+        -7.99,
+        11.84,
+        7.99
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "wall": "south",
+      "offset": -8.45,
+      "width": 0.6,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1
+        }
+      ],
+      "leavesEstimated": true
+    },
+    {
+      "wall": "south",
+      "offset": -5.75,
+      "width": 0.6,
+      "sill": 1.2,
+      "height": 0.95,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "south",
+      "offset": -3.69,
+      "width": 1,
+      "sill": 1.2,
+      "height": 0.95,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ],
+      "leavesEstimated": true
+    },
+    {
+      "wall": "south",
+      "offset": 1.7,
+      "width": 3,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "slider",
+      "slideMode": "pocket-both"
+    },
+    {
+      "wall": "south",
+      "offset": 6.45,
+      "width": 1.4,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "door"
+    },
+    {
+      "wall": "west",
+      "offset": 5,
+      "width": 1.8,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "entry",
+      "doorType": "front-tierce",
+      "hingeEnd": -1,
+      "swingSide": 1
+    },
+    {
+      "wall": "west",
+      "offset": 3.45,
+      "width": 0.6,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1
+        }
+      ],
+      "leavesEstimated": true
+    },
+    {
+      "wall": "west",
+      "offset": 0.75,
+      "width": 1.4,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "door"
+    },
+    {
+      "wall": "west",
+      "offset": -3.1,
+      "width": 0.6,
+      "sill": 1.2,
+      "height": 0.95,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "north",
+      "offset": -7.45,
+      "width": 0.6,
+      "sill": 1.2,
+      "height": 0.95,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "north",
+      "offset": -2.5,
+      "width": 1.4,
+      "sill": 0.8,
+      "height": 1.35,
+      "kind": "window",
+      "panes": 2,
+      "leaves": [
+        {
+          "hinge": -1
+        },
+        {
+          "hinge": 1,
+          "tilt": true
+        }
+      ],
+      "leavesEstimated": true
+    },
+    {
+      "wall": "north",
+      "offset": -0.15,
+      "width": 0.4,
+      "sill": 1.4,
+      "height": 0.75,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "north",
+      "offset": 2.02,
+      "width": 0.4,
+      "sill": 1.4,
+      "height": 0.75,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "north",
+      "offset": 3.97,
+      "width": 1.4,
+      "sill": 0.8,
+      "height": 1.35,
+      "kind": "window",
+      "panes": 2,
+      "leaves": [
+        {
+          "hinge": -1
+        },
+        {
+          "hinge": 1,
+          "tilt": true
+        }
+      ],
+      "leavesEstimated": true
+    },
+    {
+      "wall": "north",
+      "offset": 6.15,
+      "width": 0.9,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "entry",
+      "hingeEnd": -1,
+      "swingSide": 1
+    },
+    {
+      "wall": "east",
+      "offset": -3.45,
+      "width": 1,
+      "sill": 1.2,
+      "height": 0.95,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "east",
+      "offset": 1.85,
+      "width": 2.6,
+      "sill": 1.1,
+      "height": 1.05,
+      "kind": "window",
+      "panes": 1,
+      "leaves": [
+        {
+          "slide": 1
+        },
+        {
+          "slide": -1
+        }
+      ]
+    }
+  ],
+  "interiorWalls": [
+    {
+      "axis": "x",
+      "fixedCoord": -0.9,
+      "minC": -6.05,
+      "maxC": 5.55,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -1.16,
+          "width": 0.86,
+          "hingeEnd": 1,
+          "swingSide": -1
+        },
+        {
+          "offset": 2.87,
+          "width": 0.86,
+          "hingeEnd": -1,
+          "swingSide": -1
+        }
+      ]
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -1.3,
+      "minC": -10,
+      "maxC": -6.05,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -7.45,
+          "width": 0.86,
+          "hingeEnd": 1,
+          "swingSide": -1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -6.95,
+      "minC": -4.55,
+      "maxC": -1.3,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -1.8,
+          "width": 0.86,
+          "hingeEnd": 1,
+          "swingSide": 1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -4.35,
+      "minC": -4.55,
+      "maxC": -0.9,
+      "thickness": 0.1
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -0.66,
+      "minC": -4.55,
+      "maxC": -0.9,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -4.1,
+          "width": 0.84,
+          "doorType": "sliding",
+          "slideDir": 1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": 0.85,
+      "minC": -4.55,
+      "maxC": -0.9,
+      "thickness": 0.1
+    },
+    {
+      "axis": "z",
+      "fixedCoord": 2.36,
+      "minC": -4.55,
+      "maxC": -0.9,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -3.09,
+          "width": 0.84,
+          "doorType": "sliding",
+          "slideDir": 1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": 3.45,
+      "minC": -1.55,
+      "maxC": -0.9,
+      "thickness": 0.1
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -3.6,
+      "minC": -10,
+      "maxC": -9,
+      "thickness": 0.1
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -7.95,
+      "minC": -4.55,
+      "maxC": -3.58,
+      "thickness": 0.1
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -1.91,
+      "minC": 0.21,
+      "maxC": 0.85,
+      "thickness": 0.1
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -3.59,
+      "minC": 0.85,
+      "maxC": 1.5,
+      "thickness": 0.1
+    },
+    {
+      "axis": "z",
+      "fixedCoord": 5.55,
+      "minC": -4.55,
+      "maxC": 4.05,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": 1.59,
+          "width": 3,
+          "height": 2.65,
+          "isOpenArch": true,
+          "archTop": "segment",
+          "archRise": 0.3
+        }
+      ]
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -4.6,
+      "minC": 5.55,
+      "maxC": 10,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": 6.05,
+          "width": 0.84,
+          "hingeEnd": -1,
+          "swingSide": 1
+        }
+      ]
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -2.3,
+      "minC": 5.55,
+      "maxC": 10,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": 6.05,
+          "width": 0.84,
+          "hingeEnd": -1,
+          "swingSide": -1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": 6.75,
+      "minC": -2.3,
+      "maxC": -0.4,
+      "thickness": 0.1
+    },
+    {
+      "axis": "x",
+      "fixedCoord": -0.4,
+      "minC": 6.75,
+      "maxC": 10,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": 8.41,
+          "width": 1,
+          "height": 2.2,
+          "isOpenArch": true
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -6.05,
+      "minC": -1.3,
+      "maxC": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "axis": "x",
+      "fixedCoord": 2.8,
+      "minC": -10,
+      "maxC": -2.15,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -9.55,
+          "width": 0.84,
+          "hingeEnd": -1,
+          "swingSide": -1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -2.15,
+      "minC": 0.64,
+      "maxC": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -2.15,
+      "minC": 2.8,
+      "maxC": 4.1,
+      "thickness": 0.1,
+      "_note": "Round-top archway Salon -> corridor (Menno 16/12): the same opening as on the plan (1.20 m clear between the wall faces at z 2.85 and 4.05), semicircular top, apex 2.45 m.",
+      "doors": [
+        {
+          "offset": 3.45,
+          "width": 1.2,
+          "height": 2.45,
+          "isOpenArch": true,
+          "archTop": "round"
+        }
+      ]
+    },
+    {
+      "axis": "x",
+      "fixedCoord": 4.1,
+      "minC": -6.91,
+      "maxC": -2.2,
+      "thickness": 0.1,
+      "doors": [
+        {
+          "offset": -5.755,
+          "width": 0.83,
+          "hingeEnd": -1,
+          "swingSide": -1
+        },
+        {
+          "offset": -3.7,
+          "width": 0.84,
+          "doorType": "sliding",
+          "slideDir": -1
+        }
+      ]
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -6.26,
+      "minC": 4.1,
+      "maxC": 6.15,
+      "thickness": 0.1
+    },
+    {
+      "axis": "z",
+      "fixedCoord": -5.25,
+      "minC": 4.1,
+      "maxC": 6.15,
+      "thickness": 0.1
+    }
+  ]
+}

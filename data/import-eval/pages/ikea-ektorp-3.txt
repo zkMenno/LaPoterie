@@ -1,0 +1,179 @@
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.2","reviewCount":"20"},"brand":{"@type":"Brand","name":"IKEA"},"color":"blanc","depth":"88 cm","description":"EKTORP Structure canapé 3 places. Les coussins d'assise garnis de mousse haute résilience et de rembourrage de fibres polyester offrent un soutien confortable et retrouvent leur forme quand vous vous levez. IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com","height":"88 cm","image":[],"mpn":"201.850.31","name":"EKTORP Structure canapé 3 places","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"440","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/ektorp-structure-canape-3-places-20185031/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Joelle"},"datePublished":"2026-08-11","name":"Mort après 5 ans d’utilisation ","reviewBody":"Coussins affaissés , sangles assise détendues , pb de dos garantis … la qualité n’y est plus . Le tissus de la housse quant à lui est rugueux , plaids obligatoires . ","reviewRating":{"@type":"Rating","ratingValue":2}},{"@type":"Review","author":{"@type":"Person","name":"Laurence"},"datePublished":"2025-03-15","name":"Épouvantable ","reviewBody":"Un mal de dos épouvantable. Assise horrible et inconfortable. ","reviewRating":{"@type":"Rating","ratingValue":1}},{"@type":"Review","author":{"@type":"Person","name":"Herve"},"datePublished":"2022-02-22","name":"Très bien !!!","reviewBody":"Pas déçu la premiere fois , alors j'en ai repris deux , et toujours aussi bien dedans !!!","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Bruno"},"datePublished":"2022-02-17","name":"qualité en baisse","reviewBody":"Nous sommes fidèles acheteurs de ce canapé, mais nous trouvons que la qualité est en baisse. Quant à la livraison, le transporteur a refusé de reprendre le grand carton d'emballage","reviewRating":{"@type":"Rating","ratingValue":3}},{"@type":"Review","author":{"@type":"Person","name":"Salima"},"datePublished":"2022-02-07","name":"Canapé","reviewBody":"Lors de mon achat rien était vraiment apparent et une fois chez moi j’ai trouvé plusieurs défauts que j’ai signalé en vain ( tissu déchiré)","reviewRating":{"@type":"Rating","ratingValue":1}},{"@type":"Review","author":{"@type":"Person","name":"Marie"},"datePublished":"2022-01-01","name":"Canape bien moelleux. Housse facile","reviewBody":"Canape bien moelleux. Housse facile à installer donc facile à retirer pour l'entretien","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Marie"},"datePublished":"2021-07-25","name":"Rien de plus à dire,","reviewBody":"Rien de plus à dire, très bien","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Audrey"},"datePublished":"2021-06-25","name":"Le meilleur des canapés","reviewBody":"Assise ultra confort je recommande","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"France"},"datePublished":"2021-05-21","name":"Satisfaite !","reviewBody":"Satisfaite !","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Erwan"},"datePublished":"2021-05-09","name":"Très bon produit","reviewBody":"Très bon produit","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"J"},"datePublished":"2021-04-23","name":"Super confortable !","reviewBody":"J’ai attendu très longtemps pour faire l’acquisition de ce joli canapé... mon ancien salon enfin vendu, j’ai pu me l’offrir et ne regrette pas. Il est joli, adaptable dans tou
+EKTORP Structure canapé 3 places - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+0 images de EKTORP
+Visuel à venir
+EKTORP Structure canapé 3 places
+440 € Prix 440€
+Dont Éco-part de 17,03€
+Vérifier: 4.2 sur 5 étoiles. Nombre total d'avis: 20 (20)
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+EKTORP
+201.850.31
+Les coussins d'assise garnis de mousse haute résilience et de rembourrage de fibres polyester offrent un soutien confortable et retrouvent leur forme quand vous vous levez.
+Caractéristiques du produit
+10 Avantage IKEA Family : 10 ans de garantie dont 2 ans de garanties légales
+En savoir plus
+Matériaux et entretien
+Matériau
+Structure assise et dossier:
+contreplaqué, Mousse polyuréthane 20 kg/m3, Panneau de fibres de bois, Panneau de particules, bois
+Accoudoir:
+Mousse polyuréthane 20 kg/m3, Mousse polyuréthane 25 kg/m3, bois, Panneau de particules, Panneau de fibres de bois
+Coussin assise:
+100 % polyester - fibres creuses (100 % recyclé), Mousse polyuréthane à haute résilience (mousse froide) 35 kg/m3
+Coussin dossier:
+100 % polyester - fibres creuses (100 % recyclé)
+Toile blanche:
+100 % polypropylène
+Ferrure:
+polypropylène
+Entretien
+Doublure Nettoyer avec un plumeau ou passer délicatement l'aspirateur à l'aide de la brosse douce.
+Structure Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Montage et documents
+Notice de montage
+EKTORP Structure canapé 3 places 201.850.31
+Conseils et conseils d’entretien
+EKTORP Structure canapé 3 places 201.850.31 EKTORP Structure canapé 3 places 201.850.31 EKTORP Structure canapé 3 places 201.850.31
+Coussins du dossier réversibles garnis fibres de polyester, offrent un confort moelleux pour le dos.
+Garantie 10 ans (dont 2 ans de garantie légale). Pour plus d'informations, veuillez vous reporter à la brochure de garantie.
+Bon à savoir
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Structure assise et dossier:
+contreplaqué, Mousse polyuréthane 20 kg/m3, Panneau de fibres de bois, Panneau de particules, bois
+Accoudoir:
+Mousse polyuréthane 20 kg/m3, Mousse polyuréthane 25 kg/m3, bois, Panneau de particules, Panneau de fibres de bois
+Coussin assise:
+100 % polyester - fibres creuses (100 % recyclé), Mousse polyuréthane à haute résilience (mousse froide) 35 kg/m3
+Coussin dossier:
+100 % polyester - fibres creuses (100 % recyclé)
+Toile blanche:
+100 % polypropylène
+Ferrure:
+polypropylène
+Entretien
+Doublure Nettoyer avec un plumeau ou passer délicatement l'aspirateur à l'aide de la brosse douce.
+Structure Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Sécurité et conformité
+Ce meuble pour s'asseoir a été testé et répond aux normes en matière de solidité et de durabilité. Les tests imitent une utilisation normale du produit par des personnes pouvant peser jusqu'à 110 kg.
+Montage et documents
+Notice de montage
+EKTORP Structure canapé 3 places 201.850.31
+Conseils et conseils d’entretien
+EKTORP Structure canapé 3 places 201.850.31 EKTORP Structure canapé 3 places 201.850.31 EKTORP Structure canapé 3 places 201.850.31
+Dimensions
+Largeur 218 cm
+Profondeur 88 cm
+Hauteur 88 cm
+Prof. assise 49 cm
+Haut. assise 45 cm
+Emballage
+1 × EKTORP
+Structure canapé 3 places
+201.850.31
+Largeur: 88 cm
+Hauteur: 43 cm
+Longueur: 205 cm
+Poids: 68.00 kg
+Avis
+Mort après 5 ans d’utilisation Joelle Coussins affaissés , sangles assise détendues , pb de dos garantis … la qualité n’y est plus . Le tissus de la housse quant à lui est rugueux , plaids obligatoires . 2
+Épouvantable Laurence Un mal de dos épouvantable. Assise horrible et inconfortable. 1
+Très bien !!! Herve Pas déçu la premiere fois , alors j'en ai repris deux , et toujours aussi bien dedans !!! 5
+qualité en baisse Bruno Nous sommes fidèles acheteurs de ce canapé, mais nous trouvons que la qualité est en baisse. Quant à la livraison, le transporteur a refusé de reprendre le grand carton d'emballage 3
+Canapé Salima Lors de mon achat rien était vraiment apparent et une fois chez moi j’ai trouvé plusieurs défauts que j’ai signalé en vain ( tissu déchiré) 1
+Canape bien moelleux. Housse facile Marie Canape bien moelleux. Housse facile à installer donc facile à retirer pour l'entretien 5
+Rien de plus à dire, Marie Rien de plus à dire, très bien 5
+Le meilleur des canapés Audrey Assise ultra confort je recommande 5
+Satisfaite ! France Satisfaite ! 4
+Très bon produit Erwan Très bon produit 5
+Super confortable ! J J’ai attendu très longtemps pour faire l’acquisition de ce joli canapé... mon ancien salon enfin vendu, j’ai pu me l’offrir et ne regrette pas. Il est joli, adaptable dans tous les intérieurs et vraiment très confortable. Facile à monter mais les housses des coussins d’assise pas évidentes à mettre en place 🤨 5
+Trop decu Client anonyme Trop déçu 2
+Facile à installer Geoffrey Je recommande elle est top en blanc 😍 5
+tres beau canapè Client anonyme je suis très contente de mon choie mon canapé triè confortable et trè jolie facile a montè en plus il fabriquer qu'avec des matière propre pour l’environnement du bois ç’a cent le bois c'est parfait.je le recommande.n'esitez plus.trè bon qualite. 5
+Client anonyme confortable et beau design 5
+Très confortable Christelle Nous avons acheté ce canapé il y a un peu plus d'une semaine , on est confortablement installé . A voir sur la durée . Ce qu'on aime aussi , c'est qu'il est complètement déhoussable , pratique pour l'entretien et aussi les housses vendus séparément si jamais on veut changer . 5
+Très confortable, un must pour le salon Client anonyme Design intemporel, variété des housses proposées, le canapé Ektorp est un incontournable de notre salon. 5
+Très confortable Client anonyme Très bon rapport qualité / prix. Canapé très confortable. Choix de couleurs. 5
+intemporel Client anonyme Je remplace un identique de 12 ans d'age La couleur bleu ciel me paraissait froide et bien non au contraire très classe un seul bémol:Une erreur sur les coussins de dossiers sous plastique compressé étaient tous identiques pourtant avec code couleur 2 blanc pour les cotés et un jaune (pas de central) Heureusement Nantes en avait un en stock ça ne m’empêche pas de noter 5* 5
+facile à monter Client anonyme J'ai acheté cet article il y a une semaine. Je l'ai monté toute seule et facilement.Le résultat est conforme à mes attentes. Canapé très confortable. J'attends de voir s'il est résistant au fil du temps et je ne manquerai pas derédiger un autre avis sur le sujet. 5
+Avis clients
+4.2 Vérifier: 4.2 sur 5 étoiles. Nombre total d'avis: 20 Note globale
+20 Avis
+Afficher tous les avis
+Afficher tous les avis
+4.2 Vérifier: 4.2 sur 5 étoiles. Nombre total d'avis: 20 Note globale
+20 Avis
+Afficher tous les avis
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

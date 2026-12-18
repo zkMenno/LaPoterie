@@ -1,0 +1,185 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Textiles & tapis","item":"https://www.ikea.com/fr/fr/cat/linge-de-maison-et-textile-tl001/"},{"@type":"ListItem","position":3,"name":"Tapis","item":"https://www.ikea.com/fr/fr/cat/tapis-10653/"},{"@type":"ListItem","position":4,"name":"Petits tapis","item":"https://www.ikea.com/fr/fr/cat/petits-tapis-10689/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Petits tapis","color":"noir, blanc","depth":"150 cm","description":"ELSYSTEM Tapis, poils ras - noir/blanc/rayure 80x150 cm. Ses dimensions et sa forme en font un meuble idéal pour être placé à côté du lit ou dans le couloir. Les poils courts sont doux pour les pieds. Ce tapis est fabriqué en polyester recyclé. Ce produit a été testé pour un usage domestique.","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/elsystem-tapis-poils-ras-noir-blanc-rayure__1390074_pe965352_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/elsystem-tapis-poils-ras-noir-blanc-rayure__1407418_pe971512_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/elsystem-tapis-poils-ras-noir-blanc-rayure__1407417_pe971513_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/elsystem-tapis-poils-ras-noir-blanc-rayure__1407416_pe971511_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/elsystem-tapis-poils-ras-noir-blanc-rayure__1407414_pe971510_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/elsystem-tapis-poils-ras-noir-blanc-rayure__1407415_pe971509_s5.jpg","height":"2000px","width":"2000px"}],"material":"Fibres synthétiques","mpn":"105.973.20","name":"ELSYSTEM Tapis, poils ras - noir/blanc/rayure 80x150 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"29.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/elsystem-tapis-poils-ras-noir-blanc-rayure-10597320/"},"pattern":"À rayures","review":[{"@type":"Review","author":{"@type":"Person","name":"Karima"},"datePublished":"2026-09-03","name":"Tapis","reviewBody":"Magnifique tapis","reviewRating":{"@type":"Rating","ratingValue":5}}],"sku":"105.973.20","url":"https://www.ikea.com/fr/fr/p/elsystem-tapis-poils-ras-noir-blanc-rayure-10597320/","width":"80 cm"}
+ELSYSTEM tapis, poils ras, noir/blanc/rayure, 80x150 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+BLACK FRIDAY : Jusqu'à -30% sur une sélection de produits
+Produits
+Textiles & tapis
+Tapis
+Petits tapis
+ELSYSTEM Tapis, poils ras
+6 images de ELSYSTEM
+Ignorer les images
+Tous
+ELSYSTEM Tapis, poils ras, noir/blanc/rayure, 80x150 cm
+29 , 99 € Prix 29,99€
+Dont Éco-part de 0,18€
+Vérifier: 5 sur 5 étoiles. Nombre total d'avis: 1 (1)
+Compléter avec
+STOPP FILT Thibaude tapis avec anti-dérapant, 123x185 cm
+6 , 99 € Prix 6,99€
+Ajouter au panier
+Afficher plus
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+ELSYSTEM
+105.973.20
+Ce tapis aux rayures noires et blanches intemporelles convient parfaitement à la cuisine, au couloir, à la chambre ou à tout autre endroit où vous souhaitez ajouter de la douceur et du style. Une façon simple de rafraîchir la déco de votre intérieur.
+En savoir plus
+Matériaux et entretien
+Matériau
+Surface d'usure:
+100% polyester (min. 90% recyclé)
+Envers:
+100 % caoutchouc synthétique
+Entretien
+Aérer et aspirer le tapis pour éliminer l'odeur de neuf.
+Ne pas laver.
+Blanchiment interdit.
+Ne pas sécher en sèche-linge à tambour rotatif.
+Pas de repassage.
+Pas de nettoyage à sec.
+Passer l'aspirateur sur le tapis, le secouer et le tourner régulièrement.
+Taches sèches : les enlever immédiatement en frottant délicatement vers le milieu.
+En cas de taches humides, ne pas frotter. Absorber l'excès de liquide avec du papier essuie-tout puis nettoyer avec un linge imbibé de détergent doux.
+Nettoyage professionnel du tapis lorsque nécessaire.
+Utiliser toujours le suceur standard, jamais la brosse rotative pour nettoyer le tapis.
+Montage et documents
+Conseils et conseils d’entretien
+ELSYSTEM Tapis, poils ras 105.973.20
+Ses dimensions et sa forme en font un meuble idéal pour être placé à côté du lit ou dans le couloir.
+Les poils courts sont doux pour les pieds.
+Ce tapis est fabriqué en polyester recyclé.
+Designer Stina Lanneskog
+Bon à savoir
+Pour ce tapis, vous aurez besoin d’une thibaude avec antidérapant STOPP FILT (70x140 cm). Vous pouvez la raccourcir si nécessaire.
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Surface d'usure:
+100% polyester (min. 90% recyclé)
+Envers:
+100 % caoutchouc synthétique
+Entretien
+Aérer et aspirer le tapis pour éliminer l'odeur de neuf.
+Ne pas laver.
+Blanchiment interdit.
+Ne pas sécher en sèche-linge à tambour rotatif.
+Pas de repassage.
+Pas de nettoyage à sec.
+Passer l'aspirateur sur le tapis, le secouer et le tourner régulièrement.
+Taches sèches : les enlever immédiatement en frottant délicatement vers le milieu.
+En cas de taches humides, ne pas frotter. Absorber l'excès de liquide avec du papier essuie-tout puis nettoyer avec un linge imbibé de détergent doux.
+Nettoyage professionnel du tapis lorsque nécessaire.
+Utiliser toujours le suceur standard, jamais la brosse rotative pour nettoyer le tapis.
+Fiche produit : qualité et caractéristiques environnementales
+Selon le fournisseur, les caractéristiques environnementales de ce produit peuvent varier.
+Fournisseur 22419
+Produit Incorporation de matière recyclée
+produit comportant au moins 60.3 % de matières recyclées
+Dernière mise à jour
+6 août 2026
+Télécharger les dernières données (au format Excel)
+Où puis-je trouver les coordonnées du fournisseur ?
+Sécurité et conformité
+Ce produit a été testé pour un usage domestique. Pour plus de sécurité, ajouter la thibaude antidérapante STOPP FILT ; ses dimensions doivent être identiques à celles du tapis.
+Montage et documents
+Conseils et conseils d’entretien
+ELSYSTEM Tapis, poils ras 105.973.20
+Dimensions
+Longueur 150 cm
+Largeur 80 cm
+Superficie 1.20 m²
+Epaisseur 7 mm
+Emballage
+1 × ELSYSTEM
+Tapis, poils ras
+105.973.20
+Longueur: 80 cm
+Poids: 1.85 kg
+Diamètre: 11 cm
+Avis
+Tapis Karima Magnifique tapis 5
+Avis clients
+5 Vérifier: 5 sur 5 étoiles. Nombre total d'avis: 1 Note globale
+1 Avis
+Afficher tous les avis
+Afficher tous les avis
+5 Vérifier: 5 sur 5 étoiles. Nombre total d'avis: 1 Note globale
+1 Avis
+Afficher tous les avis
+Accessoires pour ELSYSTEM
+Afficher tous les accessoires
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Petits tapis 59
+Moyens et grands tapis 132
+Tapis faits main 26
+Paillassons 32
+Tout Tapis
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

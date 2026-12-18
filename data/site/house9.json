@@ -1,0 +1,508 @@
+{
+  "id": 9,
+  "name": "House 9 (Menno & Joscelyne)",
+  "address": "House 9",
+  "parcels": [
+    "plot 9A",
+    "plot 9B"
+  ],
+  "habitableAreaM2": 113.71,
+  "annexAreaM2": 50.96,
+  "estimatedElevations": false,
+  "placement": {
+    "x": -4,
+    "z": -2,
+    "yOffsetAboveTerrain": 0.35,
+    "rotationDeg": -141.1
+  },
+  "techOverlay": {
+    "width": 23.03,
+    "depth": 20.55,
+    "offsetX": -2.01,
+    "offsetZ": -2.01,
+    "rotationDeg": 0
+  },
+  "dimensions": {
+    "mainWidth": 9.79,
+    "mainDepth": 14.24,
+    "wallHeight": 2.5,
+    "ridgeHeight": 4.7,
+    "wallThickness": 0.442,
+    "intWallThickness": 0.072,
+    "atelier": {
+      "width": 6.68,
+      "depth": 5.05,
+      "offsetZ": -4.595,
+      "eaveHeight": 2.5,
+      "ridgeHeight": 3.6,
+      "wallThicknessNS": 0.255,
+      "wallThicknessW": 0.336
+    },
+    "terrace": {
+      "width": 3.3,
+      "depth": 6.6,
+      "offsetZ": -3.82,
+      "roofHeight": 2.5
+    },
+    "kitchenBeam": {
+      "x": -2.349,
+      "width": 0.12,
+      "height": 0.2,
+      "bottomY": 2.38,
+      "minZ": -6.679,
+      "maxZ": -3.303,
+      "note": "Wooden beam only over the open gap between kitchen and living room: north wall -> start of the kitchen end wall (z -3.303) (Menno 16/12/2026; was to z -2.043). Over the end wall and the 1.20 m Entrée/hallway opening the 2.50 m ceiling ends in a plain plaster edge, no beam. Vaulted living ceiling east of it."
+    },
+    "roof": {
+      "pitch": 0.33,
+      "buildUpM": 0.45,
+      "ridgeTopY": 4.7,
+      "eaveTopY": 2.9,
+      "note": "PCMI.4 pitch 33 %; PCMI.3/PCMI.5 faîtage +4.70, égout +2.90. buildUpM is an ASSUMPTION (near-Passivhaus timber roof, Menno 16/12: unknown) — replace when the carpenter gives it."
+    }
+  },
+  "materials": {
+    "extMain": "#a69580",
+    "extAtelier": "#a69580",
+    "intWall": "#f1ece1",
+    "floor": "#d4bc96",
+    "terraceDeck": "#9e7750",
+    "roof": "#b35837",
+    "joinery": "#2271b3"
+  },
+  "rooms": [
+    {
+      "id": "entree",
+      "name": "Entrée",
+      "areaM2": 3.72,
+      "vaulted": false,
+      "bounds": [
+        -4.453,
+        -2.631,
+        -2.378,
+        -0.843
+      ]
+    },
+    {
+      "id": "piece-de-vie",
+      "name": "Pièce de vie",
+      "areaM2": 48.04,
+      "vaulted": true,
+      "bounds": [
+        -4.453,
+        -6.679,
+        4.453,
+        -0.843
+      ]
+    },
+    {
+      "id": "wc",
+      "name": "WC",
+      "areaM2": 1.62,
+      "vaulted": false,
+      "bounds": [
+        -0.309,
+        -0.525,
+        0.641,
+        1.175
+      ]
+    },
+    {
+      "id": "bureau",
+      "name": "Bureau",
+      "areaM2": 12.11,
+      "vaulted": false,
+      "bounds": [
+        0.713,
+        -0.525,
+        4.453,
+        2.399
+      ]
+    },
+    {
+      "id": "chambre-1",
+      "name": "Chambre 1",
+      "areaM2": 10.58,
+      "vaulted": false,
+      "bounds": [
+        -4.453,
+        -0.525,
+        -1.453,
+        3.003
+      ]
+    },
+    {
+      "id": "degagement",
+      "name": "Dégagement",
+      "areaM2": 6.19,
+      "vaulted": false,
+      "bounds": [
+        -1.381,
+        -0.525,
+        -0.381,
+        4.072
+      ]
+    },
+    {
+      "id": "suite-parentale",
+      "name": "Suite Parentale",
+      "areaM2": 13.81,
+      "vaulted": false,
+      "bounds": [
+        0.713,
+        2.471,
+        4.453,
+        6.679
+      ]
+    },
+    {
+      "id": "chambre-2",
+      "name": "Chambre 2",
+      "areaM2": 10.81,
+      "vaulted": false,
+      "bounds": [
+        -4.453,
+        3.075,
+        -1.453,
+        6.679
+      ]
+    },
+    {
+      "id": "sde1",
+      "name": "SDE 1",
+      "areaM2": 6.83,
+      "vaulted": false,
+      "bounds": [
+        -1.381,
+        4.144,
+        1.332,
+        6.679
+      ]
+    },
+    {
+      "id": "atelier",
+      "name": "Atelier isolé",
+      "areaM2": 29.14,
+      "vaulted": false,
+      "bounds": [
+        -11.223,
+        -6.849,
+        -4.911,
+        -2.341
+      ]
+    },
+    {
+      "id": "terrace",
+      "name": "Terrasse Couverte",
+      "areaM2": 21.82,
+      "vaulted": false,
+      "bounds": [
+        4.9,
+        -6.8,
+        8.2,
+        -0.5
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "wall": "east",
+      "offset": -3.823,
+      "width": 4.2,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "slider",
+      "label": "Baie 2 coulissants + 2 fixes BSO 420×215"
+    },
+    {
+      "wall": "east",
+      "offset": 0.937,
+      "width": 1.6,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "door",
+      "label": "PF BSO 160×215 (Bureau)"
+    },
+    {
+      "wall": "east",
+      "offset": 4.025,
+      "width": 1.6,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "door",
+      "label": "PF BSO 160×215 (Suite)"
+    },
+    {
+      "wall": "north",
+      "offset": 2.453,
+      "width": 1.8,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "slider",
+      "label": "Coulissante VRE 180×215"
+    },
+    {
+      "wall": "north",
+      "offset": -0.618,
+      "width": 1.8,
+      "sill": 1.1,
+      "height": 1.05,
+      "kind": "window",
+      "label": "Oscillo-coulissante VRE 180×105 (sink)",
+      "leaves": [
+        {
+          "slide": 1,
+          "tilt": true
+        },
+        {
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "wall": "west",
+      "offset": -5.339,
+      "width": 0.9,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "entry",
+      "hingeEnd": -1,
+      "swingSide": 1,
+      "label": "PS-oculus 90×215 (to Atelier)"
+    },
+    {
+      "wall": "west",
+      "offset": -1.413,
+      "width": 0.9,
+      "sill": 0,
+      "height": 2.15,
+      "kind": "entry",
+      "doorType": "half-glazed",
+      "hingeEnd": 1,
+      "swingSide": 1,
+      "label": "PE 90×215 (front door)",
+      "paintedFrame": true
+    },
+    {
+      "wall": "west",
+      "offset": 1.6,
+      "width": 1.2,
+      "sill": 1.1,
+      "height": 1.05,
+      "kind": "window",
+      "label": "FEN+OB VRE 120×105 (Chambre 1)",
+      "leaves": [
+        {
+          "hinge": -1,
+          "tilt": true
+        },
+        {
+          "hinge": 1
+        }
+      ]
+    },
+    {
+      "wall": "west",
+      "offset": 4.475,
+      "width": 1.2,
+      "sill": 1.1,
+      "height": 1.05,
+      "kind": "window",
+      "label": "FEN+OB VRE 120×105 (Chambre 2)",
+      "leaves": [
+        {
+          "hinge": -1
+        },
+        {
+          "hinge": 1,
+          "tilt": true
+        }
+      ]
+    },
+    {
+      "wall": "south",
+      "offset": -0.822,
+      "width": 0.6,
+      "sill": 1.1,
+      "height": 1.05,
+      "kind": "window",
+      "label": "FEN OB 60×105 (SDE 1)",
+      "leaves": [
+        {
+          "hinge": 1,
+          "tilt": true
+        }
+      ]
+    }
+  ],
+  "interiorWalls": [
+    {
+      "id": "living-sleeping",
+      "axis": "x",
+      "fixedCoord": -0.684,
+      "minC": -4.453,
+      "maxC": 4.453,
+      "thickness": 0.318,
+      "doors": [
+        {
+          "offset": -0.887,
+          "width": 0.83,
+          "doorType": "sliding",
+          "slideDir": -1
+        }
+      ]
+    },
+    {
+      "id": "kitchen-entree",
+      "axis": "x",
+      "fixedCoord": -2.667,
+      "minC": -4.453,
+      "maxC": -2.378,
+      "thickness": 0.072,
+      "note": "Wall between kitchen L and Entrée: IKEA MASTER DESIGN FINAL p46 (kitchen face 3976 mm from N wall), Plan Electrique v2; runs from the west wall to the kitchen end wall. Not drawn on EXE-3."
+    },
+    {
+      "id": "kitchen-end-wall",
+      "axis": "z",
+      "fixedCoord": -2.3175,
+      "minC": -3.303,
+      "maxC": -2.043,
+      "thickness": 0.121,
+      "note": "Full-height (2.50 m) wall; the beam stops where it starts (16/12). Previously under the beam at the east end of the kitchen L, continuing south along the Entrée past the PAX (IKEA p46: solid wall, then a 1200 mm opening to the bedroom partition). x -2.378..-2.257; z -3.303..-2.043. The living AC split hangs on its east face (EXE-3). Menno 16/12/2026."
+    },
+    {
+      "id": "corridor-west",
+      "axis": "z",
+      "fixedCoord": -1.417,
+      "minC": -0.525,
+      "maxC": 6.679,
+      "thickness": 0.072,
+      "doors": [
+        {
+          "offset": 2.513,
+          "width": 0.83,
+          "hingeEnd": 1,
+          "swingSide": -1
+        },
+        {
+          "offset": 3.586,
+          "width": 0.83,
+          "hingeEnd": -1,
+          "swingSide": -1
+        }
+      ]
+    },
+    {
+      "id": "chambre1-chambre2",
+      "axis": "x",
+      "fixedCoord": 3.039,
+      "minC": -4.453,
+      "maxC": -1.453,
+      "thickness": 0.072
+    },
+    {
+      "id": "corridor-east",
+      "axis": "z",
+      "fixedCoord": -0.345,
+      "minC": -0.525,
+      "maxC": 3.071,
+      "thickness": 0.072,
+      "doors": [
+        {
+          "offset": 0.699,
+          "width": 0.83,
+          "hingeEnd": 1,
+          "swingSide": -1
+        },
+        {
+          "offset": 1.885,
+          "width": 0.83,
+          "hingeEnd": 1,
+          "swingSide": 1
+        }
+      ]
+    },
+    {
+      "id": "wc-east",
+      "axis": "z",
+      "fixedCoord": 0.677,
+      "minC": -0.525,
+      "maxC": 1.247,
+      "thickness": 0.072
+    },
+    {
+      "id": "wc-south",
+      "axis": "x",
+      "fixedCoord": 1.211,
+      "minC": -0.309,
+      "maxC": 0.641,
+      "thickness": 0.072
+    },
+    {
+      "id": "bureau-suite",
+      "axis": "x",
+      "fixedCoord": 2.435,
+      "minC": -0.309,
+      "maxC": 4.453,
+      "thickness": 0.072
+    },
+    {
+      "id": "suite-west",
+      "axis": "z",
+      "fixedCoord": 0.677,
+      "minC": 2.471,
+      "maxC": 4.072,
+      "thickness": 0.072,
+      "doors": [
+        {
+          "offset": 3.602,
+          "width": 0.83,
+          "hingeEnd": -1,
+          "swingSide": 1
+        }
+      ]
+    },
+    {
+      "id": "degagement-sde1",
+      "axis": "x",
+      "fixedCoord": 4.108,
+      "minC": -1.381,
+      "maxC": 1.332,
+      "thickness": 0.072,
+      "doors": [
+        {
+          "offset": -0.255,
+          "width": 0.83,
+          "hingeEnd": 1,
+          "swingSide": 1
+        }
+      ]
+    },
+    {
+      "id": "sde1-suite",
+      "axis": "z",
+      "fixedCoord": 1.3925,
+      "minC": 4.072,
+      "maxC": 6.679,
+      "thickness": 0.121
+    },
+    {
+      "id": "sde1-niche",
+      "axis": "z",
+      "fixedCoord": 0.296,
+      "minC": 4.144,
+      "maxC": 4.744,
+      "thickness": 0.072
+    },
+    {
+      "id": "stove-firewall",
+      "axis": "z",
+      "fixedCoord": -0.089,
+      "minC": -1.643,
+      "maxC": -0.843,
+      "thickness": 0.066,
+      "height": 1.2
+    }
+  ],
+  "geometrySource": "EXE-3 Plan RDC 1/75 (20/11/2026), vector-measured; openings at their nominal (labelled) widths, centred on the plan's rough openings; window heads at 2.15 m per PCMI.5"
+}

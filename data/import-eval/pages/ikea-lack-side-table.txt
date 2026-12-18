@@ -1,0 +1,212 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Tables & chaises","item":"https://www.ikea.com/fr/fr/cat/tables-chaises-fu002/"},{"@type":"ListItem","position":3,"name":"Tables basses et tables d'appoint","item":"https://www.ikea.com/fr/fr/cat/tables-basses-et-tables-dappoint-10705/"},{"@type":"ListItem","position":4,"name":"Tables d'appoint","item":"https://www.ikea.com/fr/fr/cat/tables-dappoint-10717/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"537"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Tables d'appoint","color":"brun, noir","depth":"55 cm","description":"LACK Table d'appoint - brun noir 55x55 cm. Le design de cette table LACK permet de l'utiliser de nombreuses façons et de l'associer facilement à d'autres meubles dans votre maison. Facile à monter. Charge max. sur plateau de la table : 10 kg. Peut se coordonner aux autres produits de la série LACK.","height":"45 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/lack-table-dappoint-brun-noir__57544_pe163126_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/lack-table-dappoint-brun-noir__0836402_pe601418_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/lack-table-dappoint-brun-noir__0836403_pe709556_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/lack-table-dappoint-brun-noir__0836404_pe709559_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/lack-table-dappoint-brun-noir__0702066_pe724306_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/lack-table-dappoint-brun-noir__1083778_pe859098_s5.jpg","height":"2000px","width":"2000px"}],"mpn":"801.042.68","name":"LACK Table d'appoint - brun noir 55x55 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"9.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/lack-table-dappoint-brun-noir-80104268/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Giovanni"},"datePublished":"2026-11-24","name":"Kack","reviewBody":"Très belle","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Fatima"},"datePublished":"2026-11-22","name":"Pratique","reviewBody":"Pratique prend pas de place","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Patricia"},"datePublished":"2026-11-18","name":"fonctionnrelle","reviewBody":"facile à monter . correspond à mon désir","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Jean Francois"},"datePublished":"2026-11-17","name":"bien et pas cher","reviewBody":"tout dans le titre","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Maeva"},"datePublished":"2026-10-24","name":"Prix","reviewBody":"Le prix de 6,99€ est un chère c était mieux quand le prix été de 4,99€ ou 5,99€ le prix est plus intéressant quand il est pas trop chère et je trouve que sa part plus vite . Vous devriez mettre le prix a 4,99€ sur internet. A ce prix là je commande sans problème. Les temps sont dure pour les gens","reviewRating":{"@type":"Rating",
+LACK Table d'appoint, brun noir, 55x55 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+BLACK FRIDAY : Jusqu'à -30% sur une sélection de produits
+Produits
+Tables & chaises
+Tables basses et tables d'appoint
+Tables d'appoint
+LACK Table d'appoint
+6 images de LACK
+Ignorer les images
+Tous
+Autres produits LACK série LACK Table d'appoint, brun noir, 55x55 cm
+9 , 99 € Prix 9,99€
+Dont Éco-part de 0,37€
+Vérifier: 4.7 sur 5 étoiles. Nombre total d'avis: 537 (537)
+Choisissez couleur :
+Brun noir
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+LACK
+801.042.68
+La table LACK est un compagnon de longue date qui est entré dans notre assortiment en 1979. Avec le temps, nous avons même réussi à l'améliorer. Elle est facile à assembler, à soulever et à déplacer, et son prix bas vous remontera le moral !
+En savoir plus
+Matériaux et entretien
+Matériau
+Pied:
+Panneau de particules, Panneau de fibres de bois, papier métallisé
+Partie supérieure:
+Panneau de particules, Carton nid d'abeille (100 % recyclé), Panneau de fibres de bois, Peinture acrylique imprimée et en relief, Bord en plastique
+Entretien
+Nettoyer à l'aide d'un chiffon humide.
+Essuyer avec un chiffon propre.
+Vérifiez régulièrement que toutes les fixations soient bien serrées et resserrez si nécessaire.
+Montage et documents
+Notice de montage
+LACK Table d'appoint 801.042.68
+Conseils et conseils d’entretien
+LACK Table d'appoint 801.042.68
+Le design de cette table LACK permet de l'utiliser de nombreuses façons et de l'associer facilement à d'autres meubles dans votre maison.
+La structure en nid d'abeille du carton rend la table solide, mais celle-ci conserve sa légèreté. Cela permet de la déplacer facilement à travers toute la maison, là où vous le souhaitez.
+Facile à monter.
+Peut être combinée avec d'autres produits de la série LACK. Peut aussi être associée à des produits de la série KALLAX.
+Designer IKEA of Sweden
+Bon à savoir
+Le produit est recyclable ou peut servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets.
+Charge max. sur plateau de la table : 10 kg.
+Peut se coordonner aux autres produits de la série LACK.
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Pied:
+Panneau de particules, Panneau de fibres de bois, papier métallisé
+Partie supérieure:
+Panneau de particules, Carton nid d'abeille (100 % recyclé), Panneau de fibres de bois, Peinture acrylique imprimée et en relief, Bord en plastique
+Entretien
+Nettoyer à l'aide d'un chiffon humide.
+Essuyer avec un chiffon propre.
+Vérifiez régulièrement que toutes les fixations soient bien serrées et resserrez si nécessaire.
+Fiche produit : qualité et caractéristiques environnementales
+Selon le fournisseur, les caractéristiques environnementales de ce produit peuvent varier.
+Fournisseur 14729
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.77 % de matières recyclées
+Fournisseur 20259
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.77 % de matières recyclées
+Fournisseur 21305
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.77 % de matières recyclées
+Fournisseur 21375
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.77 % de matières recyclées
+Dernière mise à jour
+6 août 2026
+Télécharger les dernières données (au format Excel)
+Où puis-je trouver les coordonnées du fournisseur ?
+Montage et documents
+Notice de montage
+LACK Table d'appoint 801.042.68
+Conseils et conseils d’entretien
+LACK Table d'appoint 801.042.68
+Dimensions
+Longueur 55 cm
+Largeur 55 cm
+Hauteur 45 cm
+Charge max. 10 kg
+Emballage
+1 × LACK
+Table d'appoint
+801.042.68
+Largeur: 55 cm
+Hauteur: 5 cm
+Longueur: 75 cm
+Poids: 3.59 kg
+Avis
+Kack Giovanni Très belle 5
+Pratique Fatima Pratique prend pas de place 5
+fonctionnrelle Patricia facile à monter . correspond à mon désir 5
+bien et pas cher Jean Francois tout dans le titre 5
+Prix Maeva Le prix de 6,99€ est un chère c était mieux quand le prix été de 4,99€ ou 5,99€ le prix est plus intéressant quand il est pas trop chère et je trouve que sa part plus vite . Vous devriez mettre le prix a 4,99€ sur internet. A ce prix là je commande sans problème. Les temps sont dure pour les gens 5
+Belle table Naima Dommage qu'elle est fragile, des éclats apparaissent très vite même avec des objets légers qui tombent dessus. Sinon belle table affaire attention tout de même pour qu'elle reste belle car fragile et avec des enfants c'est un peu contraignant 4
+j'adore Kemal la table basse que tout le monde devrait avoir chez soi dans son salon ! 5
+Table Linda Basique pas cher 5
+Bon Moussa Bon 5
+Pratique Yvette Aucun regret pour cette table de salon. 5
+grand pour petit volume Madeleine dimension adapter au pieces de petit volume j en ai acheter deux qui me sert de table de chevet seul petit bémol s abime vite rayure tache qui parte pas sur les bord des fissures apparaisse avec le temps 5
+Table d'appoint Priscilla La table d'appoint à un bon rapport qualité prix 4
+Pratique pour un bout de canapé Nicolas Jolie petite table d appoint. Bel effet, pratique. 5
+Peinture fragile Mbonjo La peinture matte du coloris "blanc" est fine et fragile. Vous faisiez mieux il y a quelques années. Remettez le coloris "blanc brillant" que vous ne vendez plus, il était plus solide et beau. 3
+Impeccable Lone Article qui correspond totalement à mes attentes. 5
+Table d'appoint parfaite Isabelle Table d'appoint ou basse ou encore de chevet 👍🏻 5
+Impossible à monter ! Delphine J'avais déjà acheté cette petite table il y a des années et à l'époque elle était en effet facile à monter.
+Cette fois-ci les pieds sont impossibles à visser ! Une horreur !
+On a pas eu d'autre choix que de jeter le tout.
+L'Ikea le plus proche de chez nous est trop loin donc c'est une plaie de ramener un produit.
+On avait l'habitude des vis qui manquent ou des instructions de montage incompréhensibles, mais là c'est une honte ! Plus jamais !!!
+Nous sommes très déçus. 1
+Trop petit Dorothee Trop petit 3
+Très satisfaite Christine Livraison rapide, emballage au top, montage facile et rapide. Très jolie table de salon. Je recommande. 5
+Geniales Didier Superposées en atelier couture 5
+Avis clients
+4.7 Vérifier: 4.7 sur 5 étoiles. Nombre total d'avis: 537 Note globale
+537 Avis
+Afficher tous les avis
+Ignorer les avis clients Très satisfaite
+Vérifier: 5 sur 5 étoiles. 5 Livraison rapide, emballage au top, montage facile et rapide. Très jolie table de salon. Je recommande. Christine, France
+Pratique, jolie et peu onéreuse
+Vérifier: 5 sur 5 étoiles. 5 Je me cherchais des petites tables d'appoint pour mon gîte et elles sont parfaites pour un usage locatif. Odile, France
+Fonctionnel
+Vérifier: 5 sur 5 étoiles. 5 Montage facile, très pratique en bout de canapé. Je l'ai repeinte aux couleurs de mon salon Sophie, France
+Voir les produits précédents Voir les produits suivants
+Afficher tous les avis
+4.7 Vérifier: 4.7 sur 5 étoiles. Nombre total d'avis: 537 Note globale
+537 Avis
+Afficher tous les avis
+Accessoires pour LACK
+Afficher tous les accessoires
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Tables d'appoint 96
+Tables basses 66
+Tables gigognes 11
+LACK série 41
+Tout Tables basses et tables d'appoint
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits LACK série
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

@@ -1,0 +1,234 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Luminaires & éclairage","item":"https://www.ikea.com/fr/fr/cat/luminaires-et-eclairage-li001/"},{"@type":"ListItem","position":3,"name":"Luminaires","item":"https://www.ikea.com/fr/fr/cat/luminaires-li002/"},{"@type":"ListItem","position":4,"name":"Lampadaires","item":"https://www.ikea.com/fr/fr/cat/lampadaires-10731/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"34"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Lampadaires","color":"jaune, noir","description":"NYMÖ / SKAFTET Lampadaire - noir pied laiton/pied laiton. Diffuse une lumière d'ambiance douce dans votre intérieur. La lumière passe au travers des perforations de l'abat-jour, projetant un joli motif dans la pièce. Ampoule vendue séparément. IKEA recommande l'ampoule LED E27 globe transparent.","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton__0765034_pe753489_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton__0880050_pe632574_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton__0880044_pe632573_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton__0880027_pe714912_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton__0880025_pe714911_s5.jpg","height":"2000px","width":"2000px"}],"material":"Métal, Plastique","mpn":"393.196.86","name":"NYMÖ / SKAFTET Lampadaire - noir pied laiton/pied laiton","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"59.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton-s39319686/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Valérie"},"datePublished":"2026-09-01","name":"Magnifique !","reviewBody":"Très beau lampadaire noir/doré aux couleurs chaudes, idéal pour décorer un salon. Le bouton pour allumer/éteindre sur la tige verticale est très pratique : pas besoin de se pencher et de se \"tortiller\" quand le lampadaire est dans un coin et que le bouton est au sol.","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Isabelle"},"datePublished":"2026-03-29","name":"LAMPADAIRE STYLE","reviewBody":"LA DECOUPE DE L'ABAT JOUR SIGNE LE CHARME DE CE LAMPADAIRE QUI ENVOIE DES JOLIS REFLETS DANS LA PIECE","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Stephany"},"datePublished":"2026-02-11","name":"Magnifique mais…","reviewBody":"Elle est livrée en kit… rien de compliqué mais j’ai trouvé ça chiant! Après le rendu est magnifique, surtout allumée!","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Carole"},"datePublished":"2025-09-26","name":"Catastrophe","reviewBody":"Le pied de la lampe est impossible à visser. Le poids de l abat jour est aussi trop lourd par rapport au pied et pour finir une des pattes de l abat jour est desso
+NYMÖ / SKAFTET lampadaire, noir pied laiton/pied laiton - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+Dernière chance pour acheter votre sapin !
+Produits
+Luminaires & éclairage
+Luminaires
+Lampadaires
+NYMÖ / SKAFTET Lampadaire
+5 images de NYMÖ / SKAFTET
+Ignorer les images
+Achetez les éléments de ce style
+Tous
+NYMÖ / SKAFTET Lampadaire, noir pied laiton/pied laiton
+59 , 99 € Prix 59,99€
+Éco-part. DEEE de 0,55€
+Vérifier: 4.6 sur 5 étoiles. Nombre total d'avis: 34 (34)
+Ampoule vendue séparément. IKEA recommande l'ampoule LED E27 globe transparent.
+Compléter avec
+Ampoules LED standard Ampoules décoratives
+SOLHETTA Ampoule LED E27 470 lumen
+3 , 99 € Prix 3,99€
+Fiche d'information sur le produit
+Ajouter au panier
+Afficher plus
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions Ce qui est inclus
+NYMÖ / SKAFTET
+393.196.86
+Un pied couleur cuivre aux lignes épurées et un abat-jour noir perforé qui projette des motifs décoratifs dans la pièce quand l'ampoule est allumée. Vous aimez ce style ? Alors continuez votre déco avec d'autres lampes de la même série.
+En savoir plus
+Matériaux et entretien
+Matériau
+Abat-jour Abat-jour:
+100% polyester
+Doublure:
+plastique PET
+Cadre:
+acier, revêtement époxy/polyester (poudre)
+Adaptateur abat-jour:
+Polycarbonate/plastique ABS
+Pied de lampadaire Base:
+polypropylène
+Poids:
+acier, Plastique EVA
+Cache/ Tube/ Douille pour lampe/ Anneau d'abat-jour:
+acier, revêtement acrylique
+Entretien
+Enlever la poussière à l'aide d'une brosse à vêtement.
+Montage et documents
+Notice de montage
+NYMÖ Abat-jour 003.772.10 NYMÖ Abat-jour 003.772.10 SKAFTET Pied de lampadaire 304.053.96
+Conseils et conseils d’entretien
+SKAFTET Pied de lampadaire 304.053.96
+Diffuse une lumière d'ambiance douce dans votre intérieur.
+La lumière passe au travers des perforations de l'abat-jour, projetant un joli motif dans la pièce.
+Designer IKEA of Sweden
+Bon à savoir
+Ampoule vendue séparément. IKEA recommande l'ampoule LED E27 globe transparent.
+Une gestion particulière des déchets peut être nécessaire. Contacter les autorités locales pour plus d'information.
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Abat-jour Abat-jour:
+100% polyester
+Doublure:
+plastique PET
+Cadre:
+acier, revêtement époxy/polyester (poudre)
+Adaptateur abat-jour:
+Polycarbonate/plastique ABS
+Pied de lampadaire Base:
+polypropylène
+Poids:
+acier, Plastique EVA
+Cache/ Tube/ Douille pour lampe/ Anneau d'abat-jour:
+acier, revêtement acrylique
+Entretien
+Enlever la poussière à l'aide d'une brosse à vêtement.
+Fiche produit : qualité et caractéristiques environnementales
+Cette produit est composée de différents articles, dont vous pouvez retrouver les détails sous Ce qui est inclus .
+Pour connaître les qualités environnementales et les caractéristiques de chaque article, reportez-vous à la page de détails correspondante ou au fichier Excel inclus ci-dessous.
+Ce qui est inclus
+Télécharger les dernières données (au format Excel)
+Sécurité et conformité
+Ce produit porte la marque CE.
+Montage et documents
+Notice de montage
+NYMÖ Abat-jour 003.772.10 NYMÖ Abat-jour 003.772.10 SKAFTET Pied de lampadaire 304.053.96
+Conseils et conseils d’entretien
+SKAFTET Pied de lampadaire 304.053.96
+Dimensions
+largeur abat-jour 44 cm
+Diamètre du pied 29 cm
+Hauteur totale 163 cm
+Emballage
+Ce produit se compose de 2 colis
+1 × NYMÖ
+Abat-jour
+003.772.10
+Largeur: 45 cm
+Hauteur: 8 cm
+Longueur: 46 cm
+Poids: 1.00 kg
+1 × SKAFTET
+Pied de lampadaire
+304.053.96
+Largeur: 29 cm
+Hauteur: 6 cm
+Longueur: 76 cm
+Poids: 3.37 kg
+Ce produit est composé de plusieurs éléments. Vous en trouverez ci-dessous le détail.
+1 x Abat-jour NYMÖ 44 cm 003.772.10
+1 x Pied de lampadaire SKAFTET 304.053.96
+Avis
+Magnifique ! Valérie Très beau lampadaire noir/doré aux couleurs chaudes, idéal pour décorer un salon. Le bouton pour allumer/éteindre sur la tige verticale est très pratique : pas besoin de se pencher et de se "tortiller" quand le lampadaire est dans un coin et que le bouton est au sol. 5
+LAMPADAIRE STYLE Isabelle LA DECOUPE DE L'ABAT JOUR SIGNE LE CHARME DE CE LAMPADAIRE QUI ENVOIE DES JOLIS REFLETS DANS LA PIECE 5
+Magnifique mais… Stephany Elle est livrée en kit… rien de compliqué mais j’ai trouvé ça chiant! Après le rendu est magnifique, surtout allumée! 4
+Catastrophe Carole Le pied de la lampe est impossible à visser. Le poids de l abat jour est aussi trop lourd par rapport au pied et pour finir une des pattes de l abat jour est dessoudé. Lampe neuve à jeter. 1
+difficile à monter Claude Difficile à monter et franchement moche après. Il prend des plis...
+Juste bon pour la déchetterie. 1
+Picobello Burgund exactement ce que je voulais 5
+Magnifique ! Sandra Très belle lampe, bien grande qui fait son effet 5
+Ravie Isabelle Avec son abat-jour noir je craignais qu’il n'assombrisse la pièce mais pas du tout.
+Son pied couleur or rend la lampe très «stylish» et l’originalité de l’abat-jour rend la lampe distinguée.
+Je suis amoureuse de ma lampe😍. 5
+Très déco ! Interrupteur très bien positionné Nicole Contrairement à mes craintes(mauvaise expérience avec une autre marque) le pied est solide et les parties vissées sont suffisamment larges pour être parfaitement stables.
+Bel abat-jour !
+Ensemble parfait ! 5
+Top Stephanie Ravie de l’effet cocooning cela habille la pièce d’une belle lumière 5
+Belle ambiance chaleureuse Anne-Marie Très bien 5
+Il brille Nicole Très bon produit sympa s'intègre facilement avec mon intérieur 5
+Très jolie Sara Très jolie 5
+très joli Nina très joli 5
+Très jolie Marie Très jolie 5
+Bon produit Helene Bon produit 4
+élégant Eric Belle lumière, bel article 5
+Très satisfait Berengere Très satisfait 5
+Bonjour montage du produit parfait, Laetitia Bonjour montage du produit parfait, mais j'ai trouve que le maintien qui fixe le pied jusqu'à la lumière bouge un peu . 3
+Effet garanti Charlotte Ça fait des années que j'ai craquer sur cet abat jour et honnêtement je ne regrette absolument pas mon achat, rend très bien, les motifs ce réfléchissent sur les murs, j'adore !! 5
+Avis clients
+4.6 Vérifier: 4.6 sur 5 étoiles. Nombre total d'avis: 34 Note globale
+34 Avis
+Afficher tous les avis
+Ignorer les avis clients LAMPADAIRE STYLE
+Vérifier: 5 sur 5 étoiles. 5 LA DECOUPE DE L'ABAT JOUR SIGNE LE CHARME DE CE LAMPADAIRE QUI ENVOIE DES JOLIS REFLETS DANS LA PIECE Isabelle, France
+Ravie
+Vérifier: 5 sur 5 étoiles. 5 Avec son abat-jour noir je craignais qu’il n'assombrisse la pièce mais pas du tout.
+Son pied couleur or rend la lampe très «stylish» et l’originalité de l’abat-jour rend la lampe distinguée.
+Je suis amoureuse de ma lampe😍. Isabelle, France
+Très déco ! Interrupteur très bien positionné
+Vérifier: 5 sur 5 étoiles. 5 Contrairement à mes craintes(mauvaise expérience avec une autre marque) le pied est solide et les parties vissées sont suffisamment larges pour être parfaitement stables.
+Bel abat-jour !
+Ensemble parfait ! Nicole, France
+Voir les produits précédents Voir les produits suivants
+Afficher tous les avis
+4.6 Vérifier: 4.6 sur 5 étoiles. Nombre total d'avis: 34 Note globale
+34 Avis
+Afficher tous les avis
+Accessoires pour NYMÖ / SKAFTET
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Lampadaires 59
+Lampes à poser 85
+Abat-jour, pieds et câbles 69
+Suspensions et plafonniers 100
+Tout Luminaires
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

@@ -1,0 +1,207 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Rangements","item":"https://www.ikea.com/fr/fr/cat/rangement-st001/"},{"@type":"ListItem","position":3,"name":"Bibliothèques et étagères","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-et-etageres-st002/"},{"@type":"ListItem","position":4,"name":"Bibliothèques","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-10382/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"63"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Bibliothèques","color":"blanc","depth":"28 cm","description":"BILLY Bibliothèque - blanc 40x28x202 cm. Une bibliothèque étroite permet d'utiliser au mieux l'espace au mur, même sur de petites surfaces. Tablettes réglables : à placer selon vos besoins. Demande une hauteur sous plafond de 205 cm minimum. 1 tablette fixe et 4 réglables incluses.","height":"202 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1590291_pe1038930_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1237571_pe918025_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1237512_pe918001_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1237565_pe918022_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__0723334_pe733916_s5.jpg","height":"2000px","width":"2000px"}],"material":"Bois (panneau inclus)","mpn":"505.220.40","name":"BILLY Bibliothèque - blanc 40x28x202 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"49.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/billy-bibliotheque-blanc-50522040/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Sonia"},"datePublished":"2026-12-06","name":"Bibliotheque Billy","reviewBody":"Une pure merveille, cette couleur est juste magnifique...merci ikea","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Antoine"},"datePublished":"2026-12-06","name":"très beau rendu et facile à monter","reviewBody":"la BILLY est très simple et rapide à monter. le rendu une fois montée est top, je recommande !","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Daniel"},"datePublished":"2026-12-05","name":"Billy","reviewBody":"Bon produit mais pour les angles ce n'est pas pratique les angles ne correspond pas au mur perte de place a la place d'en gagné. \nDonner moi la mode d'emploi","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Emilie"},"datePublished":"2026-12-05","name":"Facile à monter","reviewBody":"Toujours aussi pratique et facile à monter. Aucun problème avec la largeur 40cm en revanche pour la largeur 80cm il faudrait prévoir de quoi fixer le fond à l'étagère centrale pour éviter qu'il ne baille.","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Dr Can"},"datePublished":"2026-12-04","name":"Bibiothèque Billy, blanc","reviewBody":"Excellent produit, facile à monter, ma fille l'utilise comme armoire","reviewRating":
+BILLY bibliothèque, blanc, 40x28x202 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+BLACK FRIDAY : Jusqu'à -30% sur une sélection de produits
+Produits
+Rangements
+Bibliothèques et étagères
+Bibliothèques
+BILLY Bibliothèque
+5 images de BILLY
+Ignorer les images
+Tous
+Autres produits BILLY série BILLY Bibliothèque, blanc, 40x28x202 cm
+49 , 99 € Prix 49,99€
+Dont Éco-part de 2,20€
+Prix exclusif magasin Vérifier: 4.5 sur 5 étoiles. Nombre total d'avis: 63 (63)
+Choisissez couleur :
+Blanc
+Concevoir soi-même
+Créez votre propre bibliothèque BILLY
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+BILLY
+505.220.40
+La bibliothèque BILLY est une icône intemporelle. Grâce à sa versatilité, vous pouvez l'utiliser de différentes façons chez vous, que vous y mettiez des livres ou d'autres petits objets du quotidien.
+Designer Gillis Lundgren
+En savoir plus
+Matériaux et entretien
+Matériau
+Composants principaux/ Face de socle:
+Panneau de particules, papier métallisé
+Côté:
+Panneau de particules, papier métallisé, Bord en plastique, Bord en plastique
+Dos:
+Panneau de fibres de bois, peinture laque, papier métallisé
+Entretien
+Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Montage et documents
+Notice de montage
+BILLY Bibliothèque 505.220.40
+Conseils et conseils d’entretien
+BILLY Bibliothèque 505.220.40
+Une bibliothèque étroite permet d'utiliser au mieux l'espace au mur, même sur de petites surfaces.
+Tablettes réglables : à placer selon vos besoins.
+Un seul élément peut servir de rangement dans un espace restreint ou servir de base pour une solution de rangement plus importante lorsque les besoins évoluent.
+Designer Gillis Lundgren
+Fabricant : IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Bon à savoir
+Demande une hauteur sous plafond de 205 cm minimum.
+N'oubliez pas de laisser suffisamment d'espace entre le haut du meuble et le plafond pour pouvoir fixer le produit au mur.
+1 tablette fixe et 4 réglables incluses.
+A compléter par les ferrures d'angle BILLY pour obtenir un élément d'angle stable.
+Peut être complété par des portes, disponibles dans différents designs et coloris.
+Peut être complété par des tablettes supplémentaires pour plus d'espace de rangement.
+Peut être complété par le surmeuble BILLY de la même largeur pour obtenir plus d'espace de rangement.
+Le produit est recyclable ou peut servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets.
+Matériaux et entretien
+Matériau
+Composants principaux/ Face de socle:
+Panneau de particules, papier métallisé
+Côté:
+Panneau de particules, papier métallisé, Bord en plastique, Bord en plastique
+Dos:
+Panneau de fibres de bois, peinture laque, papier métallisé
+Entretien
+Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Sécurité et conformité
+ATTENTION ! Risque de basculement : ce produit doit être correctement fixé. Utiliser des vis et des chevilles adaptées à votre intérieur. En cas de doute, demander conseil à un vendeur spécialisé.
+Montage et documents
+Notice de montage
+BILLY Bibliothèque 505.220.40
+Conseils et conseils d’entretien
+BILLY Bibliothèque 505.220.40
+Dimensions
+Largeur 40 cm
+Profondeur 28 cm
+Hauteur 202 cm
+Charge max./tablette 14 kg
+Emballage
+1 × BILLY
+Bibliothèque
+505.220.40
+Largeur: 39 cm
+Hauteur: 7 cm
+Longueur: 206 cm
+Poids: 26.60 kg
+Avis
+Bibliotheque Billy Sonia Une pure merveille, cette couleur est juste magnifique...merci ikea 5
+très beau rendu et facile à monter Antoine la BILLY est très simple et rapide à monter. le rendu une fois montée est top, je recommande ! 5
+Billy Daniel Bon produit mais pour les angles ce n'est pas pratique les angles ne correspond pas au mur perte de place a la place d'en gagné.
+Donner moi la mode d'emploi 4
+Facile à monter Emilie Toujours aussi pratique et facile à monter. Aucun problème avec la largeur 40cm en revanche pour la largeur 80cm il faudrait prévoir de quoi fixer le fond à l'étagère centrale pour éviter qu'il ne baille. 4
+Bibiothèque Billy, blanc Dr Can Excellent produit, facile à monter, ma fille l'utilise comme armoire 5
+Top Herve Très bien conçu et prix très attractif 5
+Baisse qualité Sandra Étagère bcp moins solides que celles achetées il y a qq années ...( Support étagère, présence de plastique au lieu e metal) Déçue de mon achat ... 2
+Parfait ! (Mais...) Claude Parfait en raison de la promotion, le prix habituel est un peu trop cher sinon.
+Donc bon rapport-qualité-prix avec promo et 4 étoiles seulement en temps normal 5
+Très pratique! Martine Jolie bibliothèque utile et esthétique, sans occuper trop d'espace, très fonctionnelle, permet de ranger de nombreux livres. 5
+Très pratique pour rangement Saloua Super achat très pratique pour rangement dans n’importe quelle pièce de la maison autant une chambre que la buanderie ou autre 5
+Bibliothèque Jean Paul Montage assez facile mais meuble qui reste lourd 3
+Bonne bibliothèque Amélie Meuble très facile à monter. Le design est simple mais efficace. 5
+Simple et efficace Emmanuelle Bon rapport qualité prix
+Montage facile et rapide 5
+Trés bien Florence Bibliothèque parfaite 5
+Élément de bibliothèque Jean-Christophe Rapport qualité prix extra. Élément de bibliothèque de bonnes dimensions. Bien utile. 5
+Placage chêne Xavier J’avais acheté 5 bibliothèques Billy en coloris chêne il y a 4 ans
+Je viens d’en reprendre 5 et je déplore la baisse de qualité de la finition
+Le placage précédent était vraiment beau car avec un vrai placage bois naturel
+Le placage a été modifié par un placage effet chêne qui enlève tout le cachet de la version précédente
+C’est vraiment dommage et regrettable 3
+On est partie sur une bibliothèque angle on est ressortit avec trois étagère Valerie On a demandé une bibliothèque d’angle et on ressort avec trois étagère plus chère que la bibliothèque 1
+Très bien Michel Très satisfait de cet achat 5
+Billy Nora Parfait franchement rien à dire de plus 5
+Aberrant ! Imane Au lieu d’avoir 2 planches opposées nous avons exactement les mêmes donc impossible de monter le meuble 1
+Avis clients
+4.5 Vérifier: 4.5 sur 5 étoiles. Nombre total d'avis: 63 Note globale
+63 Avis
+Afficher tous les avis
+Ignorer les avis clients Bibliotheque Billy
+Vérifier: 5 sur 5 étoiles. 5 Une pure merveille, cette couleur est juste magnifique...merci ikea Sonia, France
+très beau rendu et facile à monter
+Vérifier: 5 sur 5 étoiles. 5 la BILLY est très simple et rapide à monter. le rendu une fois montée est top, je recommande ! Antoine, France
+Très pratique!
+Vérifier: 5 sur 5 étoiles. 5 Jolie bibliothèque utile et esthétique, sans occuper trop d'espace, très fonctionnelle, permet de ranger de nombreux livres. Martine, France
+Voir les produits précédents Voir les produits suivants
+Afficher tous les avis
+4.5 Vérifier: 4.5 sur 5 étoiles. Nombre total d'avis: 63 Note globale
+63 Avis
+Afficher tous les avis
+Accessoires pour BILLY
+Afficher tous les accessoires
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Bibliothèques 303
+Étagère cube et cube de rangement 281
+Meubles étagères 293
+Bibliothèques BILLY 150
+Tout Bibliothèques et étagères
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits Bibliothèques BILLY
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

@@ -1,0 +1,221 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Rangements","item":"https://www.ikea.com/fr/fr/cat/rangement-st001/"},{"@type":"ListItem","position":3,"name":"Bibliothèques et étagères","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-et-etageres-st002/"},{"@type":"ListItem","position":4,"name":"Meubles étagères","item":"https://www.ikea.com/fr/fr/cat/meuble-etagere-11465/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"2782"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Meubles étagères","color":"blanc","depth":"39 cm","description":"KALLAX Étagère - blanc 77x147 cm. Le design simple et les lignes épurées de la KALLAX permettent de lui trouver facilement une place n'importe où dans la maison. Vous pouvez choisir de l'installer à la verticale comme une étagère ou à l'horizontal comme un buffet. Structure KALLAX vendue séparément.","height":"146.5 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__0644757_pe702939_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1084790_pe859876_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1084796_pe859882_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1051325_pe845148_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1099106_pe865602_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1106842_pe868819_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1117445_pe872744_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1106846_pe868822_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/kallax-etagere-blanc__1215327_pe911964_s5.jpg","height":"2000px","width":"2000px"}],"material":"Bois (panneau inclus)","mpn":"802.758.87","name":"KALLAX Étagère - blanc 77x147 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","priceSpecification":[{"@type":"UnitPriceSpecification","price":"59.99","priceCurrency":"EUR","validFrom":"2026-09-01Z","validThrough":"2027-08-31Z"},{"@type":"UnitPriceSpecification","price":"74.99","priceCurrency":"EUR","priceType":"https://schema.org/StrikethroughPrice"}],"seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/kallax-etagere-blanc-80275887/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Annick"},"datePublished":"2026-12-06","name":"Etagere bibliothèque pour mes petits enfants","reviewBody":"Remplit parfaitement sa fonction,juste ce qu'il fallait pour organiser livres et jeux dans la salle de jeux","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Maheva"},"datePublished":"2026-12-06","name":"Idéal pour une salle de jeux ","reviewBody":"Indémodable, peut se recycler dans n’importe quelle pièce. ","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"
+KALLAX Étagère, blanc, 77x147 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+BLACK FRIDAY : Jusqu'à -30% sur une sélection de produits
+Produits
+Rangements
+Bibliothèques et étagères
+Meubles étagères
+KALLAX Étagère
+9 images de KALLAX
+Ignorer les images
+Top ventes
+Tous
+Autres produits KALLAX série Prix baissé
+KALLAX Étagère, blanc, 77x147 cm
+74 , 99 € Ancien prix 74,99€ 59 , 99 € Prix 59,99€
+Ancien prix: 74,99€
+Prix valable depuis le 1 sept. 2026
+Dont Éco-part de 2,20€
+Vérifier: 4.7 sur 5 étoiles. Nombre total d'avis: 2782 (2782)
+Structure KALLAX vendue séparément.
+Choisissez couleur :
+Blanc
+Concevoir soi-même
+Personnalisez KALLAX à l'aide de notre outil de conception commerciale
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+-50% sur le deuxième insert KALLAX acheté !
+Jusqu'au 5/01/2027, pour l'achat d'un insert KALLAX, le 2è insert est à -50% (mixable, sur le moins cher des deux).
+Aperçu Description produit Dimensions
+KALLAX
+802.758.87
+À la verticale ou à l'horizontale, la série KALLAX s'adapte à vos envies, à votre espace et à votre budget. Personnalisez votre étagère avec des boîtes et des accessoires en fonction de vos besoins.
+Designer Tord Björklund
+En savoir plus
+Matériaux et entretien
+Matériau
+Panneau de particules, Panneau de fibres de bois, peinture acrylique, Carton nid d'abeille (100 % recyclé), Bord en plastique
+Entretien
+Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Montage et documents
+Notice de montage
+KALLAX Étagère 802.758.87
+Conseils et conseils d’entretien
+KALLAX Étagère 802.758.87
+Le design simple et les lignes épurées de la KALLAX permettent de lui trouver facilement une place n'importe où dans la maison.
+Vous pouvez choisir de l'installer à la verticale comme une étagère ou à l'horizontal comme un buffet.
+Exposez vos objets préférés sur les étagères ouvertes ou ajoutez des accessoires pour personnaliser votre solution avec des rangements fermés.
+Designer Tord Björklund
+Bon à savoir
+Ce meuble peut supporter une charge maximale de 25 kg sur sa partie supérieure.
+Facile à assortir à d'autres meubles de la série LACK, dont le style intemporel et le matériau sont les mêmes que KALLAX.
+Structure KALLAX vendue séparément.
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Panneau de particules, Panneau de fibres de bois, peinture acrylique, Carton nid d'abeille (100 % recyclé), Bord en plastique
+Entretien
+Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Fiche produit : qualité et caractéristiques environnementales
+Selon le fournisseur, les caractéristiques environnementales de ce produit peuvent varier.
+Fournisseur 10973
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.83 % de matières recyclées
+Fournisseur 12013
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.83 % de matières recyclées
+Fournisseur 14729
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.83 % de matières recyclées
+Fournisseur 20259
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.83 % de matières recyclées
+Fournisseur 21375
+Produit Incorporation de matière recyclée
+produit comportant au moins 4.83 % de matières recyclées
+Dernière mise à jour
+15 oct. 2026
+Télécharger les dernières données (au format Excel)
+Où puis-je trouver les coordonnées du fournisseur ?
+Sécurité et conformité
+ATTENTION ! Risque de basculement : ce produit doit être correctement fixé. Utiliser des vis et des chevilles adaptées à votre intérieur. En cas de doute, demander conseil à un vendeur spécialisé.
+Montage et documents
+Notice de montage
+KALLAX Étagère 802.758.87
+Conseils et conseils d’entretien
+KALLAX Étagère 802.758.87
+Dimensions
+Largeur 76.5 cm
+Profondeur 39 cm
+Hauteur 146.5 cm
+Charge max./tablette 13 kg
+Emballage
+1 × KALLAX
+Étagère
+802.758.87
+Largeur: 41 cm
+Hauteur: 16 cm
+Longueur: 150 cm
+Poids: 20.30 kg
+Avis
+Etagere bibliothèque pour mes petits enfants Annick Remplit parfaitement sa fonction,juste ce qu'il fallait pour organiser livres et jeux dans la salle de jeux 5
+Idéal pour une salle de jeux Maheva Indémodable, peut se recycler dans n’importe quelle pièce. 5
+Meuble bibliotheque Annie Excellent achat 5
+Parfait Virginie Le KALLAX 8 case est super pratique pour un rangement simple dans un bureau ou un chambre 5
+Super étagère Marie-Claire Facile à monter, très pratique et élégante 5
+Étagères Annick Très bien et facile à monter 5
+Jamais déçue Anne Cela fait des années que j’en avais commander une en 12 cases.
+J’ai pris une plus petite et toujours aussi robuste! C’est un très bon produit
+Je recommande 5
+Intemporel modulable et pratique Anne Modulable, customisable, pratique, solide qui peut être installé dans toutes les pièces de la maison. 5
+Déçue Veronique C'était l'achat de la 3eme étagère KALLAX. Nous sommes aperçus qu'elle n'a pas la même dimension que celles achetées il y a plusieurs années. Catastrophe car il s'agissait de faire un ensemble.
+Un choix économique assurément de diminuer le plateau du haut et bas.
+Vraiment déçue 3
+Beau rendu mais certainement fragile Aurelia Le rendu gris/bois est très joli. Cependant après quelques semaines d'utilisation, je crains que la couleur grise soit fragile (des rayures apparaissent dessus en posant des objets).
+Il est dommage que les accessoires kallax à mettre dans les étagères n'existent qu'en blanc, sauf les tiroirs je n'ai donc pu mettre que des tiroirs couleur bois 4
+très beau Sara facile à monter 5
+Rangement efficace Alain Bon rapport qualité /prix 4
+Kallax Frederic Joli meuble , le bois est epais 4
+Pratique et costaud Sylvia Base de rangement tellement pratique et intégrable dans tout style de déco! Facile à personnaliser avec tous ses accessoires et à un prix imbattable ! 5
+Super étagère Jimmy Super meuble je m’en sert de meuble télé idéal dans mon salon 5
+Parfait Aurore Nous avons pu composer les casiers comme nous voulions. 5
+kallax top ! Nathalie pratique et peu cher .. et cette etagere peux se transformer en meuble tv ou etagere en un rien de temps 5
+Parfait solide et indémodable Souhila Je recommande 5
+Étagère très pratique Florence Etagere tres pratique avec les paniers de rangement qui vont avec. Plus rien ne traîne, tout est caché. Gain de place dans ma maison. Facile à monter et résistant. J ai d autres meubles kallax depuis plusieurs années et j en suis contente 5
+Solide et efficace Gwenola Belle épaisseur. Solide. 5
+Avis clients
+4.7 Vérifier: 4.7 sur 5 étoiles. Nombre total d'avis: 2782 Note globale
+2782 Avis
+Afficher tous les avis
+Ignorer les avis clients Etagere bibliothèque pour mes petits enfants
+Vérifier: 5 sur 5 étoiles. 5 Remplit parfaitement sa fonction,juste ce qu'il fallait pour organiser livres et jeux dans la salle de jeux Annick, France
+Parfait
+Vérifier: 5 sur 5 étoiles. 5 Le KALLAX 8 case est super pratique pour un rangement simple dans un bureau ou un chambre Virginie, France
+Jamais déçue
+Vérifier: 5 sur 5 étoiles. 5 Cela fait des années que j’en avais commander une en 12 cases.
+J’ai pris une plus petite et toujours aussi robuste! C’est un très bon produit
+Je recommande Anne, France
+Voir les produits précédents Voir les produits suivants
+Afficher tous les avis
+4.7 Vérifier: 4.7 sur 5 étoiles. Nombre total d'avis: 2782 Note globale
+2782 Avis
+Afficher tous les avis
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Meubles étagères 293
+Étagère cube et cube de rangement 281
+Bibliothèques 303
+Etagères KALLAX 166
+Tout Bibliothèques et étagères
+Nous vous recommandons
+Informations sur la qualité
+L'aspect et la qualité
+À première vue, KALLAX est une simple étagère, mais nous l'avons pensée dans les moindre détails. La surface lisse et les coins arrondis la rendent attrayante et agréable au toucher. Nous avons aussi fait en sorte que les tablettes soient parfaitement alignées pour lui donner un aspect harmonieux. En bref, KALLAX a été parfaitement pensée et renvoie une véritable impression de qualité et de solidité, pour un résultat esthétique et intemporel.
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits Etagères KALLAX
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

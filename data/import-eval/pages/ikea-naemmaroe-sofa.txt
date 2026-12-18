@@ -1,0 +1,180 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Aménagement extérieur","item":"https://www.ikea.com/fr/fr/cat/mobilier-et-accessoires-dexterieur-od001/"},{"@type":"ListItem","position":3,"name":"Mobilier de jardin","item":"https://www.ikea.com/fr/fr/cat/mobilier-de-jardin-od003/"},{"@type":"ListItem","position":4,"name":"Canapés et fauteuils d'extérieurs","item":"https://www.ikea.com/fr/fr/cat/canapes-et-fauteuils-dexterieurs-700350/"},{"@type":"ListItem","position":5,"name":"Canapés de jardin","item":"https://www.ikea.com/fr/fr/cat/canapes-exterieurs-21959/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Canapés de jardin","depth":"74 cm","description":"NÄMMARÖ Canapé 3 places - extérieur avec repose-pied/teinté brun clair 210 cm. Vous pouvez rendre votre canapé plus confortable et le personnaliser en ajoutant des coussins décoratifs de tailles, couleurs et motifs différents. IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com","height":"70 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/naemmaroe-canape-3-places-exterieur-avec-repose-pied-teinte-brun-clair__1430143_pe982033_s5.jpg","height":"2000px","width":"2000px"}],"mpn":"395.793.11","name":"NÄMMARÖ Canapé 3 places - extérieur avec repose-pied/teinté brun clair 210 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"405","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/naemmaroe-canape-3-places-exterieur-avec-repose-pied-teinte-brun-clair-s39579311/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Claude"},"datePublished":"2026-07-17","name":"Assemblage très facile","reviewBody":"L’aspect général du canapé est solide et élégant. Le montage est rapide et facile. La durabilité comme mobilier extérieur reste à vérifier… Seule réserve: le prix additionnel des coussins est très (trop) élevé !","reviewRating":{"@type":"Rating","ratingValue":5}}],"sku":"395.793.11","url":"https://www.ikea.com/fr/fr/p/naemmaroe-canape-3-places-exterieur-avec-repose-pied-teinte-brun-clair-s39579311/","width":"210 cm"}
+NÄMMARÖ canapé 3 places, extérieur avec repose-pied/teinté brun clair, 210 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+BLACK FRIDAY : Jusqu'à -30% sur une sélection de produits
+Produits
+Aménagement extérieur
+Mobilier de jardin
+Canapés et fauteuils d'extérieurs
+Canapés de jardin
+NÄMMARÖ Canapé 3 places
+2 images de NÄMMARÖ
+Ignorer les images
+Sorry, your browser doesn’t support embedded videos. play
+Découvrez le canapé 3 places NÄMMARÖ dans cette vitrine extérieure. Situé sur une terrasse, la vidéo capture le design des canapés sous tous les angles. Les caractéristiques mises en avant incluent un dossier réglable pour un confort personnalisé et des matériaux durables conçus pour résister à diverses conditions météorologiques. La présentation met en avant la polyvalence des canapés et son adéquation à long terme pour les espaces de vie extérieurs.
+NÄMMARÖ Canapé 3 places, extérieur avec repose-pied/teinté brun clair, 210 cm
+Tous
+Autres produits NÄMMARÖ série NÄMMARÖ Canapé 3 places, extérieur avec repose-pied/teinté brun clair, 210 cm
+405 € Prix 405€
+Dont Éco-part de 4,14€
+Vérifier: 5 sur 5 étoiles. Nombre total d'avis: 1 (1)
+Choisissez couleur :
+Teinté brun clair
+Choisissez dimensions
+210 cm
+264 cm + 130 € 130€
+264 cm
+Choisissez Coussin Nämmarö teinté brun clair
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions Ce qui est inclus
+NÄMMARÖ
+395.793.11
+Aménagez un confortable salon à l'extérieur grâce à la série NÄMMARÖ. Elle offre tout ce dont vous avez besoin pour la détente, les dîners qui se prolongent et les fêtes d'été, que ce soir sur un balcon, une terrasse ou dans un jardin.
+En savoir plus
+Matériaux et entretien
+Matériau
+Module siège canapé modulable, ext Assise/ Barre de soutien/ Pied:
+acacia massif, Teinture acrylique
+Traverse supérieure/ Traverse inférieure:
+acacia massif, Teinture acrylique, acacia massif, Teinture acrylique
+Dossier pour canapé modulable, ext acacia massif, Teinture acrylique
+Montage et documents
+Notice de montage
+NÄMMARÖ Module siège canapé modulable, ext 105.102.99 NÄMMARÖ Module siège canapé modulable, ext 105.102.99 NÄMMARÖ Dossier pour canapé modulable, ext 605.103.05
+Conseils et conseils d’entretien
+NÄMMARÖ Module siège canapé modulable, ext 105.102.99 NÄMMARÖ Dossier pour canapé modulable, ext 605.103.05
+Sorry, your browser doesn’t support embedded videos. play
+Découvrez le canapé 3 places NÄMMARÖ dans cette vitrine extérieure. Situé sur une terrasse, la vidéo capture le design des canapés sous tous les angles. Les caractéristiques mises en avant incluent un dossier réglable pour un confort personnalisé et des matériaux durables conçus pour résister à diverses conditions météorologiques. La présentation met en avant la polyvalence des canapés et son adéquation à long terme pour les espaces de vie extérieurs.
+NÄMMARÖ Canapé 3 places, extérieur avec repose-pied/teinté brun clair, 210 cm
+Vous pouvez rendre votre canapé plus confortable et le personnaliser en ajoutant des coussins décoratifs de tailles, couleurs et motifs différents.
+Ce meuble est en acacia, un matériau naturellement résistant du fait de sa forte densité de fibres de bois.
+Associez les différents produits de la série NÄMMARÖ pour obtenir un coin extérieur au style coordonné, idéal pour manger, se reposer et passer du temps en famille.
+Le design intemporel permet d'accorder facilement ce mobilier à de très nombreux styles et environnements.
+Le mobilier a été prétraité pour le protéger du soleil, de la pluie, de la saleté et de l'usure.
+Afficher plus
+Bon à savoir
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Module siège canapé modulable, ext Assise/ Barre de soutien/ Pied:
+acacia massif, Teinture acrylique
+Traverse supérieure/ Traverse inférieure:
+acacia massif, Teinture acrylique, acacia massif, Teinture acrylique
+Dossier pour canapé modulable, ext acacia massif, Teinture acrylique
+Montage et documents
+Notice de montage
+NÄMMARÖ Module siège canapé modulable, ext 105.102.99 NÄMMARÖ Module siège canapé modulable, ext 105.102.99 NÄMMARÖ Dossier pour canapé modulable, ext 605.103.05
+Conseils et conseils d’entretien
+NÄMMARÖ Module siège canapé modulable, ext 105.102.99 NÄMMARÖ Dossier pour canapé modulable, ext 605.103.05
+Dimensions
+Largeur 210 cm
+Profondeur 74 cm
+Profondeur max. 137 cm
+Hauteur 70 cm
+Prof. assise 61 cm
+Prof. assise max. 124 cm
+Haut. assise 30 cm
+Largeur du module 63 cm
+Emballage
+Ce produit se compose de 9 colis
+4 × NÄMMARÖ
+Module siège canapé modulable, ext
+105.102.99
+Largeur: 65 cm
+Hauteur: 7 cm
+Longueur: 66 cm
+Poids: 8.61 kg
+5 × NÄMMARÖ
+Dossier pour canapé modulable, ext
+605.103.05
+Largeur: 43 cm
+Hauteur: 5 cm
+Longueur: 67 cm
+Poids: 3.06 kg
+Ce produit est composé de plusieurs éléments. Vous en trouverez ci-dessous le détail.
+4 x Module siège canapé modulable, ext NÄMMARÖ 63x63 cm 105.102.99
+5 x Dossier pour canapé modulable, ext NÄMMARÖ 60x56 cm 605.103.05
+Avis
+Assemblage très facile Claude L’aspect général du canapé est solide et élégant. Le montage est rapide et facile. La durabilité comme mobilier extérieur reste à vérifier… Seule réserve: le prix additionnel des coussins est très (trop) élevé ! 5
+Avis clients
+5 Vérifier: 5 sur 5 étoiles. Nombre total d'avis: 1 Note globale
+1 Avis
+Afficher tous les avis
+Afficher tous les avis
+5 Vérifier: 5 sur 5 étoiles. Nombre total d'avis: 1 Note globale
+1 Avis
+Afficher tous les avis
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Canapés de jardin 57
+Bancs d'extérieur 8
+Ensembles de salons de jardin 18
+NÄMMARÖ série 74
+Tout Canapés et fauteuils d'extérieurs
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits NÄMMARÖ série
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

@@ -1,0 +1,90 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Rangements","item":"https://www.ikea.com/fr/fr/cat/rangement-st001/"},{"@type":"ListItem","position":3,"name":"Bibliothèques et étagères","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-et-etageres-st002/"},{"@type":"ListItem","position":4,"name":"Bibliothèques","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-10382/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"63"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Bibliothèques","color":"beige, brun","depth":"28 cm","description":"BILLY Bibliothèque - motif chêne 40x28x202 cm. BILLY est une bibliothèque versatile, qui peut aussi servir de simple étagère de rangement, est trouve facilement sa place dans tous les intérieurs. Demande une hauteur sous plafond de 205 cm minimum. 1 tablette fixe et 4 réglables incluses.","height":"202 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-motif-chene__1590302_pe1038941_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-motif-chene__1104320_pe867606_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-motif-chene__1104326_pe867613_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-motif-chene__1104315_pe867605_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-motif-chene__0723334_pe733916_s5.jpg","height":"2000px","width":"2000px"}],"material":"Bois (panneau inclus)","mpn":"604.773.82","name":"BILLY Bibliothèque - motif chêne 40x28x202 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"54.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/billy-bibliotheque-motif-chene-60477382/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Sonia"},"datePublished":"2026-12-06","name":"Bibliotheque Billy","reviewBody":"Une pure merveille, cette couleur est juste magnifique...merci ikea","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Antoine"},"datePublished":"2026-12-06","name":"très beau rendu et facile à monter","reviewBody":"la BILLY est très simple et rapide à monter. le rendu une fois montée est top, je recommande !","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Daniel"},"datePublished":"2026-12-05","name":"Billy","reviewBody":"Bon produit mais pour les angles ce n'est pas pratique les angles ne correspond pas au mur perte de place a la place d'en gagné. \nDonner moi la mode d'emploi","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Emilie"},"datePublished":"2026-12-05","name":"Facile à monter","reviewBody":"Toujours aussi pratique et facile à monter. Aucun problème avec la largeur 40cm en revanche pour la largeur 80cm il faudrait prévoir de quoi fixer le fond à l'étagère centrale pour éviter qu'il ne baille.","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Dr Can"},"datePublished":"2026-12-04","name":"Bibiothèque Billy, blanc","reviewBody":"Excellent produit, facile à mon
+BILLY bibliothèque, motif chêne, 40x28x202 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+BLACK FRIDAY : Jusqu'à -30% sur une sélection de produits
+Produits
+Rangements
+Bibliothèques et étagères
+Bibliothèques
+BILLY Bibliothèque
+6 images de BILLY
+Ignorer les images
+Sorry, your browser doesn’t support embedded videos. play
+Cette vidéo présente une caractéristique de la bibliothèque IKEA BONY, un meuble populaire pour le rangement et l’organisation. La vidéo montre comment assembler et disposer des articles sur plusieurs étagères, en mettant l’accent sur la nature personnalisable de la bibliothèque. Il met en évidence le processus d’ajout et de retrait de livres ou d’objets avec facilité, grâce à sa construction robuste et à ses étagères réglables. La vidéo présente également différents styles de design d’intérieur, illustrant comment la bibliothèque BILLY peut s’intégrer parfaitement dans divers décors de décoration intérieure.
+BILLY Bibliothèque, motif chêne, 40x28x202 cm
+Tous
+Autres produits BILLY série BILLY Bibliothèque, motif chêne, 40x28x202 cm
+54 , 99 € Prix 54,99€
+Dont Éco-part de 2,20€
+Vérifier: 4.5 sur 5 étoiles. Nombre total d'avis: 63 (63)
+Choisissez couleur :
+Motif chêne
+Concevoir soi-même
+Créez votre propre bibliothèque BILLY
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+BILLY
+604.773.82
+La bibliothèque BILLY est une icône intemporelle. Grâce à sa versatilité, vous pouvez l'utiliser de différentes façons chez vous, que vous y mettiez des livres ou d'autres petits objets du quotidien.
+Sorry, your browser doesn’t support embedded videos. play
+Cette vidéo présente une caractéristique de la bibliothèque IKEA BONY, un meuble populaire pour le rangement et l’organisation. La vidéo montre comment assembler et disposer des articles sur plusieurs étagères, en mettant l’accent sur la nature personnalisable de la bibliothèque. Il met en évidence le processus d’ajout et de retrait de livres ou d’objets avec facilité, grâce à sa construction robuste et à ses étagères réglables. La vidéo présente également différents styles de design d’intérieur, illustrant comment la bibliothèque BILLY peut s’intégrer parfaitement dans divers décors de décoration intérieure.
+BILLY Bibliothèque, motif chêne, 40x28x202 cm
+BILLY est une bibliothèque versatile, qui peut aussi servir de simple étagère de rangement, est trouve facilement sa place dans tous les intérieurs.
+Les tablettes peu profondes et ajustables permettent de personnaliser votre BILLY et de l'utiliser comme vous le souhaitez : pour mettre des souvenirs, des objets du quotidien ou de collection.
+BILLY a un design simple et intemporel, facile à personnaliser en y ajoutant des boîtes, des éclairages et vos objets préférés.
+Afficher plus
+Bon à savoir
+Demande une hauteur sous plafond de 205 cm minimum.
+N'oubliez pas de laisser suffisamment d'espace entre le haut du meuble et le plafond pour pouvoir fixer le produit au mur.
+1 tablette fixe et 4 réglables incluses.
+A compléter par les ferrures d'angle BILLY pour obtenir un élément d'angle stable.
+Peut être complété par des portes, disponibles dans différents designs et coloris.
+Peut être complété par des tablettes supplémentaires pour plus d'espace de rangement.
+Peut être complété par le surmeuble BILLY de la même largeur pour obtenir plus d'espace de rangement.
+Le produit est recyclable ou peut servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets.
+Matériaux et entretien
+Matériau
+Conseils et conseils d’entretien
+BILLY Bibliothèque 604.773.82
+Dimensions
+Largeur 40 cm
+Profondeur 28 cm
+Hauteur 202 cm
+Charge max./tablette 14 kg
+Emballage
+1 × BILLY
+Bibliothèque
+604.773.82
+Largeur: 39 cm
+Hauteur: 7 cm
+Longueur: 207 cm
+Poids: 26.15 kg
+Avis
+Bibliotheque Billy Sonia Une pure merveille, cette couleur est juste magnifique...merci ikea 5
+Billy Daniel Bon produit mais pour les angles ce n'est pas pratique les angles ne correspond pas au mur perte de place a la place d'en gagné.
+Donner moi la mode d'emploi 4
+Facile à monter Emilie Toujours aussi pratique et facile à monter. Aucun problème avec la largeur 40cm en revanche pour la largeur 80cm il faudrait prévoir de quoi fixer le fond à l'étagère centrale pour éviter qu'il ne baille. 4
+Bibiothèque Billy, blanc Dr Can Excellent produit, facile à monter, ma fille l'utilise comme armoire 5
+Top Herve Très bien conçu et prix très attractif 5
+Baisse qualité Sandra Étagère bcp moins solides que celles achetées il y a qq années ...( Support étagère, présence de plastique au lieu e metal) Déçue de mon achat ... 2
+Montage facile et rapide 5
+Trés bien Florence Bibliothèque parfaite 5
+Élément de bibliothèque Jean-Christophe Rapport qualité prix extra. Élément de bibliothèque de bonnes dimensions. Bien utile. 5
+Placage chêne Xavier J’avais acheté 5 bibliothèques Billy en coloris chêne il y a 4 ans
+Je viens d’en reprendre 5 et je déplore la baisse de qualité de la finition
+Le placage précédent était vraiment beau car avec un vrai placage bois naturel

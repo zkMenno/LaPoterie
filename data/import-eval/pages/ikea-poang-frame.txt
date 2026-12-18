@@ -1,0 +1,162 @@
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"3.9","reviewCount":"12"},"brand":{"@type":"Brand","name":"IKEA"},"color":"beige","depth":"82 cm","description":"POÄNG Structure fauteuil - plaqué bouleau. Se démonte pour être recyclé ou servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets. Ce siège est destiné à un usage domestique et a été testé en conformité avec la norme EN 12520.","height":"94 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/poaeng-structure-fauteuil-plaque-bouleau__65988_pe177918_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/poaeng-structure-fauteuil-plaque-bouleau__1517312_pe1012245_s5.jpg","height":"2000px","width":"2000px"}],"mpn":"813.058.07","name":"POÄNG Structure fauteuil - plaqué bouleau","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","priceSpecification":[{"@type":"UnitPriceSpecification","price":"45","priceCurrency":"EUR","validFrom":"2026-10-01Z","validThrough":"2027-08-31Z"},{"@type":"UnitPriceSpecification","price":"65","priceCurrency":"EUR","priceType":"https://schema.org/StrikethroughPrice"}],"seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/poaeng-structure-fauteuil-plaque-bouleau-81305807/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Anonymous"},"datePublished":"2026-12-05","name":"Poang ,super ","reviewBody":"Bon matériel solide et bon rendu ","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Jocelyne"},"datePublished":"2026-10-22","name":"Pas de problème ","reviewBody":"L'ossature de ce fauteuil semble fragile mais assuré tout de même un confort appreciable","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Client anonyme"},"datePublished":"2026-08-18","name":"Grosse déception","reviewBody":"J'avais les anciennes générations de ces fauteuils. J'étais totalement satisfaite !! Malheureusement, j'ai ce fauteuil nouvelle génération depuis 15 jours, la mousse du coussin est déjà tassée !! Et je sens la latte de l'assise ! De plus au niveau de la tête cela revient trop vers l'avant et est gênant pour les cervicales. Bref énorme déception sur ce produit","reviewRating":{"@type":"Rating","ratingValue":1}},{"@type":"Review","author":{"@type":"Person","name":"Veronique"},"datePublished":"2026-04-21","name":"Bon produit","reviewBody":"Fauteuil facile à monter.\nLe plaquage est lisse sur toute la surface mais il faut faire attention aux échardes sur certains angles.\nSachant que Ikea met l'accent sur les finitions, il aurait peut-être été judicieux de proposer des caches sur les vis (grosses et très apparentes).","reviewRating":{"@type":"Rating","ratingValue":3}},{"@type":"Review","author":{"@type":"Person","name":"Client anonyme"},"datePublished":"2021-10-03","name":"Fauteuil très agréable","reviewBody":"Fauteuil très agréable, j'aime beaucoup la version plaqué bouleau.","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Gérard"},"datePublished":"2021-09-14","name":"Super fauteuil relax","reviewBody":"Facile à monter, ce produit répond parfaitement à nos attentes","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Christian"},"datePublished":"2021-05-25","name":"Conforme","reviewBody":"Ce fauteuil est parfait","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Isabelle"},"datePublished":"2021-05-10","name":"Très bien","reviewBody":"Trè
+POÄNG Structure fauteuil, plaqué bouleau - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+2 images de POÄNG
+Ignorer les images
+Tous
+Prix baissé
+POÄNG Structure fauteuil, plaqué bouleau
+65 € Ancien prix 65€ 45 € Prix 45€
+Ancien prix: 65€
+Prix valable depuis le 1 oct. 2026
+Dont Éco-part de 0,80€
+Vérifier: 3.9 sur 5 étoiles. Nombre total d'avis: 12 (12)
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+POÄNG
+813.058.07
+Caractéristiques du produit
+10 Avantage IKEA Family : 10 ans de garantie dont 2 ans de garanties légales
+En savoir plus
+Matériaux et entretien
+Matériau
+Tissu:
+100 % polypropylène (min. 30 % recyclé)
+Traverse dossier/ Traverse assise/ Rail/ Structure dossier/ Structure assise/ Structure accoudoir:
+Placage bois lamellé-collé, placage bouleau, vernis incolore
+Entretien
+Structure Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Montage et documents
+Notice de montage
+POÄNG Structure fauteuil 813.058.07
+Conseils et conseils d’entretien
+POÄNG Structure fauteuil 813.058.07 POÄNG Structure fauteuil 813.058.07
+Designer Noboru Nakamura
+Bon à savoir
+Se démonte pour être recyclé ou servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets.
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Tissu:
+100 % polypropylène (min. 30 % recyclé)
+Traverse dossier/ Traverse assise/ Rail/ Structure dossier/ Structure assise/ Structure accoudoir:
+Placage bois lamellé-collé, placage bouleau, vernis incolore
+Entretien
+Structure Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Sécurité et conformité
+Ce meuble pour s'asseoir a été testé et répond aux normes en matière de solidité et de durabilité. Les tests imitent une utilisation normale du produit par des personnes pouvant peser jusqu'à 110 kg. Ce siège est destiné à un usage domestique et a été testé en conformité avec la norme EN 12520.
+Montage et documents
+Notice de montage
+POÄNG Structure fauteuil 813.058.07
+Conseils et conseils d’entretien
+POÄNG Structure fauteuil 813.058.07 POÄNG Structure fauteuil 813.058.07
+Dimensions
+Largeur 68 cm
+Profondeur 82 cm
+Hauteur 94 cm
+Larg. assise 55 cm
+Prof. assise 49 cm
+Haut. assise 36 cm
+Emballage
+1 × POÄNG
+Structure fauteuil
+813.058.07
+Largeur: 67 cm
+Hauteur: 7 cm
+Longueur: 73 cm
+Poids: 8.37 kg
+Avis
+Poang ,super Anonymous Bon matériel solide et bon rendu 5
+Pas de problème Jocelyne L'ossature de ce fauteuil semble fragile mais assuré tout de même un confort appreciable 4
+Grosse déception Client anonyme J'avais les anciennes générations de ces fauteuils. J'étais totalement satisfaite !! Malheureusement, j'ai ce fauteuil nouvelle génération depuis 15 jours, la mousse du coussin est déjà tassée !! Et je sens la latte de l'assise ! De plus au niveau de la tête cela revient trop vers l'avant et est gênant pour les cervicales. Bref énorme déception sur ce produit 1
+Bon produit Veronique Fauteuil facile à monter.
+Le plaquage est lisse sur toute la surface mais il faut faire attention aux échardes sur certains angles.
+Sachant que Ikea met l'accent sur les finitions, il aurait peut-être été judicieux de proposer des caches sur les vis (grosses et très apparentes). 3
+Fauteuil très agréable Client anonyme Fauteuil très agréable, j'aime beaucoup la version plaqué bouleau. 5
+Super fauteuil relax Gérard Facile à monter, ce produit répond parfaitement à nos attentes 5
+Conforme Christian Ce fauteuil est parfait 5
+Très bien Isabelle Très bien 5
+Très bien. Christophe Armature facile à monter. Cela semble solide. 4
+très bon produit. Véronique très bon produit. 4
+Super fauteuil Client anonyme Top 5
+Client anonyme Je l'ai acheté en 2016 je pèse 110 kgs et je l'ai cassé en me basculant j'ai failli me bléssé avec le montant du bois cassé comme des épines tranchantes!!!! 1
+Avis clients
+3.9 Vérifier: 3.9 sur 5 étoiles. Nombre total d'avis: 12 Note globale
+12 Avis
+Afficher tous les avis
+Afficher tous les avis
+3.9 Vérifier: 3.9 sur 5 étoiles. Nombre total d'avis: 12 Note globale
+12 Avis
+Afficher tous les avis
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Nous vous recommandons
+Suggestions d'utilisation
+Retirez, lavez et renouvelez !
+Les housses amovibles et lavables vous facilitent la vie en vous permettant de garder votre canapé ou fauteuil propre et en bon état. En cas de tache, il vous suffit de retirer la housse et de la laver. Envie de changement ? Achetez plusieurs housses pour renouveler votre salon à votre guise ou en fonction des saisons!
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits
