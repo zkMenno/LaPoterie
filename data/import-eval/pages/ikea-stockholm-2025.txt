@@ -1,0 +1,261 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Canapés & fauteuils","item":"https://www.ikea.com/fr/fr/cat/canapes-et-fauteuils-700640/"},{"@type":"ListItem","position":3,"name":"Canapés","item":"https://www.ikea.com/fr/fr/cat/canapes-fu003/"},{"@type":"ListItem","position":4,"name":"Canapés 3 places","item":"https://www.ikea.com/fr/fr/cat/canapes-3-places-10670/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"3.7","reviewCount":"6"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Canapés 3 places","color":"beige","depth":"103 cm","description":"STOCKHOLM 2025 Canapé 3 places - Sundhamn beige. Un design simple mais élégant avec des proportions généreuses, de beaux matériaux et un cadre en bois visible pour un aspect robuste. La housse est fabriquée en coton et en lin. Elle a une texture douce et délicate qui accentue l'élégance du canapé.","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1577934_pe1033680_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1421377_ph203023_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1431614_ph203253_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1421309_ph203159_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1431609_ph203024_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1454268_pe991590_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/stockholm-2025-canape-3-places-sundhamn-beige__1397429_pe967563_s5.jpg","height":"2000px","width":"2000px"}],"material":"Tissu, Bois massif","mpn":"905.860.92","name":"STOCKHOLM 2025 Canapé 3 places - Sundhamn beige","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"1549","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/stockholm-2025-canape-3-places-sundhamn-beige-90586092/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Melisa"},"datePublished":"2026-12-06","name":"structure tordue","reviewBody":"Après l'avoir monté, nous nous sommes rendu compte que le cadre en bois est tordu. C'est comme si le canapé s'enfonce entre les 2 pieds. ça gâche bien le style et à ce prix la c'est très décevant.","reviewRating":{"@type":"Rating","ratingValue":1}},{"@type":"Review","author":{"@type":"Person","name":"Marjorie"},"datePublished":"2026-11-26","name":"Mauvaise qualité du tissu, structure non déhoussable, pas de housse vendue à l'unité","reviewBody":"Fuyez ce modèle ! Et de manière générale fuyez Ikea. La qualité n'est plus au rendez-vous, la politique du SAV encore moins. Et les prix ont tellement augmenté. Ce canapé à 1500 euros ne vaut pas le prix que vous allez le payer. En moins d'un an d'utilisation normale les assises sont abimées et non remplaçables. Le tissu a bouloché et le service client nous dit de laver les housses. Ce que les vendeurs en mag
+STOCKHOLM 2025 canapé 3 places, Sundhamn beige - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+Produits
+Canapés & fauteuils
+Canapés
+Canapés 3 places
+STOCKHOLM 2025 Canapé 3 places
+Livraison incluse sur une sélection de canapés
+7 images de STOCKHOLM 2025
+Ignorer les images
+Achetez les éléments de ce style
+Achetez les éléments de ce style
+Achetez les éléments de ce style
+Tous
+Autres produits Collection STOCKHOLM STOCKHOLM 2025 Canapé 3 places, Sundhamn beige
+1 549 € Prix 1549€
+Dont Éco-part de 30,32€
+Vérifier: 3.7 sur 5 étoiles. Nombre total d'avis: 6 (6)
+Personnaliser et afficher les options
+Découvrez le canapé idéal pour vous
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+STOCKHOLM 2025
+905.860.92
+Un canapé aux belles proportions et au confort enveloppant. Sa structure visible en bois massif lui donne un aspect solide, tandis que ses lignes sont simples et élégantes. Installez-vous confortablement et détendez-vous !
+Caractéristiques du produit
+25 Avantage IKEA Family : 25 ans de garantie dont 2 ans de garanties légales
+Housse lavable
+En savoir plus
+Matériaux et entretien
+Matériau
+Structure dossier:
+bois, Panneau de particules, Panneau de fibres de bois, contreplaqué
+Structure accoudoir:
+Panneau de fibres de bois, contreplaqué
+Structure assise:
+Pin massif, Panneau de fibres de bois, vernis acrylique incolore
+Dossier/ Accoudoir:
+Fibres de coco et latex naturel
+Coussin assise:
+Mousse de latex
+Poche ressorts ensachés:
+acier
+Coussin dossier/ Coussin accoudoir:
+100 % polyester - fibres creuses (100 % recyclé), Mousse de latex
+Pied:
+Pin massif, vernis acrylique incolore
+Pince:
+polypropylène
+Tissu base:
+68 % coton, 32% lin
+Parties cuir:
+Cuir vachette teint dans la masse, fleur corrigée, grainée et pigmentée
+Tissu dossier:
+100 % polyester (100% recyclé)
+Entretien
+Structure Passer l'aspirateur.
+Nettoyer à l'aide d'un chiffon humide.
+Housse amovible Lavage en machine, 30°C maximum, traitement normal.
+Laver séparément.
+Blanchiment interdit.
+Ne pas sécher en sèche-linge à tambour rotatif.
+Repassage à une température maximale de la semelle du fer à repasser de 150 °C.
+Nettoyage à sec par un professionnel au tétrachloroéthylène et à tous les solvants énumérés en face du symbole F, traitement normal.
+Coussin d'intérieur Ne pas laver.
+Blanchiment interdit.
+Ne pas sécher en sèche-linge à tambour rotatif.
+Pas de repassage.
+Pas de nettoyage à sec.
+Montage et documents
+Notice de montage
+STOCKHOLM 2025 Canapé 3 places 905.860.92
+Conseils et conseils d’entretien
+STOCKHOLM 2025 Canapé 3 places 905.860.92
+Un design simple mais élégant avec des proportions généreuses, de beaux matériaux et un cadre en bois visible pour un aspect robuste.
+La housse est fabriquée en coton et en lin. Elle a une texture douce et délicate qui accentue l'élégance du canapé.
+Grâce à ses ressorts ensachés, ce canapé offre un confort durable et conserve sa forme pendant des années.
+La housse gardera sa fraîcheur car elle est amovible et lavable en machine.
+Garantie 25 ans (dont 2 ans de garanties légales). Pour plus d'informations, veuillez vous reporter à la brochure de garantie.
+Designer Nike Karlsson
+Afficher plus
+Bon à savoir
+IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Matériaux et entretien
+Matériau
+Structure dossier:
+bois, Panneau de particules, Panneau de fibres de bois, contreplaqué
+Structure accoudoir:
+Panneau de fibres de bois, contreplaqué
+Structure assise:
+Pin massif, Panneau de fibres de bois, vernis acrylique incolore
+Dossier/ Accoudoir:
+Fibres de coco et latex naturel
+Coussin assise:
+Mousse de latex
+Poche ressorts ensachés:
+acier
+Coussin dossier/ Coussin accoudoir:
+100 % polyester - fibres creuses (100 % recyclé), Mousse de latex
+Pied:
+Pin massif, vernis acrylique incolore
+Pince:
+polypropylène
+Tissu base:
+68 % coton, 32% lin
+Parties cuir:
+Cuir vachette teint dans la masse, fleur corrigée, grainée et pigmentée
+Tissu dossier:
+100 % polyester (100% recyclé)
+Entretien
+Structure Passer l'aspirateur.
+Nettoyer à l'aide d'un chiffon humide.
+Housse amovible Lavage en machine, 30°C maximum, traitement normal.
+Laver séparément.
+Blanchiment interdit.
+Ne pas sécher en sèche-linge à tambour rotatif.
+Repassage à une température maximale de la semelle du fer à repasser de 150 °C.
+Nettoyage à sec par un professionnel au tétrachloroéthylène et à tous les solvants énumérés en face du symbole F, traitement normal.
+Coussin d'intérieur Ne pas laver.
+Blanchiment interdit.
+Ne pas sécher en sèche-linge à tambour rotatif.
+Pas de repassage.
+Pas de nettoyage à sec.
+Fiche produit : qualité et caractéristiques environnementales
+Selon le fournisseur, les caractéristiques environnementales de ce produit peuvent varier.
+Fournisseur 18871
+Produit Incorporation de matière recyclée
+produit comportant au moins 6.83 % de matières recyclées
+Fournisseur 22107
+Produit Incorporation de matière recyclée
+produit comportant au moins 6.83 % de matières recyclées
+Dernière mise à jour
+19 nov. 2026
+Télécharger les dernières données (au format Excel)
+Où puis-je trouver les coordonnées du fournisseur ?
+Montage et documents
+Notice de montage
+STOCKHOLM 2025 Canapé 3 places 905.860.92
+Conseils et conseils d’entretien
+STOCKHOLM 2025 Canapé 3 places 905.860.92
+Dimensions
+Hauteur accoudoir 68 cm
+Largeur accoudoir 9 cm
+Profondeur 103 cm
+Hauteur espace sous meuble 16 cm
+hauteur dossier 68 cm
+hauteur coussins dossier inclus 84 cm
+Prof. assise 69 cm
+Haut. assise 42 cm
+Larg. assise 215 cm
+Largeur 233 cm
+Emballage
+Ce produit se compose de 3 colis
+1 × STOCKHOLM 2025
+Canapé 3 places
+905.860.92
+Paquet 1 Largeur: 100 cm
+Hauteur: 6 cm
+Longueur: 233 cm
+Poids: 24.80 kg
+Paquet 2 Largeur: 103 cm
+Hauteur: 48 cm
+Longueur: 119 cm
+Poids: 40.75 kg
+Paquet 3 Largeur: 103 cm
+Hauteur: 48 cm
+Longueur: 119 cm
+Poids: 39.45 kg
+Avis
+structure tordue Melisa Après l'avoir monté, nous nous sommes rendu compte que le cadre en bois est tordu. C'est comme si le canapé s'enfonce entre les 2 pieds. ça gâche bien le style et à ce prix la c'est très décevant. 1
+Mauvaise qualité du tissu, structure non déhoussable, pas de housse vendue à l'unité Marjorie Fuyez ce modèle ! Et de manière générale fuyez Ikea. La qualité n'est plus au rendez-vous, la politique du SAV encore moins. Et les prix ont tellement augmenté. Ce canapé à 1500 euros ne vaut pas le prix que vous allez le payer. En moins d'un an d'utilisation normale les assises sont abimées et non remplaçables. Le tissu a bouloché et le service client nous dit de laver les housses. Ce que les vendeurs en magasin vous déconseillent formellement au risque de ne plus pouvoir remettre les housses (notamment celles de la structure) meme en lavant à 30. Pour ce prix vous pouvez trouver bien mieux et plus durable ailleurs. 1
+Très beau canapé Alain Le canapé en lui même possède une ligne unique esthétique super. Confort ferme mais généreux. Original et confort 5
+Tres beau produit Laurent Facile a Monter, comfortable et elegant. Je suis ravi de mon achat 5
+Très confortable ! Belinda Confortable et déhoussable !
+Je recommande 5
+Très confortable Perrine Assise spacieuse et confortable. 5
+Avis clients
+3.7 Vérifier: 3.7 sur 5 étoiles. Nombre total d'avis: 6 Note globale
+6 Avis
+Afficher tous les avis
+Afficher tous les avis
+3.7 Vérifier: 3.7 sur 5 étoiles. Nombre total d'avis: 6 Note globale
+6 Avis
+Afficher tous les avis
+Accessoires pour STOCKHOLM 2025
+Afficher tous les accessoires
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Explorer d'autres options
+Canapés 3 places 477
+Canapés 2 places 233
+Canapés d'angle 508
+STOCKHOLM salon 46
+Tout Canapés
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits STOCKHOLM salon
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

@@ -1,0 +1,2611 @@
+{
+  "description": "Placeholder site around the two houses (public repo).",
+  "radiusM": 550,
+  "trees": [
+    {
+      "id": "t-h11-nw1",
+      "label": "House 11 NW oak",
+      "x": -83.96,
+      "z": -77.88,
+      "heightM": 14.5,
+      "radiusM": 9,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h11-nw2",
+      "label": "House 11 N track oak",
+      "x": -61.33,
+      "z": -87.67,
+      "heightM": 13,
+      "radiusM": 6.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h11-c1",
+      "label": "House 11 lawn oak 1",
+      "x": -43.11,
+      "z": -78.83,
+      "heightM": 11.5,
+      "radiusM": 6,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h11-c2",
+      "label": "House 11 lawn oak 2",
+      "x": -34.78,
+      "z": -70.44,
+      "heightM": 10.5,
+      "radiusM": 5.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h11-cyp1",
+      "label": "House 11 driveway cypress 1",
+      "x": -65.96,
+      "z": -62.42,
+      "heightM": 3.6,
+      "radiusM": 1,
+      "type": "evergreen"
+    },
+    {
+      "id": "t-h11-cyp2",
+      "label": "House 11 driveway cypress 2",
+      "x": -62.29,
+      "z": -53.05,
+      "heightM": 3.8,
+      "radiusM": 1.1,
+      "type": "evergreen"
+    },
+    {
+      "id": "t-h11-cyp3",
+      "label": "House 11 driveway cypress 3",
+      "x": -57.77,
+      "z": -44.6,
+      "heightM": 3.8,
+      "radiusM": 1.1,
+      "type": "evergreen"
+    },
+    {
+      "id": "t-h11-cyp4",
+      "label": "House 11 driveway cypress 4",
+      "x": -52.86,
+      "z": -35.91,
+      "heightM": 4,
+      "radiusM": 1.1,
+      "type": "evergreen"
+    },
+    {
+      "id": "t-hedge-1",
+      "label": "North hedge evergreen 1",
+      "x": -24.67,
+      "z": -96.7,
+      "heightM": 6.5,
+      "radiusM": 3.6,
+      "type": "evergreen"
+    },
+    {
+      "id": "t-fork-1",
+      "label": "Road fork tree",
+      "x": -1.58,
+      "z": -100.45,
+      "heightM": 10,
+      "radiusM": 4.4,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-fork-2",
+      "label": "NE meadow oak",
+      "x": 11.68,
+      "z": -95.65,
+      "heightM": 12.5,
+      "radiusM": 5.8,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-w1",
+      "label": "Boundary walnut tree",
+      "x": 1.74,
+      "z": -33.23,
+      "heightM": 10.5,
+      "radiusM": 5.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-ne-cherry1",
+      "label": "NE border cherry",
+      "x": 7.21,
+      "z": -12.66,
+      "heightM": 8.5,
+      "radiusM": 4.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-ne-walnut1",
+      "label": "NE border walnut",
+      "x": 10.32,
+      "z": -8.87,
+      "heightM": 10,
+      "radiusM": 5,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-ne-cherry2",
+      "label": "NE border cherry",
+      "x": 16.5,
+      "z": -1.24,
+      "heightM": 8.5,
+      "radiusM": 4.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-ne-walnut2",
+      "label": "NE border walnut",
+      "x": 20.32,
+      "z": 3.49,
+      "heightM": 10,
+      "radiusM": 5,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-sw1",
+      "label": "South-west holm oak (chêne vert, GardenLayer)",
+      "x": -19.41,
+      "z": 12.35,
+      "heightM": 10.25,
+      "radiusM": 6.95,
+      "type": "evergreen",
+      "form": "broadleaf"
+    },
+    {
+      "id": "t-se-1",
+      "label": "South-east copse 1",
+      "x": 10.1,
+      "z": 6.31,
+      "heightM": 11,
+      "radiusM": 5,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-se-2",
+      "label": "South-east copse 2",
+      "x": 8.17,
+      "z": 18.35,
+      "heightM": 11.5,
+      "radiusM": 5,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-se-3",
+      "label": "South-east copse 3",
+      "x": 19.21,
+      "z": 9.1,
+      "heightM": 11,
+      "radiusM": 4.8,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-se-4",
+      "label": "South-east hedge oak",
+      "x": 27.67,
+      "z": 23.16,
+      "heightM": 12.5,
+      "radiusM": 6,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-road-se1",
+      "label": "SE roadside oak 1",
+      "x": 57.47,
+      "z": -29.01,
+      "heightM": 11.5,
+      "radiusM": 5.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-road-se2",
+      "label": "SE roadside oak 2",
+      "x": 65.72,
+      "z": -25.96,
+      "heightM": 11.5,
+      "radiusM": 5.2,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-road-se3",
+      "label": "SE corner oak",
+      "x": 75.03,
+      "z": -17.97,
+      "heightM": 12,
+      "radiusM": 5.5,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-ne-yard",
+      "label": "NE courtyard oak",
+      "x": 45.7,
+      "z": -96.2,
+      "heightM": 13,
+      "radiusM": 6,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-border-hazel1",
+      "label": "Border hazel 1 (drone photo 2026-07, est.)",
+      "x": 9.03,
+      "z": -72.8,
+      "heightM": 3.8,
+      "radiusM": 1.8,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-border-apple",
+      "label": "Border apple (drone photo 2026-07, est.)",
+      "x": 11.33,
+      "z": -70.58,
+      "heightM": 3.2,
+      "radiusM": 1.6,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-border-pear",
+      "label": "Border pear (drone photo 2026-07, est.)",
+      "x": 15.2,
+      "z": -66.32,
+      "heightM": 3.5,
+      "radiusM": 1.7,
+      "type": "deciduous"
+    },
+    {
+      "id": "t-h9-border-hazel-clump",
+      "label": "Hazel clump by the driveway entrance (drone photo 2026-07, est.)",
+      "x": -4.08,
+      "z": -88.25,
+      "heightM": 5.5,
+      "radiusM": 3.8,
+      "type": "deciduous"
+    }
+  ],
+  "neighbors": [],
+  "woodlands": [],
+  "hedgerows": [],
+  "roads": [],
+  "fields": [],
+  "water": [],
+  "driveways": [
+    {
+      "id": "driveway-h9",
+      "label": "House 9 Calcaire Driveway",
+      "houseId": 9,
+      "material": "calcaire",
+      "widthM": 3.8,
+      "points": [
+        [
+          -7.95,
+          -93.64
+        ],
+        [
+          -6.55,
+          -83.3
+        ],
+        [
+          -1.81,
+          -72.91
+        ],
+        [
+          -0.35,
+          -59.05
+        ],
+        [
+          2.76,
+          -45.82
+        ],
+        [
+          6.21,
+          -37.91
+        ],
+        [
+          7.23,
+          -31.47
+        ],
+        [
+          5.98,
+          -24.68
+        ],
+        [
+          2.71,
+          -18.55
+        ],
+        [
+          -0.97,
+          -12.43
+        ]
+      ],
+      "apron": {
+        "kind": "rect",
+        "x": 2,
+        "z": -9.8,
+        "widthM": 8.6,
+        "depthM": 5.8,
+        "rotationDeg": -141.1,
+        "cornerRadiusM": 1.5
+      }
+    },
+    {
+      "id": "driveway-h11",
+      "label": "House 11 Calcaire Driveway & Roundabout",
+      "houseId": 11,
+      "material": "calcaire",
+      "widthM": 3.7,
+      "points": [
+        [
+          -11.72,
+          -99.83
+        ],
+        [
+          -14.25,
+          -99.15
+        ],
+        [
+          -19.63,
+          -86.96
+        ],
+        [
+          -20.44,
+          -73.53
+        ]
+      ],
+      "turnaround": {
+        "x": -17.63,
+        "z": -61.14,
+        "radiusM": 6.3,
+        "innerRadiusM": 2.9
+      },
+      "apron": {
+        "kind": "rect",
+        "x": -17.28,
+        "z": -56.72,
+        "widthM": 9.16,
+        "depthM": 14.59,
+        "rotationDeg": -86.7,
+        "cornerRadiusM": 1.6
+      },
+      "area": [
+        [
+          -7.22,
+          -96.44
+        ],
+        [
+          -8,
+          -98.8
+        ],
+        [
+          -16.1,
+          -98.6
+        ],
+        [
+          -15.97,
+          -96.61
+        ],
+        [
+          -15.17,
+          -92.21
+        ],
+        [
+          -24.67,
+          -62.08
+        ],
+        [
+          -24.16,
+          -53.35
+        ],
+        [
+          -24.05,
+          -51.41
+        ],
+        [
+          -8.55,
+          -52.3
+        ],
+        [
+          -8.9,
+          -54.21
+        ],
+        [
+          -9.53,
+          -56.73
+        ],
+        [
+          -10.34,
+          -59.27
+        ],
+        [
+          -11.46,
+          -62.05
+        ],
+        [
+          -12.77,
+          -64.58
+        ],
+        [
+          -14.05,
+          -67.24
+        ],
+        [
+          -15.09,
+          -70.07
+        ],
+        [
+          -15.74,
+          -72.94
+        ],
+        [
+          -15.94,
+          -76.21
+        ],
+        [
+          -15.74,
+          -79.09
+        ],
+        [
+          -11.55,
+          -92.41
+        ]
+      ],
+      "_note": "16/12 (Menno: look at the plans): outline traced from the PCMI2 Plan de masse (vector PDF, cream gravel fill), fitted to the model by the house outline (within 8 cm) and checked against parcel plot 11A (about 1 m). One gravel fan from the road to the west facade with a 2.9 m grass island; the neck is extended about 2.3 m to the road edge. area replaces points, apron and the turnaround disc (kept for reference)."
+    },
+    {
+      "id": "driveway-h9-parking",
+      "label": "House 9 Calcaire Parking Area (Mobile Home Courtyard)",
+      "houseId": 9,
+      "material": "calcaire",
+      "widthM": 4.4,
+      "points": [
+        [
+          6.21,
+          -25.5
+        ],
+        [
+          5.66,
+          -21.18
+        ],
+        [
+          2.71,
+          -18.55
+        ]
+      ],
+      "apron": {
+        "kind": "rect",
+        "x": 8.4,
+        "z": -18.8,
+        "widthM": 8.2,
+        "depthM": 6.6,
+        "rotationDeg": 35,
+        "cornerRadiusM": 1.6
+      }
+    }
+  ],
+  "mobileHome": {
+    "id": "mobile-home-h9",
+    "label": "House 9 Mobile Home",
+    "_note": "Moved 1.17 m away from hedge-p9a-se (16/12, Menno: about 2 m between the back of the mobile home and the hedge; was 0.83 m to the hedge's 2.07 m wide outline).",
+    "x": 13.82,
+    "z": -27.86,
+    "rotationDeg": 35,
+    "lengthM": 8.2,
+    "widthM": 3.2,
+    "heightM": 3,
+    "padWidthM": 11.2,
+    "padDepthM": 7.2
+  },
+  "hedges": [
+    {
+      "id": "hedge-p9a-se",
+      "label": "plot 9A SE Boundary Viburnum Hedge (behind Mobile Home) — 2.25 m tall, 2.07 m wide (GardenLayer), ends on top of the roadside bank",
+      "heightM": 2.25,
+      "widthM": 2.07,
+      "evergreen": true,
+      "points": [
+        [
+          4.88,
+          -15.6
+        ],
+        [
+          18.45,
+          -25.5
+        ],
+        [
+          30.64,
+          -34.42
+        ],
+        [
+          40.13,
+          -41.28
+        ],
+        [
+          43.12,
+          -43.59
+        ]
+      ]
+    },
+    {
+      "id": "hedge-h9-se-border",
+      "label": "House 9 SE Border Hedge (plot 9A)",
+      "heightM": 3.5,
+      "widthM": 1.55,
+      "evergreen": true,
+      "points": [
+        [
+          23.87,
+          7.88
+        ],
+        [
+          16.04,
+          15.8
+        ],
+        [
+          4.76,
+          27.25
+        ],
+        [
+          -3,
+          35.83
+        ]
+      ]
+    },
+    {
+      "id": "hedge-neighbour-sw-path",
+      "label": "Neighbours' hedge along the field path, SW of the plot 9A / plot 9B corner (est. 4.0 m tall, 2.0 m wide; line = SE edge of the ~4.5 m path strip, IGN RPG field-1501124)",
+      "heightM": 4,
+      "widthM": 2,
+      "evergreen": false,
+      "points": [
+        [
+          1.36,
+          37.48
+        ],
+        [
+          -1.79,
+          41.43
+        ],
+        [
+          -10.97,
+          48.12
+        ],
+        [
+          -20.16,
+          54.8
+        ],
+        [
+          -29.34,
+          61.49
+        ],
+        [
+          -38.52,
+          68.18
+        ]
+      ]
+    },
+    {
+      "id": "shrub-h9-ne-1",
+      "label": "NE border shrub clump 1 (between the cherries and walnuts, est.)",
+      "heightM": 2,
+      "widthM": 1.6,
+      "evergreen": true,
+      "points": [
+        [
+          5.28,
+          -15.15
+        ],
+        [
+          6.31,
+          -13.9
+        ]
+      ]
+    },
+    {
+      "id": "shrub-h9-ne-2",
+      "label": "NE border shrub clump 2 (between the cherries and walnuts, est.)",
+      "heightM": 1.8,
+      "widthM": 1.6,
+      "evergreen": false,
+      "points": [
+        [
+          8.2,
+          -11.54
+        ],
+        [
+          9.32,
+          -10.13
+        ]
+      ]
+    },
+    {
+      "id": "shrub-h9-ne-3",
+      "label": "NE border shrub clump 3 (between the cherries and walnuts, est.)",
+      "heightM": 2.3,
+      "widthM": 1.6,
+      "evergreen": true,
+      "points": [
+        [
+          11.45,
+          -7.47
+        ],
+        [
+          12.93,
+          -5.59
+        ]
+      ]
+    },
+    {
+      "id": "shrub-h9-ne-4",
+      "label": "NE border shrub clump 4 (between the cherries and walnuts, est.)",
+      "heightM": 1.9,
+      "widthM": 1.6,
+      "evergreen": false,
+      "points": [
+        [
+          13.8,
+          -4.49
+        ],
+        [
+          14.21,
+          -3.99
+        ],
+        [
+          15.3,
+          -2.65
+        ]
+      ]
+    },
+    {
+      "id": "shrub-h9-ne-5",
+      "label": "NE border shrub clump 5 (between the cherries and walnuts, est.)",
+      "heightM": 2.1,
+      "widthM": 1.6,
+      "evergreen": true,
+      "points": [
+        [
+          17.56,
+          0.11
+        ],
+        [
+          19.18,
+          2.1
+        ]
+      ]
+    },
+    {
+      "id": "shrub-h9-ne-6",
+      "label": "NE border shrub clump 6 (between the cherries and walnuts, est.)",
+      "heightM": 1.7,
+      "widthM": 1.6,
+      "evergreen": false,
+      "points": [
+        [
+          21.42,
+          4.84
+        ],
+        [
+          22.9,
+          6.67
+        ]
+      ]
+    }
+  ],
+  "shedH11": {
+    "id": "shed-h11-wood",
+    "label": "House 11 Wooden Kit Shed",
+    "x": -38.24,
+    "z": -20.41,
+    "rotationDeg": 43,
+    "slabWidthM": 5.2,
+    "slabDepthM": 7,
+    "shedWidthM": 5,
+    "shedDepthM": 4,
+    "eaveHeightM": 2.35,
+    "ridgeHeightM": 2.95,
+    "backOffsetM": 0.25,
+    "_note": "Menno 16/12: shed 5 m wide x 4 m deep; ~1-1.5 m of slab behind it and ~1.5-2 m in front (used 1.25 / 1.75). Slab width = shed + 10 cm each side (not given)."
+  },
+  "embankments": [
+    {
+      "id": "bank-h9-roadside",
+      "label": "Roadside bank — neighbours' frontage from their driveway (est.), corner of plot 9A, then NE edge of plot 9A / plot 9B along the road; NW of the corner on the rectified photo's road edge (≈ cadastre line, 0.1–0.8 m)",
+      "points": [
+        [
+          79.51,
+          -24.35
+        ],
+        [
+          77.95,
+          -25.3
+        ],
+        [
+          71.85,
+          -28.15
+        ],
+        [
+          65.37,
+          -31.34
+        ],
+        [
+          58.92,
+          -34.86
+        ],
+        [
+          50.36,
+          -39.87
+        ],
+        [
+          46.72,
+          -43.43
+        ],
+        [
+          40.11,
+          -48.96
+        ],
+        [
+          35.45,
+          -52.8
+        ],
+        [
+          30.84,
+          -56.75
+        ],
+        [
+          26.25,
+          -60.86
+        ],
+        [
+          21.73,
+          -65.07
+        ],
+        [
+          17.19,
+          -69.3
+        ],
+        [
+          12.76,
+          -73.92
+        ],
+        [
+          8.39,
+          -78.44
+        ],
+        [
+          3.93,
+          -82.97
+        ],
+        [
+          -1.22,
+          -86.88
+        ],
+        [
+          -5.81,
+          -91.38
+        ],
+        [
+          -7.41,
+          -92.94
+        ]
+      ],
+      "highSidePoint": [
+        14.51,
+        -26.91
+      ],
+      "heightStartM": 1.2,
+      "heightEndM": 0,
+      "footOffsetM": 0.7,
+      "faceWidthM": 1.3,
+      "terraceM": 4,
+      "fadeM": 20,
+      "endTaperM": 2,
+      "clipPolygon": [
+        [
+          19.06,
+          -66.83
+        ],
+        [
+          30.89,
+          -56.44
+        ],
+        [
+          41.76,
+          -47.47
+        ],
+        [
+          46.72,
+          -43.43
+        ],
+        [
+          50.36,
+          -39.87
+        ],
+        [
+          58.92,
+          -34.86
+        ],
+        [
+          65.37,
+          -31.34
+        ],
+        [
+          71.85,
+          -28.15
+        ],
+        [
+          77.95,
+          -25.3
+        ],
+        [
+          79.51,
+          -24.35
+        ],
+        [
+          71.5,
+          -2.12
+        ],
+        [
+          41.09,
+          -16.66
+        ],
+        [
+          29.8,
+          -26.41
+        ],
+        [
+          20.61,
+          -23.51
+        ],
+        [
+          7.58,
+          -13.67
+        ],
+        [
+          9.99,
+          -10.88
+        ],
+        [
+          17.42,
+          -2.01
+        ],
+        [
+          24.63,
+          6.36
+        ],
+        [
+          27.54,
+          9.78
+        ],
+        [
+          19.97,
+          17.69
+        ],
+        [
+          9.11,
+          29.09
+        ],
+        [
+          1.36,
+          37.48
+        ],
+        [
+          -7.14,
+          26.99
+        ],
+        [
+          -16.19,
+          15.81
+        ],
+        [
+          -26.5,
+          2.86
+        ],
+        [
+          -31.17,
+          -2.82
+        ],
+        [
+          -21.84,
+          -10.18
+        ],
+        [
+          -8.24,
+          -21.04
+        ],
+        [
+          1.17,
+          -28.24
+        ],
+        [
+          -0.04,
+          -40.84
+        ],
+        [
+          -1.59,
+          -59.52
+        ],
+        [
+          -2.76,
+          -72.55
+        ],
+        [
+          -8.89,
+          -78.78
+        ],
+        [
+          -7.41,
+          -92.94
+        ],
+        [
+          2.48,
+          -83.26
+        ],
+        [
+          11.41,
+          -74.49
+        ]
+      ],
+      "clipRampM": 2,
+      "pointHeightsM": [
+        1.2,
+        1.5,
+        2,
+        2.4,
+        2.7,
+        3,
+        3.25,
+        2.99,
+        2.72,
+        2.45,
+        2.19,
+        1.92,
+        1.66,
+        1.39,
+        1.13,
+        0.86,
+        0.59,
+        0.33,
+        0
+      ],
+      "note": "Corner→plot 9B end: 3.25 m → 0 (measured/handoff). Driveway→corner heights 1.2→3.0 m are ESTIMATES (Dec 2026): IGN 4 m grid shows no step; confirm on site."
+    }
+  ],
+  "gardenPlan": {
+    "source": "GardenLayer export 5a92be5f-gardenlayer-la-poterie-2026-12-16.geojson",
+    "exportedOn": "2026-12-16",
+    "registration": {
+      "rotationDeg": 1.5035,
+      "shiftX": 2.414,
+      "shiftZ": 1.524,
+      "note": "Rigid fit on House 9 outline, mobile home, viburnum hedge (RMS 1.0 / 0.6 / 0.6 m)."
+    },
+    "sectors": [
+      {
+        "name": "Street hedge",
+        "points": [
+          [
+            21.27,
+            -62.79
+          ],
+          [
+            19.18,
+            -60.24
+          ],
+          [
+            40.41,
+            -43.89
+          ],
+          [
+            39.54,
+            -42.55
+          ],
+          [
+            41.37,
+            -40.91
+          ],
+          [
+            44.48,
+            -44.61
+          ],
+          [
+            21.27,
+            -62.79
+          ]
+        ]
+      },
+      {
+        "name": "Hugelswale orchard",
+        "points": [
+          [
+            6.57,
+            -60.55
+          ],
+          [
+            6.26,
+            -60
+          ],
+          [
+            5.83,
+            -50.74
+          ],
+          [
+            14.69,
+            -40.31
+          ],
+          [
+            21.85,
+            -35.33
+          ],
+          [
+            29.65,
+            -34.3
+          ],
+          [
+            31.61,
+            -34.48
+          ],
+          [
+            40.19,
+            -43.23
+          ],
+          [
+            40.55,
+            -44.32
+          ],
+          [
+            40.07,
+            -45.32
+          ],
+          [
+            24.5,
+            -56.41
+          ],
+          [
+            19.05,
+            -59.72
+          ],
+          [
+            15.84,
+            -63.82
+          ],
+          [
+            6.57,
+            -60.55
+          ]
+        ]
+      }
+    ],
+    "plants": [
+      {
+        "id": "gl-02aeb373-e67f-475c-9045-c25e99bd9f63",
+        "label": "Fig-S",
+        "commonName": "Figuier nain",
+        "latin": "Ficus carica · dwarf",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 39.11,
+        "z": -44.18,
+        "radiusM": 0.75,
+        "heightM": 2,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5f8f3c"
+      },
+      {
+        "id": "gl-04de0c9a-d26f-4bb8-b98e-cc6e0e60eb32",
+        "label": "My-2",
+        "commonName": "Myrte commun",
+        "latin": "Myrtus communis",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 30.4,
+        "z": -52.08,
+        "radiusM": 1,
+        "heightM": 2.2,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#3f6a3a"
+      },
+      {
+        "id": "gl-052ba456-4fba-4d35-8062-0e8cebaac306",
+        "label": "Ap-B",
+        "commonName": "Pommier",
+        "latin": "Malus domestica",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 20.63,
+        "z": -50.71,
+        "radiusM": 2,
+        "heightM": 4,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5f8c40"
+      },
+      {
+        "id": "gl-09164f91-4d16-4245-a99a-911b4bbb3569",
+        "label": "Elder",
+        "commonName": "Sureau noir",
+        "latin": "Sambucus nigra · existing",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 15.97,
+        "z": -40.97,
+        "radiusM": 1.15,
+        "heightM": 4,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#557f3b"
+      },
+      {
+        "id": "gl-09975d74-253c-4dcb-81fd-19e42f65b027",
+        "label": "EE-L7",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 29.51,
+        "z": -53.59,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-16d0ae58-ed39-4250-92bf-13bd56438683",
+        "label": "EE-L2",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 23.06,
+        "z": -58.66,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-190c03b0-da8b-46b8-8e4a-6c05fa57217b",
+        "label": "EE-P6",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 27.47,
+        "z": -55.04,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-1ba9d268-1a75-4ff8-b7ec-f894e5a5798b",
+        "label": "ST-1",
+        "commonName": "Arbousier nain",
+        "latin": "Arbutus unedo 'Compacta'",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 23.24,
+        "z": -48.37,
+        "radiusM": 0.87,
+        "heightM": 2,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#47693a"
+      },
+      {
+        "id": "gl-23e955c7-de0e-472e-9186-7112e5eecbaa",
+        "label": "Fe-M2",
+        "commonName": "Feijoa, goyavier du Brésil",
+        "latin": "Acca sellowiana",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 42.1,
+        "z": -44.74,
+        "radiusM": 1.26,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#71876c"
+      },
+      {
+        "id": "gl-242380c2-e8d2-4849-b166-98d9cf9e37fe",
+        "label": "My-3",
+        "commonName": "Myrte commun",
+        "latin": "Myrtus communis",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 34.84,
+        "z": -49.16,
+        "radiusM": 1,
+        "heightM": 2.2,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#3f6a3a"
+      },
+      {
+        "id": "gl-28847ca3-c977-4a4b-a9d6-ab760542dcc5",
+        "label": "RC-1",
+        "commonName": "Groseillier rouge",
+        "latin": "Ribes rubrum",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 26.22,
+        "z": -42.68,
+        "radiusM": 0.8,
+        "heightM": 1.3,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#62903f"
+      },
+      {
+        "id": "gl-2b55b37b-8853-47e2-a953-750566442f75",
+        "label": "Mul-2",
+        "commonName": "Mûrier nain",
+        "latin": "Morus rotundiloba 'Mojo Berry'",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 30.74,
+        "z": -48.43,
+        "radiusM": 0.62,
+        "heightM": 1.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5c8c3a"
+      },
+      {
+        "id": "gl-2d2d891b-c530-4457-9f6d-ce0e7a212c9f",
+        "label": "Pe-6",
+        "commonName": "Pêcher",
+        "latin": "Prunus persica · variety unknown",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 27.94,
+        "z": -38.11,
+        "radiusM": 0.3,
+        "heightM": 3.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9246"
+      },
+      {
+        "id": "gl-3138df8e-2bf2-4007-812b-d5a5bd948b16",
+        "label": "Mul-1",
+        "commonName": "Mûrier nain",
+        "latin": "Morus rotundiloba 'Mojo Berry'",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 29.39,
+        "z": -49.54,
+        "radiusM": 0.62,
+        "heightM": 1.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5c8c3a"
+      },
+      {
+        "id": "gl-31ace284-1088-41de-94e8-e7d74f8ed835",
+        "label": "My-4",
+        "commonName": "Myrte commun",
+        "latin": "Myrtus communis",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 35.51,
+        "z": -48.69,
+        "radiusM": 1,
+        "heightM": 2.2,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#3f6a3a"
+      },
+      {
+        "id": "gl-336fb63e-592b-4cc1-bdda-92fe0d8b8a05",
+        "label": "Cherry",
+        "commonName": "Cerisier",
+        "latin": "Prunus avium (assumed) · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 22.84,
+        "z": -42.83,
+        "radiusM": 2.2,
+        "heightM": 7,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5b863c"
+      },
+      {
+        "id": "gl-34f4274d-62db-403d-a167-2eacf4b08bc0",
+        "label": "ST-2",
+        "commonName": "Arbousier nain",
+        "latin": "Arbutus unedo 'Compacta'",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 22.03,
+        "z": -47.12,
+        "radiusM": 0.87,
+        "heightM": 2,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#47693a"
+      },
+      {
+        "id": "gl-3c21f885-befd-4e16-9992-f113f5ec8696",
+        "label": "Walnut-3",
+        "commonName": "Noyer commun",
+        "latin": "Juglans regia · existing",
+        "status": "on_land",
+        "sector": null,
+        "x": 9.98,
+        "z": -2.1,
+        "radiusM": 2.96,
+        "heightM": 11,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#55803a"
+      },
+      {
+        "id": "gl-3d27c667-bf07-4c7c-abc9-1ee447887538",
+        "label": "Plum-7",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 16.43,
+        "z": -49.1,
+        "radiusM": 0.8,
+        "heightM": 1.8,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-3db35c81-c8b7-4fc6-ac06-846b56a3ef09",
+        "label": "Gou-2",
+        "commonName": "Goumi, chalef multiflore",
+        "latin": "Elaeagnus multiflora",
+        "status": "bought",
+        "sector": "Hugelswale orchard",
+        "x": 29.69,
+        "z": -41.74,
+        "radiusM": 0.87,
+        "heightM": 2.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#7c9264"
+      },
+      {
+        "id": "gl-3dc3e7d1-969c-4378-9363-55dbacd1ee8a",
+        "label": "EE-P2",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 22.45,
+        "z": -59.21,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-3fb604a1-1541-45ce-9397-a683d3fd2f9c",
+        "label": "Pe-1",
+        "commonName": "Pêcher",
+        "latin": "Prunus persica · variety unknown",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 31.29,
+        "z": -45.97,
+        "radiusM": 0.3,
+        "heightM": 3.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9246"
+      },
+      {
+        "id": "gl-4027b981-144e-4936-8fcc-5b881550298b",
+        "label": "EE-L8",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 31.59,
+        "z": -52.22,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-40baeb5f-5d90-46e5-9a28-47a86ec16b15",
+        "label": "Pe-3",
+        "commonName": "Pêcher",
+        "latin": "Prunus persica · variety unknown",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 34.85,
+        "z": -42.19,
+        "radiusM": 0.3,
+        "heightM": 3.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9246"
+      },
+      {
+        "id": "gl-41c8dbe1-6216-461b-87ab-08e659761266",
+        "label": "Loquat",
+        "commonName": "Néflier du Japon, bibassier",
+        "latin": "Eriobotrya japonica",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 22.81,
+        "z": -36.52,
+        "radiusM": 2,
+        "heightM": 5,
+        "form": "tree",
+        "evergreen": true,
+        "color": "#4d6e3a"
+      },
+      {
+        "id": "gl-427ad061-979a-4f25-9853-cf9be63017ba",
+        "label": "Plum-1",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 8.04,
+        "z": -58.77,
+        "radiusM": 1.1,
+        "heightM": 2.4,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-469d0ddc-6ab5-4a9f-8b92-6d101e0da8f9",
+        "label": "Pe-B",
+        "commonName": "Poirier",
+        "latin": "Pyrus communis · old Normandy variety",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 18.33,
+        "z": -44.64,
+        "radiusM": 1.75,
+        "heightM": 5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5e8a3e"
+      },
+      {
+        "id": "gl-4b6cc4de-eedd-44ff-8b77-63c1a9b7d20a",
+        "label": "Sb-1",
+        "commonName": "Amélanchier à feuilles ovales",
+        "latin": "Amelanchier ovalis",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 24.73,
+        "z": -49.54,
+        "radiusM": 1,
+        "heightM": 2.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#6a8a45"
+      },
+      {
+        "id": "gl-56f94050-0400-4b03-a67b-11c7241bc673",
+        "label": "Plum-5",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 13.85,
+        "z": -51.46,
+        "radiusM": 1,
+        "heightM": 2.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-5e541bf1-5242-43ec-8ed4-351ee405bdcc",
+        "label": "EE-P7",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 28.82,
+        "z": -54.05,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-60d705bd-0bc2-4212-b538-54321b43c4fb",
+        "label": "Fe-M1",
+        "commonName": "Feijoa, goyavier du Brésil",
+        "latin": "Acca sellowiana",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 38.68,
+        "z": -47.17,
+        "radiusM": 1.26,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#71876c"
+      },
+      {
+        "id": "gl-641ee3e9-cc8c-4d11-ba91-8982de7092ec",
+        "label": "Gou-1",
+        "commonName": "Goumi, chalef multiflore",
+        "latin": "Elaeagnus multiflora",
+        "status": "bought",
+        "sector": "Hugelswale orchard",
+        "x": 29.45,
+        "z": -44.93,
+        "radiusM": 0.87,
+        "heightM": 2.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#7c9264"
+      },
+      {
+        "id": "gl-6df39ac7-da00-4849-be1a-a637adeec057",
+        "label": "Pe-C",
+        "commonName": "Poirier",
+        "latin": "Pyrus communis",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 11.13,
+        "z": -48.54,
+        "radiusM": 2,
+        "heightM": 5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5e8a3e"
+      },
+      {
+        "id": "gl-72361a81-e8b9-4276-936d-9c561624cb3e",
+        "label": "EE-L6",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 28.15,
+        "z": -54.55,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-73af7064-3921-4201-95d5-595bcc7a7457",
+        "label": "EE-P8",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 32.36,
+        "z": -51.71,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-7475311c-2fce-49e7-864f-087d26523e0d",
+        "label": "EE-P1",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 21.26,
+        "z": -60.28,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-7d0a4893-b4ea-483f-ae36-f8fd331ffaa4",
+        "label": "EE-L10",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 34.66,
+        "z": -50.21,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-7d12753b-7e85-4a2e-8ad9-3eb3a074ce77",
+        "label": "EE-L1",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 21.87,
+        "z": -59.73,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-888c7f73-106b-4489-83ed-b8a81c7eda7a",
+        "label": "Holm oak-3",
+        "commonName": "Chêne vert, yeuse",
+        "latin": "Quercus ilex · chêne vert",
+        "status": "on_land",
+        "sector": null,
+        "x": -10.75,
+        "z": 21.68,
+        "radiusM": 2.21,
+        "heightM": 7,
+        "form": "tree",
+        "evergreen": true,
+        "color": "#3e5a34"
+      },
+      {
+        "id": "gl-8b8efa9d-1f55-4aee-bded-f1e1a57c5b53",
+        "label": "Almond",
+        "commonName": "Amandier",
+        "latin": "Prunus dulcis",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 34.99,
+        "z": -46.68,
+        "radiusM": 2.5,
+        "heightM": 5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9046"
+      },
+      {
+        "id": "gl-8c26fc5c-13bc-45be-b31f-d1c7f6f39a7d",
+        "label": "EE-P3",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 23.68,
+        "z": -58.13,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-96acae1f-2ff8-4dc7-9fa0-124b79657199",
+        "label": "EE-L3",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 24.29,
+        "z": -57.61,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-a45bfa41-dc55-4b96-b7e1-14ddb41f4a29",
+        "label": "Pe-5",
+        "commonName": "Pêcher",
+        "latin": "Prunus persica · variety unknown",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 25.69,
+        "z": -39.81,
+        "radiusM": 0.3,
+        "heightM": 3.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9246"
+      },
+      {
+        "id": "gl-a5730156-3959-4eef-9c53-0894ce6f752a",
+        "label": "EE-P10",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 37.35,
+        "z": -48.29,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-a57357b3-ac94-4839-b304-df41245716cf",
+        "label": "EE-P4",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 24.92,
+        "z": -57.08,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-a7da3abd-d0d8-41d6-ac53-77de33fb7e89",
+        "label": "Plum-2",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 7.93,
+        "z": -55.41,
+        "radiusM": 1.1,
+        "heightM": 2.3,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-aa31897b-54d8-409b-9079-5a9a6a1d7d40",
+        "label": "Pe-4",
+        "commonName": "Pêcher",
+        "latin": "Prunus persica · variety unknown",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 32.2,
+        "z": -38.76,
+        "radiusM": 0.3,
+        "heightM": 3.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9246"
+      },
+      {
+        "id": "gl-ab1e5efd-712e-4c8e-bcf9-ca333d3cd629",
+        "label": "EE-L11",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 36.65,
+        "z": -48.79,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-ad8ae4cb-d772-4c57-9f21-1979607a38af",
+        "label": "My-1",
+        "commonName": "Myrte commun",
+        "latin": "Myrtus communis",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 29.71,
+        "z": -52.54,
+        "radiusM": 1,
+        "heightM": 2.2,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#3f6a3a"
+      },
+      {
+        "id": "gl-af85e803-dfda-4487-83be-96e36a6d9c93",
+        "label": "Holm oak-1",
+        "commonName": "Chêne vert, yeuse",
+        "latin": "Quercus ilex · chêne vert",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 41.21,
+        "z": -42.86,
+        "radiusM": 1.49,
+        "heightM": 7,
+        "form": "tree",
+        "evergreen": true,
+        "color": "#3e5a34"
+      },
+      {
+        "id": "gl-afc70bb7-e8fb-4309-8b61-c84988f2bf68",
+        "label": "Fe-T2",
+        "commonName": "Feijoa, goyavier du Brésil",
+        "latin": "Acca sellowiana",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 41.43,
+        "z": -45.23,
+        "radiusM": 1.26,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#71876c"
+      },
+      {
+        "id": "gl-b22b8369-89af-4c6d-a24f-854583a538d7",
+        "label": "Sumac",
+        "commonName": "Sumac de Virginie, vinaigrier",
+        "latin": "Rhus typhina (staghorn sumac), most likely · existing",
+        "status": "on_land",
+        "sector": null,
+        "x": 26.26,
+        "z": -33.24,
+        "radiusM": 1.25,
+        "heightM": 4,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#6b8f3e"
+      },
+      {
+        "id": "gl-b48fc4ec-6308-4b9a-aca5-288c1865fc0d",
+        "label": "EE-P11",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 39.99,
+        "z": -46.13,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-b7199249-984a-4eaa-b63b-c3fff71579df",
+        "label": "Fe-T1",
+        "commonName": "Feijoa, goyavier du Brésil",
+        "latin": "Acca sellowiana",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 37.95,
+        "z": -47.65,
+        "radiusM": 1.26,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#71876c"
+      },
+      {
+        "id": "gl-b9c123fe-fdc0-4c7f-b0b7-195d4902aae6",
+        "label": "Fig-B",
+        "commonName": "Figuier",
+        "latin": "Ficus carica · Pastilière",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 32.64,
+        "z": -49.01,
+        "radiusM": 1.26,
+        "heightM": 4,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5f8f3c"
+      },
+      {
+        "id": "gl-bce9d035-acef-4a6b-a8fb-b7195a350958",
+        "label": "EE-P5",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 26.17,
+        "z": -56.04,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-c1825bd4-b1fe-48f6-8f19-44d28066a0da",
+        "label": "EE-L9",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 33.14,
+        "z": -51.21,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-c29bd83d-e37d-4516-9b71-8d2b8e245a2c",
+        "label": "EE-L5",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 26.82,
+        "z": -55.53,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-c52a3312-b731-4957-b17e-a67071570690",
+        "label": "BB-TC",
+        "commonName": "Ronce sans épines (mûre)",
+        "latin": "Rubus fruticosus · thornless",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 29.24,
+        "z": -51.32,
+        "radiusM": 1.26,
+        "heightM": 1.8,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#4f7a38"
+      },
+      {
+        "id": "gl-c828997f-929b-4870-bd98-c3218d736ac3",
+        "label": "Sb-2",
+        "commonName": "Amélanchier à feuilles ovales",
+        "latin": "Amelanchier ovalis",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 26.55,
+        "z": -50.95,
+        "radiusM": 1,
+        "heightM": 2.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#6a8a45"
+      },
+      {
+        "id": "gl-cfbd3148-383e-4734-a91d-5b233a79258b",
+        "label": "Ginkgo",
+        "commonName": "Arbre aux quarante écus",
+        "latin": "Ginkgo biloba · existing",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 26.34,
+        "z": -46.25,
+        "radiusM": 2.35,
+        "heightM": 7,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#7aa04a"
+      },
+      {
+        "id": "gl-d265c030-0261-4a42-a74b-88d8ecb7b0b5",
+        "label": "BB-LT",
+        "commonName": "Ronce sans épines (mûre)",
+        "latin": "Rubus fruticosus · thornless",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 37.17,
+        "z": -44.46,
+        "radiusM": 0.87,
+        "heightM": 1.8,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#4f7a38"
+      },
+      {
+        "id": "gl-d4454b84-6428-4ac1-b038-973ead752395",
+        "label": "Hazel-2",
+        "commonName": "Noisetier, coudrier",
+        "latin": "Corylus avellana · existing",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 22.98,
+        "z": -54.56,
+        "radiusM": 3.5,
+        "heightM": 5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5f8a3c"
+      },
+      {
+        "id": "gl-d64ec68f-394f-4f45-98ea-8fc4f12ce689",
+        "label": "EE-P9",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 33.9,
+        "z": -50.71,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-d6a48e42-695e-451d-a0d2-910c0b467d39",
+        "label": "Plum-3",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 7.46,
+        "z": -50.81,
+        "radiusM": 0.9,
+        "heightM": 2,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-d6ac1801-3c65-4dd8-9901-e90c680008a5",
+        "label": "Walnut-2",
+        "commonName": "Noyer commun",
+        "latin": "Juglans regia · existing",
+        "status": "on_land",
+        "sector": null,
+        "x": 1.82,
+        "z": 23.96,
+        "radiusM": 3.43,
+        "heightM": 11,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#55803a"
+      },
+      {
+        "id": "gl-d7ba1b34-4385-4ebb-abf4-d45cecc802cf",
+        "label": "Plum-6",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 13.22,
+        "z": -45.23,
+        "radiusM": 1.1,
+        "heightM": 2,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-db106a4e-b655-4995-8b20-f106d8349f61",
+        "label": "RC-4",
+        "commonName": "Groseillier rouge",
+        "latin": "Ribes rubrum",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 28.89,
+        "z": -39.27,
+        "radiusM": 0.8,
+        "heightM": 1.3,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#62903f"
+      },
+      {
+        "id": "gl-ddfca548-67a2-49d9-a3bd-07e7b44a5d74",
+        "label": "Ap-R",
+        "commonName": "Pommier",
+        "latin": "Malus domestica · old French variety",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 18.59,
+        "z": -58.27,
+        "radiusM": 1.75,
+        "heightM": 4,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5f8c40"
+      },
+      {
+        "id": "gl-e110365a-d225-455b-b30e-9820d2b8cec0",
+        "label": "Mul-3",
+        "commonName": "Mûrier nain",
+        "latin": "Morus rotundiloba 'Mojo Berry'",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 28.1,
+        "z": -43.56,
+        "radiusM": 0.62,
+        "heightM": 1.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5c8c3a"
+      },
+      {
+        "id": "gl-ebc93301-41ca-4296-a526-1fe7d09dd2f8",
+        "label": "Plum-4",
+        "commonName": "Prunier",
+        "latin": "Prunus domestica · variety unknown",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 13.61,
+        "z": -56.18,
+        "radiusM": 1.1,
+        "heightM": 2.4,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5d863e",
+        "measured": "drone photo 2026-07"
+      },
+      {
+        "id": "gl-ec975d67-0567-4422-96d0-688f04c597ed",
+        "label": "Pe-2",
+        "commonName": "Pêcher",
+        "latin": "Prunus persica · variety unknown",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 32.47,
+        "z": -44.44,
+        "radiusM": 0.3,
+        "heightM": 3.5,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#6a9246"
+      },
+      {
+        "id": "gl-f189aff8-78f2-41bb-9f14-964d9b1af4de",
+        "label": "Elder-GT",
+        "commonName": "Sureau noir",
+        "latin": "Sambucus nigra",
+        "status": "bought",
+        "sector": "Hugelswale orchard",
+        "x": 33.84,
+        "z": -39.27,
+        "radiusM": 0.4,
+        "heightM": 4,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#557f3b"
+      },
+      {
+        "id": "gl-f2585f48-f6ea-476c-9a45-680ae4c631cf",
+        "label": "RC-3",
+        "commonName": "Groseillier rouge",
+        "latin": "Ribes rubrum",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 30.69,
+        "z": -43.08,
+        "radiusM": 0.8,
+        "heightM": 1.3,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#62903f"
+      },
+      {
+        "id": "gl-f3d575a3-d598-446b-ba49-8c4ea48a6e22",
+        "label": "Hazel-3",
+        "commonName": "Noisetier, coudrier",
+        "latin": "Corylus avellana · existing",
+        "status": "on_land",
+        "sector": "Hugelswale orchard",
+        "x": 30.32,
+        "z": -37.14,
+        "radiusM": 2.95,
+        "heightM": 5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5f8a3c"
+      },
+      {
+        "id": "gl-f3d6b942-a78e-4dba-83be-8adaad48f23c",
+        "label": "Elder-BL",
+        "commonName": "Sureau noir",
+        "latin": "Sambucus nigra 'Eva'",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 36.89,
+        "z": -42.39,
+        "radiusM": 1.13,
+        "heightM": 2.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#4a3340"
+      },
+      {
+        "id": "gl-f5e1c5ad-8b4d-46ae-b1f4-54d4f52dadf9",
+        "label": "RC-2",
+        "commonName": "Groseillier rouge",
+        "latin": "Ribes rubrum",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 35.89,
+        "z": -43.41,
+        "radiusM": 0.8,
+        "heightM": 1.3,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#62903f"
+      },
+      {
+        "id": "gl-f74dfcaf-f735-4d73-86a6-450496bd4782",
+        "label": "EE-P12",
+        "commonName": "Chalef d'Ebbinge",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 40.63,
+        "z": -45.58,
+        "radiusM": 1.62,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-f79ac089-d6a7-45a5-8ea0-8cc148d77aa7",
+        "label": "EE-L4",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 25.54,
+        "z": -56.55,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-fc204449-00e9-4ccd-ab2d-7c0afc0c9cad",
+        "label": "Gou-3",
+        "commonName": "Goumi, chalef multiflore",
+        "latin": "Elaeagnus multiflora",
+        "status": "bought",
+        "sector": "Hugelswale orchard",
+        "x": 33.5,
+        "z": -40.81,
+        "radiusM": 0.87,
+        "heightM": 2.5,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#7c9264"
+      },
+      {
+        "id": "gl-fe51a954-6731-4057-8bc1-40b5cbc4c1d3",
+        "label": "EE-L12",
+        "commonName": "Chalef d'Ebbinge 'Limelight'",
+        "latin": "Elaeagnus × ebbingei",
+        "status": "planned",
+        "sector": "Street hedge",
+        "x": 39.36,
+        "z": -46.67,
+        "radiusM": 1.49,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": true,
+        "color": "#7f9270"
+      },
+      {
+        "id": "gl-fe52f6ed-1e16-4172-821c-c8cc2a50453d",
+        "label": "Ap-G",
+        "commonName": "Pommier",
+        "latin": "Malus domestica",
+        "status": "planned",
+        "sector": "Hugelswale orchard",
+        "x": 18.87,
+        "z": -54.24,
+        "radiusM": 1.75,
+        "heightM": 4,
+        "form": "tree",
+        "evergreen": false,
+        "color": "#5f8c40"
+      },
+      {
+        "id": "gl-ff9cdd10-08a1-4fd6-a744-7aafa8d798fe",
+        "label": "Hazel-1",
+        "commonName": "Noisetier, coudrier",
+        "latin": "Corylus avellana · existing",
+        "status": "on_land",
+        "sector": null,
+        "x": 19.37,
+        "z": -62.49,
+        "radiusM": 1.5,
+        "heightM": 3,
+        "form": "shrub",
+        "evergreen": false,
+        "color": "#5f8a3c",
+        "measured": "drone photo 2026-07"
+      }
+    ],
+    "earthworks": [
+      {
+        "id": "hugelswale-orchard-1",
+        "label": "Hugelswale / raised bed 1 (orchard, North-west) — traced on the 2026-07 drone photo; woodchip paths between the beds",
+        "kind": "hugelswale",
+        "points": [
+          [
+            20.5,
+            -46.75
+          ],
+          [
+            22,
+            -48.3
+          ],
+          [
+            23.5,
+            -49.75
+          ],
+          [
+            26,
+            -52.25
+          ]
+        ],
+        "uphillPoint": [
+          25.62,
+          -47.63
+        ],
+        "swaleWidthM": 0.8,
+        "swaleDepthM": 0.3,
+        "bermWidthM": 1.3,
+        "bermHeightM": 0.55,
+        "endTaperM": 1,
+        "measuredOnRectifiedPhoto": true
+      },
+      {
+        "id": "hugelswale-orchard-2",
+        "label": "Hugelswale / raised bed 2 (orchard, Middle (curved bed)) — traced on the 2026-07 drone photo; woodchip paths between the beds",
+        "kind": "hugelswale",
+        "points": [
+          [
+            27,
+            -41.4
+          ],
+          [
+            27.6,
+            -42.8
+          ],
+          [
+            28.5,
+            -44
+          ],
+          [
+            29.7,
+            -45
+          ],
+          [
+            31,
+            -45.6
+          ]
+        ],
+        "uphillPoint": [
+          30.67,
+          -41.93
+        ],
+        "swaleWidthM": 0.8,
+        "swaleDepthM": 0.3,
+        "bermWidthM": 1.3,
+        "bermHeightM": 0.55,
+        "endTaperM": 1,
+        "measuredOnRectifiedPhoto": true
+      },
+      {
+        "id": "hugelswale-orchard-3",
+        "label": "Hugelswale / raised bed 3 (orchard, South-east) — traced on the 2026-07 drone photo; woodchip paths between the beds",
+        "kind": "hugelswale",
+        "points": [
+          [
+            30.4,
+            -40.25
+          ],
+          [
+            31.4,
+            -41.7
+          ],
+          [
+            32.5,
+            -43
+          ],
+          [
+            33.9,
+            -44.5
+          ],
+          [
+            35.25,
+            -45.75
+          ]
+        ],
+        "uphillPoint": [
+          34.75,
+          -41.02
+        ],
+        "swaleWidthM": 0.8,
+        "swaleDepthM": 0.3,
+        "bermWidthM": 1.3,
+        "bermHeightM": 0.55,
+        "endTaperM": 1,
+        "measuredOnRectifiedPhoto": true
+      }
+    ],
+    "photoRectifyNote": "Moved with the rectified drone photo (2026-12-16): weight 0 at the House 9 outline, Gaussian sigma 6.0 m. Re-import applies the same step."
+  },
+  "raisedBeds": {
+    "_note": "Existing raised beds measured on the 2026-07 drone photo (ground-core-10cm.jpg, 10 cm/px): centre, length x width and long-axis angle, about +/-10 cm / +/-3 deg. rotationDeg is the three.js rotation.y of the long axis. heightM is ESTIMATED (not visible on a flat photo): 0.60 m above the highest ground point under the bed (3 pallet collars; Tim & Chloe feedback 16/12 said 0.35 m was too low). The frame reaches 5 cm into the ground at its lowest point. Moved with the rectified drone photo (2026-12-16, scripts/apply-drone-rectify-shift.py).",
+    "beds": [
+      {
+        "id": "bed-l1",
+        "label": "Raised bed L1",
+        "x": -30.77,
+        "z": -26.29,
+        "lengthM": 3.7,
+        "widthM": 1.1,
+        "rotationDeg": 12.5,
+        "heightM": 0.6,
+        "planted": true
+      },
+      {
+        "id": "bed-l2",
+        "label": "Raised bed L2",
+        "x": -29.97,
+        "z": -23.97,
+        "lengthM": 3.5,
+        "widthM": 1.2,
+        "rotationDeg": 14.8,
+        "heightM": 0.6,
+        "planted": false
+      },
+      {
+        "id": "bed-l3",
+        "label": "Raised bed L3",
+        "x": -28.85,
+        "z": -21.65,
+        "lengthM": 2.7,
+        "widthM": 1.2,
+        "rotationDeg": 15,
+        "heightM": 0.6,
+        "planted": false
+      },
+      {
+        "id": "bed-r1",
+        "label": "Raised bed R1",
+        "x": -24.9,
+        "z": -28.24,
+        "lengthM": 3,
+        "widthM": 1.5,
+        "rotationDeg": 1,
+        "heightM": 0.6,
+        "planted": true
+      },
+      {
+        "id": "bed-r2",
+        "label": "Raised bed R2 (frame, partly open)",
+        "x": -24.96,
+        "z": -25.47,
+        "lengthM": 2.4,
+        "widthM": 1.4,
+        "rotationDeg": 0,
+        "heightM": 0.6,
+        "planted": false
+      },
+      {
+        "id": "bed-r3",
+        "label": "Raised bed R3",
+        "x": -25.03,
+        "z": -22.59,
+        "lengthM": 2.6,
+        "widthM": 1.3,
+        "rotationDeg": 4.5,
+        "heightM": 0.6,
+        "planted": true
+      }
+    ]
+  },
+  "stumps": {
+    "_note": "Tree stumps ~1.1 m high along the plot 11A / plot 9B boundary east of House 11 (Menno 16/12). Re-placed 16/12 on the rectified drone photo (ground-core-10cm.jpg): each stump sits at the south-east end of its dark shadow streak (shadows fall to the north-west). Stumps 01-03 are blurred blobs (photo edge) and 16-17 are under the tree crown, so those 5 are +/-0.5 m estimates. Radius 0.17 m is an estimate.",
+    "heightM": 1.1,
+    "radiusM": 0.17,
+    "items": [
+      {
+        "id": "stump-01",
+        "x": -3.36,
+        "z": -69.87
+      },
+      {
+        "id": "stump-02",
+        "x": -3.45,
+        "z": -67.85
+      },
+      {
+        "id": "stump-03",
+        "x": -3.28,
+        "z": -65.64
+      },
+      {
+        "id": "stump-04",
+        "x": -3.6,
+        "z": -62
+      },
+      {
+        "id": "stump-05",
+        "x": -3.4,
+        "z": -60.95
+      },
+      {
+        "id": "stump-06",
+        "x": -3.5,
+        "z": -59.25
+      },
+      {
+        "id": "stump-07",
+        "x": -3.3,
+        "z": -58.15
+      },
+      {
+        "id": "stump-08",
+        "x": -3.3,
+        "z": -56.95
+      },
+      {
+        "id": "stump-09",
+        "x": -3,
+        "z": -55
+      },
+      {
+        "id": "stump-10",
+        "x": -3,
+        "z": -53
+      },
+      {
+        "id": "stump-11",
+        "x": -2.8,
+        "z": -51
+      },
+      {
+        "id": "stump-12",
+        "x": -2.85,
+        "z": -48.9
+      },
+      {
+        "id": "stump-13",
+        "x": -2.75,
+        "z": -45.3
+      },
+      {
+        "id": "stump-14",
+        "x": -2.15,
+        "z": -43
+      },
+      {
+        "id": "stump-15",
+        "x": -2.45,
+        "z": -40.95
+      },
+      {
+        "id": "stump-16",
+        "x": -1.7,
+        "z": -38.1
+      },
+      {
+        "id": "stump-17",
+        "x": -1.5,
+        "z": -37
+      }
+    ]
+  },
+  "hamletTrees": [],
+  "radioMasts": [],
+  "photoFrame": "ign-rectified-2026-12-16"
+}

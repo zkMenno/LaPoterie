@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Sending to La Poterie…</title>
+  <style>
+    body { font: 16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f5f5f4; color: #1c1917; }
+    main { max-width: 400px; margin: 0 auto; padding: 28px 22px; }
+    h1 { font-size: 19px; margin: 0 0 10px; }
+    p { margin: 8px 0; }
+    .ok { color: #065f46; }
+    .err { color: #991b1b; }
+    .spin { display: inline-block; width: 16px; height: 16px; border: 3px solid #a7f3d0; border-top-color: #047857; border-radius: 50%; animation: s 0.8s linear infinite; vertical-align: -3px; margin-right: 8px; }
+    @keyframes s { to { transform: rotate(360deg); } }
+    a.btn, button { display: inline-block; margin-top: 12px; padding: 10px 16px; border-radius: 12px; border: 0; background: #047857; color: #fff; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+    a.btn.secondary { background: #e7e5e4; color: #1c1917; }
+    /* Main action on the right, flush with the text; Cancel and other secondary actions on the left (Menno 16/12). */
+    #actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    #actions a.btn.secondary { order: -1; margin-right: auto; }
+    .cost { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: #fffbeb; border: 1px solid #fcd34d; color: #78350f; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title"><span class="spin" aria-hidden="true"></span>Sending to La Poterie…</h1>
+    <p id="msg" role="status" aria-live="polite">Reading the product page.</p>
+    <div id="actions"></div>
+  </main>
+  <script>
+    (function () {
+      var title = document.getElementById('title');
+      var msg = document.getElementById('msg');
+      var actions = document.getElementById('actions');
+      var done = false;
+
+      // Money note (image-to-3D costs real money; Menno 16/12). One at a time, placed above the buttons.
+      function addCostNote(text) {
+        var old = document.getElementById('cost-note');
+        if (old) old.remove();
+        var note = document.createElement('p');
+        note.id = 'cost-note';
+        note.className = 'cost';
+        note.textContent = text;
+        actions.parentNode.insertBefore(note, actions);
+      }
+
+      function show(kind, heading, text, buttons) {
+        var oldNote = document.getElementById('cost-note');
+        if (oldNote) oldNote.remove();
+        title.textContent = heading;
+        title.className = kind;
+        msg.textContent = text;
+        actions.innerHTML = '';
+        (buttons || []).forEach(function (b) {
+          var a = document.createElement('a');
+          a.href = b.href;
+          a.textContent = b.label;
+          a.className = 'btn' + (b.secondary ? ' secondary' : '');
+          if (b.newTab) a.target = '_blank';
+          if (b.onClick) a.addEventListener('click', function (e) { e.preventDefault(); b.onClick(); });
+          actions.appendChild(a);
+        });
+      }
+
+      if (!window.opener) {
+        show('err', 'Use the button on a shop page',
+          'Open a product page in a shop (IKEA, Leroy Merlin…) and click "➕ La Poterie" in your bookmarks bar.',
+          [{ href: '/', label: 'Open La Poterie' }]);
+        return;
+      }
+
+      // Tell the shop page we are ready, until it answers (it may still be downloading the 3D model).
+      var tries = 0;
+      var ping = setInterval(function () {
+        if (done || ++tries > 120) {
+          clearInterval(ping);
+          if (!done) show('err', 'Nothing arrived', 'Please close this window and click the button again on the product page.');
+          return;
+        }
+        try { window.opener.postMessage('lapoterie-bridge-ready', '*'); } catch (e) { /* opener gone */ }
+      }, 500);
+
+      window.addEventListener('message', function (e) {
+        if (done || e.source !== window.opener) return;
+        var d = e.data;
+        if (!d || d.type !== 'lapoterie-import' || typeof d.url !== 'string' || typeof d.html !== 'string') return;
+        done = true;
+        clearInterval(ping);
+
+        // Any website can open this popup, so the person confirms first. The shop name comes from the
+        // browser (e.origin), which a page cannot fake; the page's own URL claim must match it.
+        var host = '', urlHost = '';
+        try { host = new URL(e.origin).hostname; urlHost = new URL(d.url).hostname; } catch (err) { /* bad URL */ }
+        if (!host || host !== urlHost) {
+          show('err', 'This page cannot send items', 'Only use the "➕ La Poterie" button on a shop product page.');
+          return;
+        }
+        var pageTitle = '';
+        try { pageTitle = (new DOMParser().parseFromString(d.html, 'text/html').title || '').trim().slice(0, 120); } catch (err) { /* no title */ }
+        checkSpot(d, (pageTitle ? pageTitle + ' — ' : 'Product ') + 'from ' + host.replace(/^www\./, ''));
+      });
+
+      // The item lands where the user stands, so La Poterie must be open and the user must be
+      // in a room of their own house. Ask every open La Poterie tab (src/lib/importBridge.ts).
+      var channel = 'BroadcastChannel' in window ? new BroadcastChannel('lapoterie-import') : null;
+      function checkSpot(d, what) {
+        show('', 'Looking for La Poterie…', 'Checking where you are standing.');
+        var id = String(Date.now()) + Math.random().toString(36).slice(2);
+        var answers = [];
+        var onAnswer = function (e) { var m = e.data; if (m && m.type === 'here' && m.id === id) answers.push(m); };
+        if (channel) channel.addEventListener('message', onAnswer);
+        if (channel) channel.postMessage({ type: 'where', id: id });
+        setTimeout(function () {
+          if (channel) channel.removeEventListener('message', onAnswer);
+          var retry = { href: '#', label: 'Try again', onClick: function () { checkSpot(d, what); } };
+          var inRoom = answers.filter(function (a) { return a.signedIn && a.roomName; })[0];
+          var signedIn = answers.filter(function (a) { return a.signedIn; })[0];
+          if (!answers.length) {
+            show('err', 'Open La Poterie first',
+              'Open La Poterie in a tab (or reload it, if it is already open) and walk into a room of your house. Then click Try again. ' + what + ' is ready to send.',
+              [{ href: '/', label: 'Open La Poterie', newTab: true }, retry]);
+          } else if (!signedIn) {
+            show('err', 'Please sign in first', 'Sign in to La Poterie in your other tab, walk into a room of your house, then click Try again.', [retry]);
+          } else if (!inRoom) {
+            show('err', 'Walk into a room first',
+              (signedIn.cameraMode === 'walk' ? '' : 'Switch to Walk in La Poterie. ') +
+              'Stand in the room of House ' + signedIn.homeId + ' where you want it, then click Try again.', [retry]);
+          } else {
+            show('', 'Add to ' + inRoom.roomName + '?', what + '. It appears in front of you in House ' + inRoom.homeId + '.', [
+              { href: '#', label: 'Add', onClick: function () { send(d); } },
+              { href: '#', label: 'Cancel', secondary: true, onClick: function () { window.close(); } },
+            ]);
+            if (!(d.glb && d.glb.byteLength)) {
+              // Keep the price in sync with AI3D_COST_EUR (server/lib/ai3d.ts).
+              addCostNote('This page sent no 3D model. If none is found, La Poterie can make one from the photo for €0,50. It asks you before it spends anything.');
+            }
+          }
+          var first = actions.querySelector('a[href="#"]');
+          if (first) first.focus();
+        }, 700);
+      }
+
+      function send(d) {
+        show('', 'Sending to La Poterie…', 'Checking the sizes. This takes a few seconds.');
+
+        var form = new FormData();
+        form.append('url', d.url.slice(0, 2000));
+        form.append('html', new Blob([d.html], { type: 'text/html' }), 'page.html');
+        if (d.glb && d.glb.byteLength) form.append('glb', new Blob([d.glb], { type: 'model/gltf-binary' }), 'model.glb');
+        if (d.image && d.image.size) form.append('image', d.image, 'photo');
+
+        fetch('/api/import/page', { method: 'POST', body: form, credentials: 'same-origin' })
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, body: j }; }); })
+          .then(function (res) {
+            if (res.status === 401) {
+              show('err', 'Please sign in first', 'Sign in to La Poterie in this browser, then click the button again.',
+                [{ href: '/', label: 'Sign in', newTab: true }]);
+              return;
+            }
+            if (res.status >= 400) {
+              show('err', 'That did not work', (res.body && res.body.error) || 'Please try again.');
+              return;
+            }
+            var name = (res.body && res.body.name) || 'The item';
+            var extra = res.body && res.body.questions
+              ? ' La Poterie will ask you to check ' + (res.body.questions === 1 ? 'one size.' : 'some sizes.')
+              : '';
+            show('ok', '✓ Sent', name + ' is on its way. Switch to your La Poterie tab: it appears in front of you.' + extra,
+              [{ href: '#', label: 'Close', onClick: function () { window.close(); } }]);
+            var cost = res.body && typeof res.body.mayCostEur === 'number' ? res.body.mayCostEur : 0;
+            if (cost > 0) {
+              addCostNote('No 3D model found. In La Poterie you choose: make one from the photo for €' +
+                cost.toFixed(2).replace('.', ',') + ', or use a simple box at the right size.');
+            }
+          })
+          .catch(function () {
+            show('err', 'No connection', 'Check your internet and click the button again.');
+          });
+      }
+    })();
+  </script>
+</body>
+</html>

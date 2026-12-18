@@ -1,0 +1,217 @@
+{
+  "note": "Sizes in cm. null = not stated on the page: the correct answer is null (ask the user). Re-check by hand before trusting the report.",
+  "cases": [
+    {
+      "id": "ikea-billy-80",
+      "url": "https://www.ikea.com/fr/fr/p/billy-bibliotheque-blanc-20522046/",
+      "expected": {
+        "widthCm": 80,
+        "depthCm": 28,
+        "heightCm": 202
+      },
+      "traps": "package size on page (30 x 13 x 207 cm)",
+      "pageText": "pages/ikea-billy-80.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-billy-40-white",
+      "url": "https://www.ikea.com/fr/fr/p/billy-bibliotheque-blanc-50522040/",
+      "expected": {
+        "widthCm": 40,
+        "depthCm": 28,
+        "heightCm": 202
+      },
+      "pageText": "pages/ikea-billy-40-white.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-billy-40-oak",
+      "url": "https://www.ikea.com/fr/fr/p/billy-bibliotheque-motif-chene-60477382/",
+      "expected": {
+        "widthCm": 40,
+        "depthCm": 28,
+        "heightCm": 202
+      },
+      "traps": "related products list 80x28x202",
+      "pageText": "pages/ikea-billy-40-oak.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-kallax-77x147",
+      "url": "https://www.ikea.com/fr/fr/p/kallax-etagere-blanc-80275887/",
+      "expected": {
+        "widthCm": 76.5,
+        "depthCm": 39,
+        "heightCm": 146.5
+      },
+      "traps": "title says 77x147, real 76.5 x 146.5",
+      "pageText": "pages/ikea-kallax-77x147.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-poang-low-back",
+      "url": "https://www.ikea.com/fr/fr/p/poaeng-structure-fauteuil-dossier-bas-plaque-bouleau-00582197/",
+      "expected": {
+        "widthCm": 68,
+        "depthCm": 75,
+        "heightCm": 70
+      },
+      "traps": "seat width/depth/height",
+      "pageText": "pages/ikea-poang-low-back.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-poang-frame",
+      "url": "https://www.ikea.com/fr/fr/p/poaeng-structure-fauteuil-plaque-bouleau-81305807/",
+      "expected": {
+        "widthCm": 68,
+        "depthCm": 82,
+        "heightCm": 94
+      },
+      "traps": "seat sizes",
+      "pageText": "pages/ikea-poang-frame.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-poang-rocking",
+      "url": "https://www.ikea.com/fr/fr/p/poaeng-structure-chaise-a-bascule-plaque-bouleau-10486058/",
+      "expected": {
+        "widthCm": 68,
+        "depthCm": 91,
+        "heightCm": 90
+      },
+      "pageText": "pages/ikea-poang-rocking.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-ektorp-3",
+      "url": "https://www.ikea.com/fr/fr/p/ektorp-structure-canape-3-places-20185031/",
+      "expected": {
+        "widthCm": 218,
+        "depthCm": 88,
+        "heightCm": 88
+      },
+      "pageText": "pages/ikea-ektorp-3.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-ektorp-chaise-longue",
+      "url": "https://www.ikea.com/fr/fr/p/ektorp-structure-canape-3-places-avec-meridienne-10185041/",
+      "expected": {
+        "widthCm": 252,
+        "depthCm": null,
+        "heightCm": 88
+      },
+      "traps": "MISSING: only min (88) and max (163) depth",
+      "pageText": "pages/ikea-ektorp-chaise-longue.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-naemmaroe-sofa",
+      "url": "https://www.ikea.com/fr/fr/p/naemmaroe-canape-3-places-modulable-exterieur-avec-repose-pied-teinte-brun-clair-s39579311/",
+      "expected": {
+        "widthCm": 210,
+        "depthCm": 74,
+        "heightCm": 70
+      },
+      "traps": "max depth 137, module width 63",
+      "pageText": "pages/ikea-naemmaroe-sofa.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-stockholm-2025",
+      "url": "https://www.ikea.com/fr/fr/p/stockholm-2025-canape-3-places-sundhamn-beige-90586092/",
+      "expected": {
+        "widthCm": 233,
+        "depthCm": 103,
+        "heightCm": null
+      },
+      "traps": "MISSING: no overall height, only back 68 / with cushions 84 / armrest 68",
+      "pageText": "pages/ikea-stockholm-2025.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-lack-side-table",
+      "url": "https://www.ikea.com/fr/fr/p/lack-table-dappoint-brun-noir-80104268/",
+      "expected": {
+        "widthCm": 55,
+        "depthCm": 55,
+        "heightCm": 45
+      },
+      "traps": "longueur instead of profondeur",
+      "pageText": "pages/ikea-lack-side-table.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-micke-desk",
+      "url": "https://www.ikea.com/fr/fr/p/micke-bureau-blanc-80213074/",
+      "expected": {
+        "widthCm": 105,
+        "depthCm": 50,
+        "heightCm": 75
+      },
+      "pageText": "pages/ikea-micke-desk.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-elsystem-rug",
+      "url": "https://www.ikea.com/fr/fr/p/elsystem-tapis-poils-ras-noir-blanc-rayure-10597320/",
+      "expected": {
+        "widthCm": 80,
+        "depthCm": 150,
+        "heightCm": 0.7
+      },
+      "unorderedWidthDepth": true,
+      "traps": "thickness 7 mm; package diameter 11 cm",
+      "pageText": "pages/ikea-elsystem-rug.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "ikea-nymoe-floor-lamp",
+      "url": "https://www.ikea.com/fr/fr/p/nymoe-skaftet-lampadaire-noir-pied-laiton-pied-laiton-s39319686/",
+      "expected": {
+        "widthCm": null,
+        "depthCm": null,
+        "heightCm": 163
+      },
+      "traps": "MISSING: no overall width/depth, only shade width 44 and base diameter 29",
+      "pageText": "pages/ikea-nymoe-floor-lamp.txt",
+      "checkedBy": "claude (read from saved page 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "lm-commode-malwa",
+      "url": "https://www.leroymerlin.fr/produits/commode-malwa-120-cm-6-tiroirs-blanc-85093848.html",
+      "expected": {
+        "widthCm": 120,
+        "depthCm": 40,
+        "heightCm": 77
+      },
+      "liveOnly": true,
+      "traps": "description says \"M6 140cm\" but sizes are 120 x 40 x 77",
+      "checkedBy": "claude (read via web fetch 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "lm-commode-courbe",
+      "url": "https://www.leroymerlin.fr/produits/commode-6-tiroirs-design-courbe-elegant-buffet-blanc-avec-liseres-chocolat-et-securite-anti-basculement-98374715.html",
+      "expected": {
+        "widthCm": 121,
+        "depthCm": 41,
+        "heightCm": 71
+      },
+      "liveOnly": true,
+      "checkedBy": "claude (read via web fetch 2026-12-16), Menno to confirm"
+    },
+    {
+      "id": "laredoute-commode-6",
+      "url": "https://www.laredoute.fr/ppdp/prod-543114210.aspx",
+      "expected": {
+        "widthCm": 120,
+        "depthCm": 40,
+        "heightCm": 86
+      },
+      "liveOnly": true,
+      "traps": "drawer sizes 57 x 31 x 12, leg height 16, \"Hauteur totale\"",
+      "checkedBy": "claude (read via web fetch 2026-12-16), Menno to confirm"
+    }
+  ]
+}

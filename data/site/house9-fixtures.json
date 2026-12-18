@@ -1,0 +1,1497 @@
+{
+ "source": "Plan Electrique – Menno & Joscelyne v2 (protected-assets/overlays/house9-electrical.png)",
+ "generatedBy": "scripts/export-fixture-plan.mjs from src/components/ElectricalFixtures3D.tsx",
+ "units": "metres, House 9 local frame; y = plate centre above floor; facing = outward normal of the wall face",
+ "plates": [
+  {
+   "planKey": "p0:0",
+   "group": "p0",
+   "gang": 0,
+   "type": "socket",
+   "x": -11.223,
+   "y": 0.3,
+   "z": -6.35,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p0:1",
+   "group": "p0",
+   "gang": 1,
+   "type": "socket",
+   "x": -11.223,
+   "y": 0.3,
+   "z": -6.264,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p1:0",
+   "group": "p1",
+   "gang": 0,
+   "type": "socket",
+   "x": -11.223,
+   "y": 1.08,
+   "z": -4.6,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p1:1",
+   "group": "p1",
+   "gang": 1,
+   "type": "socket",
+   "x": -11.223,
+   "y": 1.08,
+   "z": -4.514,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p2:0",
+   "group": "p2",
+   "gang": 0,
+   "type": "socket",
+   "x": -11.223,
+   "y": 0.3,
+   "z": -2.9,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p2:1",
+   "group": "p2",
+   "gang": 1,
+   "type": "socket",
+   "x": -11.223,
+   "y": 0.3,
+   "z": -2.814,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p3:0",
+   "group": "p3",
+   "gang": 0,
+   "type": "socket",
+   "x": -7.78,
+   "y": 0.3,
+   "z": -6.849,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p3:1",
+   "group": "p3",
+   "gang": 1,
+   "type": "socket",
+   "x": -7.694,
+   "y": 0.3,
+   "z": -6.849,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p4:0",
+   "group": "p4",
+   "gang": 0,
+   "type": "switch",
+   "x": -7.45,
+   "y": 1.1,
+   "z": -6.849,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p5:0",
+   "group": "p5",
+   "gang": 0,
+   "type": "socket",
+   "x": -5.8,
+   "y": 0.3,
+   "z": -6.849,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p6:0",
+   "group": "p6",
+   "gang": 0,
+   "type": "socket",
+   "x": -5.8,
+   "y": 1.08,
+   "z": -6.849,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p7:0",
+   "group": "p7",
+   "gang": 0,
+   "type": "switch",
+   "x": -4.911,
+   "y": 1.1,
+   "z": -4.76,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p8:0",
+   "group": "p8",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.911,
+   "y": 1.08,
+   "z": -4.55,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p8:1",
+   "group": "p8",
+   "gang": 1,
+   "type": "socket",
+   "x": -4.911,
+   "y": 1.08,
+   "z": -4.464,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p9:0",
+   "group": "p9",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.911,
+   "y": 0.3,
+   "z": -3.24,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p10:0",
+   "group": "p10",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.911,
+   "y": 0.3,
+   "z": -2.64,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p11:0",
+   "group": "p11",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.911,
+   "y": 1.08,
+   "z": -2.8,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p11:1",
+   "group": "p11",
+   "gang": 1,
+   "type": "socket",
+   "x": -4.911,
+   "y": 1.08,
+   "z": -2.714,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p12:0",
+   "group": "p12",
+   "gang": 0,
+   "type": "switch",
+   "x": -7.75,
+   "y": 1.1,
+   "z": -2.341,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p13:0",
+   "group": "p13",
+   "gang": 0,
+   "type": "rj45",
+   "x": -6.7,
+   "y": 1.08,
+   "z": -2.341,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p14:0",
+   "group": "p14",
+   "gang": 0,
+   "type": "socket",
+   "x": -3.8,
+   "y": 1.08,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p15:0",
+   "group": "p15",
+   "gang": 0,
+   "type": "socket",
+   "x": -3.8,
+   "y": 2.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p16:0",
+   "group": "p16",
+   "gang": 0,
+   "type": "socket",
+   "x": -3.06,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p16:1",
+   "group": "p16",
+   "gang": 1,
+   "type": "socket",
+   "x": -2.974,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p17:0",
+   "group": "p17",
+   "gang": 0,
+   "type": "socket",
+   "x": -3.06,
+   "y": 1.08,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p17:1",
+   "group": "p17",
+   "gang": 1,
+   "type": "socket",
+   "x": -2.974,
+   "y": 1.08,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p18:0",
+   "group": "p18",
+   "gang": 0,
+   "type": "shutter",
+   "x": -2.32,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p19:0",
+   "group": "p19",
+   "gang": 0,
+   "type": "socket",
+   "x": -1.05,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p20:0",
+   "group": "p20",
+   "gang": 0,
+   "type": "socket",
+   "x": -0.155,
+   "y": 1.08,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p20:1",
+   "group": "p20",
+   "gang": 1,
+   "type": "socket",
+   "x": -0.069,
+   "y": 1.08,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p21:0",
+   "group": "p21",
+   "gang": 0,
+   "type": "switch",
+   "x": -2.257,
+   "y": 1.1,
+   "z": -2.645,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p22:0",
+   "group": "p22",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.449,
+   "y": 0.3,
+   "z": -4.48,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p23:0",
+   "group": "p23",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.449,
+   "y": 1.08,
+   "z": -3.92,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p23:1",
+   "group": "p23",
+   "gang": 1,
+   "type": "socket",
+   "x": -4.449,
+   "y": 1.08,
+   "z": -3.834,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p24:0",
+   "group": "p24",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.3,
+   "y": 1.08,
+   "z": -2.703,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p24:1",
+   "group": "p24",
+   "gang": 1,
+   "type": "socket",
+   "x": -4.214,
+   "y": 1.08,
+   "z": -2.703,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p25:0",
+   "group": "p25",
+   "gang": 0,
+   "type": "socket",
+   "x": -2.58,
+   "y": 1.08,
+   "z": -2.703,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p25:1",
+   "group": "p25",
+   "gang": 1,
+   "type": "socket",
+   "x": -2.494,
+   "y": 1.08,
+   "z": -2.703,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p26:0",
+   "group": "p26",
+   "gang": 0,
+   "type": "socket",
+   "x": -2.257,
+   "y": 1.9,
+   "z": -2.862,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p27:0",
+   "group": "p27",
+   "gang": 0,
+   "type": "switch",
+   "x": -4.449,
+   "y": 1.1,
+   "z": -1.986,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p28:0",
+   "group": "p28",
+   "gang": 0,
+   "type": "switch",
+   "x": -4.449,
+   "y": 1.19,
+   "z": -1.986,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p29:0",
+   "group": "p29",
+   "gang": 0,
+   "type": "socket",
+   "x": -3.6,
+   "y": 1.08,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p29:1",
+   "group": "p29",
+   "gang": 1,
+   "type": "socket",
+   "x": -3.514,
+   "y": 1.08,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p30:0",
+   "group": "p30",
+   "gang": 0,
+   "type": "switch",
+   "x": -2.18,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p30:1",
+   "group": "p30",
+   "gang": 1,
+   "type": "switch",
+   "x": -2.094,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p30:2",
+   "group": "p30",
+   "gang": 2,
+   "type": "switch",
+   "x": -2.008,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p31:0",
+   "group": "p31",
+   "gang": 0,
+   "type": "switch",
+   "x": -1.78,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p31:1",
+   "group": "p31",
+   "gang": 1,
+   "type": "switch",
+   "x": -1.694,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p31:2",
+   "group": "p31",
+   "gang": 2,
+   "type": "switch",
+   "x": -1.608,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p31:3",
+   "group": "p31",
+   "gang": 3,
+   "type": "switch",
+   "x": -1.522,
+   "y": 1.1,
+   "z": -0.843,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p32:0",
+   "group": "p32",
+   "gang": 0,
+   "type": "socket",
+   "x": 0.72,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p32:1",
+   "group": "p32",
+   "gang": 1,
+   "type": "socket",
+   "x": 0.806,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p33:0",
+   "group": "p33",
+   "gang": 0,
+   "type": "shutter",
+   "x": 1.36,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p34:0",
+   "group": "p34",
+   "gang": 0,
+   "type": "switch",
+   "x": 3.52,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p34:1",
+   "group": "p34",
+   "gang": 1,
+   "type": "switch",
+   "x": 3.606,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p35:0",
+   "group": "p35",
+   "gang": 0,
+   "type": "shutter",
+   "x": 3.74,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p35:1",
+   "group": "p35",
+   "gang": 1,
+   "type": "shutter",
+   "x": 3.826,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p35:2",
+   "group": "p35",
+   "gang": 2,
+   "type": "shutter",
+   "x": 3.912,
+   "y": 1.1,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p36:0",
+   "group": "p36",
+   "gang": 0,
+   "type": "socket",
+   "x": 4.24,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p36:1",
+   "group": "p36",
+   "gang": 1,
+   "type": "socket",
+   "x": 4.326,
+   "y": 0.3,
+   "z": -6.675,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p37:0",
+   "group": "p37",
+   "gang": 0,
+   "type": "switch",
+   "x": 4.449,
+   "y": 1.1,
+   "z": -1.52,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p37:1",
+   "group": "p37",
+   "gang": 1,
+   "type": "switch",
+   "x": 4.449,
+   "y": 1.1,
+   "z": -1.434,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p38:0",
+   "group": "p38",
+   "gang": 0,
+   "type": "socket",
+   "x": 4.449,
+   "y": 0.3,
+   "z": -1.1,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p38:1",
+   "group": "p38",
+   "gang": 1,
+   "type": "socket",
+   "x": 4.449,
+   "y": 0.3,
+   "z": -1.014,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p39:0",
+   "group": "p39",
+   "gang": 0,
+   "type": "socket",
+   "x": 0.04,
+   "y": 1.08,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p40:0",
+   "group": "p40",
+   "gang": 0,
+   "type": "socket",
+   "x": 2.12,
+   "y": 0.3,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p40:1",
+   "group": "p40",
+   "gang": 1,
+   "type": "rj45",
+   "x": 2.206,
+   "y": 0.3,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p40:2",
+   "group": "p40",
+   "gang": 2,
+   "type": "socket",
+   "x": 2.292,
+   "y": 0.3,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p41:0",
+   "group": "p41",
+   "gang": 0,
+   "type": "socket",
+   "x": 2.12,
+   "y": 0.39,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p41:1",
+   "group": "p41",
+   "gang": 1,
+   "type": "socket",
+   "x": 2.206,
+   "y": 0.39,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p41:2",
+   "group": "p41",
+   "gang": 2,
+   "type": "socket",
+   "x": 2.292,
+   "y": 0.39,
+   "z": -0.873,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p42:0",
+   "group": "p42",
+   "gang": 0,
+   "type": "switch",
+   "x": -0.381,
+   "y": 1.1,
+   "z": 0.18,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p43:0",
+   "group": "p43",
+   "gang": 0,
+   "type": "socket",
+   "x": 1.28,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p43:1",
+   "group": "p43",
+   "gang": 1,
+   "type": "socket",
+   "x": 1.366,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p44:0",
+   "group": "p44",
+   "gang": 0,
+   "type": "switch",
+   "x": 1.32,
+   "y": 1.1,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p45:0",
+   "group": "p45",
+   "gang": 0,
+   "type": "socket",
+   "x": 2.64,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p45:1",
+   "group": "p45",
+   "gang": 1,
+   "type": "socket",
+   "x": 2.726,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p46:0",
+   "group": "p46",
+   "gang": 0,
+   "type": "rj45",
+   "x": 4.14,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p46:1",
+   "group": "p46",
+   "gang": 1,
+   "type": "socket",
+   "x": 4.226,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p47:0",
+   "group": "p47",
+   "gang": 0,
+   "type": "socket",
+   "x": 4.14,
+   "y": 0.39,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p47:1",
+   "group": "p47",
+   "gang": 1,
+   "type": "socket",
+   "x": 4.226,
+   "y": 0.39,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p48:0",
+   "group": "p48",
+   "gang": 0,
+   "type": "shutter",
+   "x": 4.449,
+   "y": 1.1,
+   "z": 1.94,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p49:0",
+   "group": "p49",
+   "gang": 0,
+   "type": "rj45",
+   "x": 3.12,
+   "y": 0.3,
+   "z": 2.399,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p49:1",
+   "group": "p49",
+   "gang": 1,
+   "type": "socket",
+   "x": 3.206,
+   "y": 0.3,
+   "z": 2.399,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p49:2",
+   "group": "p49",
+   "gang": 2,
+   "type": "socket",
+   "x": 3.292,
+   "y": 0.3,
+   "z": 2.399,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p50:0",
+   "group": "p50",
+   "gang": 0,
+   "type": "switch",
+   "x": -0.309,
+   "y": 1.1,
+   "z": 1.36,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p51:0",
+   "group": "p51",
+   "gang": 0,
+   "type": "socket",
+   "x": -0.309,
+   "y": 2.15,
+   "z": 1.36,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p52:0",
+   "group": "p52",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.18,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p52:1",
+   "group": "p52",
+   "gang": 1,
+   "type": "socket",
+   "x": -4.094,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p53:0",
+   "group": "p53",
+   "gang": 0,
+   "type": "switch",
+   "x": -3.96,
+   "y": 0.85,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p54:0",
+   "group": "p54",
+   "gang": 0,
+   "type": "socket",
+   "x": -2.06,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p54:1",
+   "group": "p54",
+   "gang": 1,
+   "type": "socket",
+   "x": -1.974,
+   "y": 0.3,
+   "z": -0.525,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p55:0",
+   "group": "p55",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.449,
+   "y": 0.3,
+   "z": 0.4,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p56:0",
+   "group": "p56",
+   "gang": 0,
+   "type": "shutter",
+   "x": -4.449,
+   "y": 1.1,
+   "z": 0.8,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p57:0",
+   "group": "p57",
+   "gang": 0,
+   "type": "switch",
+   "x": -1.453,
+   "y": 1.1,
+   "z": 1.99,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p58:0",
+   "group": "p58",
+   "gang": 0,
+   "type": "socket",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 1.12,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p58:1",
+   "group": "p58",
+   "gang": 1,
+   "type": "socket",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 1.206,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p58:2",
+   "group": "p58",
+   "gang": 2,
+   "type": "rj45",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 1.292,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p58:3",
+   "group": "p58",
+   "gang": 3,
+   "type": "socket",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 1.378,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p59:0",
+   "group": "p59",
+   "gang": 0,
+   "type": "socket",
+   "x": -0.381,
+   "y": 1.08,
+   "z": 2.66,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p60:0",
+   "group": "p60",
+   "gang": 0,
+   "type": "switch",
+   "x": -0.381,
+   "y": 1.1,
+   "z": 2.76,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p61:0",
+   "group": "p61",
+   "gang": 0,
+   "type": "switch",
+   "x": -0.78,
+   "y": 1.1,
+   "z": 4.072,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p62:0",
+   "group": "p62",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.18,
+   "y": 0.3,
+   "z": 6.675,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p62:1",
+   "group": "p62",
+   "gang": 1,
+   "type": "socket",
+   "x": -4.094,
+   "y": 0.3,
+   "z": 6.675,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p63:0",
+   "group": "p63",
+   "gang": 0,
+   "type": "switch",
+   "x": -3.96,
+   "y": 0.85,
+   "z": 6.675,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p64:0",
+   "group": "p64",
+   "gang": 0,
+   "type": "socket",
+   "x": -2.06,
+   "y": 0.3,
+   "z": 6.675,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p64:1",
+   "group": "p64",
+   "gang": 1,
+   "type": "socket",
+   "x": -1.974,
+   "y": 0.3,
+   "z": 6.675,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p65:0",
+   "group": "p65",
+   "gang": 0,
+   "type": "shutter",
+   "x": -4.449,
+   "y": 1.1,
+   "z": 3.74,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p66:0",
+   "group": "p66",
+   "gang": 0,
+   "type": "socket",
+   "x": -4.449,
+   "y": 0.3,
+   "z": 5.4,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p67:0",
+   "group": "p67",
+   "gang": 0,
+   "type": "switch",
+   "x": -1.453,
+   "y": 1.1,
+   "z": 4.1,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p68:0",
+   "group": "p68",
+   "gang": 0,
+   "type": "socket",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 4.54,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p68:1",
+   "group": "p68",
+   "gang": 1,
+   "type": "socket",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 4.626,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p68:2",
+   "group": "p68",
+   "gang": 2,
+   "type": "rj45",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 4.712,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p68:3",
+   "group": "p68",
+   "gang": 3,
+   "type": "socket",
+   "x": -1.453,
+   "y": 0.3,
+   "z": 4.798,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p69:0",
+   "group": "p69",
+   "gang": 0,
+   "type": "socket",
+   "x": -1.381,
+   "y": 1.08,
+   "z": 4.42,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p69:1",
+   "group": "p69",
+   "gang": 1,
+   "type": "socket",
+   "x": -1.381,
+   "y": 1.08,
+   "z": 4.506,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p70:0",
+   "group": "p70",
+   "gang": 0,
+   "type": "switch",
+   "x": -1.381,
+   "y": 1.1,
+   "z": 4.64,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p70:1",
+   "group": "p70",
+   "gang": 1,
+   "type": "switch",
+   "x": -1.381,
+   "y": 1.1,
+   "z": 4.726,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p71:0",
+   "group": "p71",
+   "gang": 0,
+   "type": "socket",
+   "x": -1.381,
+   "y": 1.08,
+   "z": 5.75,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p72:0",
+   "group": "p72",
+   "gang": 0,
+   "type": "socket",
+   "x": -1.381,
+   "y": 0.3,
+   "z": 6.26,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p73:0",
+   "group": "p73",
+   "gang": 0,
+   "type": "socket",
+   "x": 0.713,
+   "y": 2.15,
+   "z": 3.14,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p74:0",
+   "group": "p74",
+   "gang": 0,
+   "type": "switch",
+   "x": 0.85,
+   "y": 1.1,
+   "z": 4.072,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p75:0",
+   "group": "p75",
+   "gang": 0,
+   "type": "socket",
+   "x": 1.483,
+   "y": 0.3,
+   "z": 4.46,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p75:1",
+   "group": "p75",
+   "gang": 1,
+   "type": "socket",
+   "x": 1.483,
+   "y": 0.3,
+   "z": 4.546,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p76:0",
+   "group": "p76",
+   "gang": 0,
+   "type": "shutter",
+   "x": 4.449,
+   "y": 1.1,
+   "z": 5.04,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p77:0",
+   "group": "p77",
+   "gang": 0,
+   "type": "rj45",
+   "x": 1.62,
+   "y": 0.3,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p77:1",
+   "group": "p77",
+   "gang": 1,
+   "type": "socket",
+   "x": 1.706,
+   "y": 0.3,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p77:2",
+   "group": "p77",
+   "gang": 2,
+   "type": "socket",
+   "x": 1.792,
+   "y": 0.3,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p78:0",
+   "group": "p78",
+   "gang": 0,
+   "type": "socket",
+   "x": 1.79,
+   "y": 0.39,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p79:0",
+   "group": "p79",
+   "gang": 0,
+   "type": "switch",
+   "x": 1.98,
+   "y": 0.85,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p80:0",
+   "group": "p80",
+   "gang": 0,
+   "type": "switch",
+   "x": 3.92,
+   "y": 0.85,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p81:0",
+   "group": "p81",
+   "gang": 0,
+   "type": "socket",
+   "x": 4.04,
+   "y": 0.3,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p81:1",
+   "group": "p81",
+   "gang": 1,
+   "type": "socket",
+   "x": 4.126,
+   "y": 0.3,
+   "z": 6.649,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p82:0",
+   "group": "p82",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": -6.78,
+   "y": 0.38,
+   "z": -2.07,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p82:1",
+   "group": "p82",
+   "gang": 1,
+   "type": "ext_socket",
+   "x": -6.682,
+   "y": 0.38,
+   "z": -2.07,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p83:0",
+   "group": "p83",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": -3.76,
+   "y": 0.38,
+   "z": -7.12,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p83:1",
+   "group": "p83",
+   "gang": 1,
+   "type": "ext_socket",
+   "x": -3.662,
+   "y": 0.38,
+   "z": -7.12,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p84:0",
+   "group": "p84",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": -11.575,
+   "y": 0.48,
+   "z": -4.52,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p85:0",
+   "group": "p85",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": -11.575,
+   "y": 0.48,
+   "z": -3.57,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p86:0",
+   "group": "p86",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": -11.575,
+   "y": 0.48,
+   "z": -2.62,
+   "facing": "-x"
+  },
+  {
+   "planKey": "p87:0",
+   "group": "p87",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": 4.895,
+   "y": 0.38,
+   "z": -6.3,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p87:1",
+   "group": "p87",
+   "gang": 1,
+   "type": "ext_socket",
+   "x": 4.895,
+   "y": 0.38,
+   "z": -6.202,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p88:0",
+   "group": "p88",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": 4.895,
+   "y": 0.38,
+   "z": -1.25,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p88:1",
+   "group": "p88",
+   "gang": 1,
+   "type": "ext_socket",
+   "x": 4.895,
+   "y": 0.38,
+   "z": -1.152,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p89:0",
+   "group": "p89",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": 4.895,
+   "y": 0.38,
+   "z": 2.14,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p90:0",
+   "group": "p90",
+   "gang": 0,
+   "type": "ext_socket",
+   "x": 4.895,
+   "y": 0.38,
+   "z": 2.74,
+   "facing": "+x"
+  },
+  {
+   "planKey": "p91:0",
+   "group": "p91",
+   "gang": 0,
+   "type": "tap",
+   "x": -4.08,
+   "y": 0.5,
+   "z": -7.12,
+   "facing": "-z"
+  },
+  {
+   "planKey": "p92:0",
+   "group": "p92",
+   "gang": 0,
+   "type": "tap",
+   "x": -6.36,
+   "y": 0.5,
+   "z": -2.07,
+   "facing": "+z"
+  },
+  {
+   "planKey": "p93:0",
+   "group": "p93",
+   "gang": 0,
+   "type": "tap",
+   "x": 4.895,
+   "y": 0.5,
+   "z": 3,
+   "facing": "+x"
+  }
+ ]
+}

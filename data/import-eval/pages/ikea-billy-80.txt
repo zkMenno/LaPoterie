@@ -1,0 +1,71 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Rangements","item":"https://www.ikea.com/fr/fr/cat/rangement-st001/"},{"@type":"ListItem","position":3,"name":"Bibliothèques et étagères","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-et-etageres-st002/"},{"@type":"ListItem","position":4,"name":"Bibliothèques","item":"https://www.ikea.com/fr/fr/cat/bibliotheques-10382/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.1","reviewCount":"66"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Bibliothèques","color":"blanc","depth":"28 cm","description":"BILLY Bibliothèque - blanc 80x28x202 cm. Tablettes réglables : à placer selon vos besoins. Un seul élément peut servir de rangement dans un espace restreint ou servir de base pour une solution de rangement plus importante lorsque les besoins évoluent. 1 tablette fixe et 4 réglables incluses.","height":"202 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1590272_pe1038911_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1237507_pe917999_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1424760_pe979354_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1237435_pe917974_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__1237565_pe918022_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/billy-bibliotheque-blanc__0723342_pe733920_s5.jpg","height":"2000px","width":"2000px"}],"material":"Bois (panneau inclus)","mpn":"205.220.46","name":"BILLY Bibliothèque - blanc 80x28x202 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"59.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/billy-bibliotheque-blanc-20522046/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Marc"},"datePublished":"2026-12-11","name":"Ikea .... ou la décrépitude ","reviewBody":"Bibliothèque billy achetée le 10/12/26. La déchéance qualitative se poursuit : maintenant même les pieces à visser sont en plastique ! À quand des meubles complets en cartons ?","reviewRating":{"@type":"Rating","ratingValue":1}},{"@type":"Review","author":{"@type":"Person","name":"Sammy"},"datePublished":"2026-12-07","name":"Billy ","reviewBody":"Facile à monter, solide ","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Marie Laure"},"datePublished":"2026-12-07","name":"Parfaite","reviewBody":"M’a permis de ranger correctement tous mes mangas","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Françoise"},"datePublished":"2026-12-03","name":"Un classique","reviewBody":"Très bonne étagère, solide et jolie.\nIl est cependant compliqué de la monter seule et la mise en place du fond est assez délicate.","reviewRating":{"@type":"Rating","ratingValue":4}},{"@type":"Review","author":{"@type":"Person","name":"Claire"},"datePublished":"2026-11-28","name":"Ravie de mon achat","reviewBody":"Excellent rapport qualité prix. Assez solide pour y mettre tous mes li
+BILLY bibliothèque, blanc, 80x28x202 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+Dernière chance pour acheter votre sapin !
+Produits
+Rangements
+Bibliothèques et étagères
+Bibliothèques
+BILLY Bibliothèque
+6 images de BILLY
+Ignorer les images
+Top ventes
+Tous
+Autres produits BILLY série BILLY Bibliothèque, blanc, 80x28x202 cm
+59 , 99 € Prix 59,99€
+Dont Éco-part de 3,14€
+Vérifier: 4.1 sur 5 étoiles. Nombre total d'avis: 66 (66)
+Choisissez couleur :
+Blanc
+Concevoir soi-même
+Créez votre propre bibliothèque BILLY
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+BILLY
+205.220.46
+La bibliothèque BILLY est une icône intemporelle. Grâce à sa versatilité, vous pouvez l'utiliser de différentes façons chez vous, que vous y mettiez des livres ou d'autres petits objets du quotidien.
+Designer Gillis Lundgren
+Peut être complété par des portes, disponibles dans différents designs et coloris.
+Peut être complété par des tablettes supplémentaires pour plus d'espace de rangement.
+Peut être complété par le surmeuble BILLY de la même largeur pour obtenir plus d'espace de rangement.
+Le produit est recyclable ou peut servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets.
+Matériaux et entretien
+Matériau
+Conseils et conseils d’entretien
+BILLY Bibliothèque 205.220.46
+Dimensions
+Largeur 80 cm
+Profondeur 28 cm
+Hauteur 202 cm
+Charge max./tablette 30 kg
+Emballage
+1 × BILLY
+Bibliothèque
+205.220.46
+Largeur: 30 cm
+Hauteur: 13 cm
+Longueur: 207 cm
+Poids: 39.00 kg
+Avis
+Ikea .... ou la décrépitude Marc Bibliothèque billy achetée le 10/12/26. La déchéance qualitative se poursuit : maintenant même les pieces à visser sont en plastique ! À quand des meubles complets en cartons ? 1
+Ravie de mon achat Claire Excellent rapport qualité prix. Assez solide pour y mettre tous mes livres 5
+Très déçue Anne Où est passé le bon sens Ikéa ? Le fond de l'étagère est impossible à poser si on ne dispose pas de 2 m de long sur 1 m de large !!! Comment faire pour poser ce fond de meuble ? Le revêtement s'abime très facilement... On comprend la baisse de prix. De plus en point retrait, personne pour donner un coup de main pour mettre le colis ds la voiture... Bref, pas sûre de racheter chez Ikéa. 2
+Bibliothèque de bonne facture Francois Belle bibliothèque, de bonne facture, solide et robuste. Notice de montage claire. Assemblage en moins de 30 minutes. Colis lourd, tout en longueur (2m), aide amicale et voiture type break à prévoir si emport par soi-même. 5
+Déçu du contrôle qualité Ludovic Jusqu'à présent je n'ai jamais été déçu de la qualité au déballage (ou même monté) des meubles ikea, je les trouve même plutôt quali en général y compris dans le temps si bien monté... mais là c'est abusé, le papier décor/melaminé est a completement débordé et est mal découpé, et collé ou il n'aurai pas du l'etre. Obligé de jouer du cutter soigneusement pour le retirer, mais ce n'est pas parfait... Une planche est également arrivée completement écorchée sur plusieurs centimètres... Ces 2 éléments du meuble ce trouvent complètement à l'intérieur du colis et pas sur les bords donc il n'ont pas été abîmé lors du transport... Le CQ a vraiment été bâclé ... 1
+Qualité minable Kévin La bibliothèque reçue était endommagée. De plus, retirer l'étiquette du produit arrache la couche de peinture. Certaines vis sont en plastique, ce qui témoigne de la faible solidité de l'ensemble. C'est la première fois que j'achète chez Ikea et ce sera probablement la dernière. 1
+Meuble Fayza Bonjour, je suis vraiment déçue car une des étagères est abîmée. Ce n’est malheureusement pas la première fois que cela arrive avec mes commandes, et je trouve cela vraiment dommage. 2

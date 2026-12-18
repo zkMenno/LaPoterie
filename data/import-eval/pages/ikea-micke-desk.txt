@@ -1,0 +1,74 @@
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Produits","item":"https://www.ikea.com/fr/fr/cat/produits-products/"},{"@type":"ListItem","position":2,"name":"Bureaux & chaises de bureau","item":"https://www.ikea.com/fr/fr/cat/bureaux-chaises-de-bureau-fu004/"},{"@type":"ListItem","position":3,"name":"Bureaux et support PC/tablettes","item":"https://www.ikea.com/fr/fr/cat/bureaux-et-support-pc-tablettes-20649/"},{"@type":"ListItem","position":4,"name":"Bureaux pour la maison","item":"https://www.ikea.com/fr/fr/cat/bureaux-pour-la-maison-20651/"}]}
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"1178"},"brand":{"@type":"Brand","name":"IKEA"},"category":"Bureaux pour la maison","depth":"50 cm","description":"MICKE Bureau - blanc 105x50 cm. Prises et câbles masqués mais accessibles grâce au passage de câbles à l'arrière. Vous pouvez monter l'unité de rangement à droite ou à gauche, en fonction de l'espace disponible et de vos préférences. Peut être complété par MICKE élément complémentaire haut.","height":"75 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__0736018_pe740345_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__1515833_pe1011632_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__1515832_pe1011633_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__1486116_pe1002309_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__1486095_pe1002302_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__0851508_pe565256_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__0851516_pe573416_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/micke-bureau-blanc__0403463_pe565522_s5.jpg","height":"2000px","width":"2000px"}],"mpn":"802.130.74","name":"MICKE Bureau - blanc 105x50 cm","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","price":"89.99","priceCurrency":"EUR","seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/micke-bureau-blanc-80213074/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Agathe"},"datePublished":"2026-12-10","name":"Parfait","reviewBody":"Parfait, montage simple et rapide","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Anne"},"datePublished":"2026-11-11","name":"Mauvaise qualité","reviewBody":"Bois mauvais qualité et installation compliqué","reviewRating":{"@type":"Rating","ratingValue":1}},{"@type":"Review","author":{"@type":"Person","name":"Maria"},"datePublished":"2026-11-01","name":"Très bien","reviewBody":"Ma fille à adoré. Il y a de l'espace pour ranger les cahiers sur le côté et nous avons acheté aussi l'accessoire avec tableau magnétique et il va super bien avec. Ma fille est ravie.","reviewRating":{"@type":"Rating","ratingValue":5}},{"@type":"Review","author":{"@type":"Person","name":"Guillaume"},"datePublished":"2026-10-30","name":"Très bien","reviewBody":"Bureau simple qui remplit sa fonction, tres pratique le caisson porte peut se mettre à droit ou a 
+MICKE Bureau, blanc, 105x50 cm - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+Dernière chance pour acheter votre sapin !
+Produits
+Bureaux & chaises de bureau
+Bureaux et support PC/tablettes
+Bureaux pour la maison
+MICKE Bureau
+8 images de MICKE
+Ignorer les images
+Top ventes
+Tous
+Autres produits MICKE série MICKE Bureau, blanc, 105x50 cm
+89 , 99 € Prix 89,99€
+Dont Éco-part de 2,20€
+Vérifier: 4.6 sur 5 étoiles. Nombre total d'avis: 1178 (1178)
+Choisissez couleur :
+Blanc
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+MICKE
+802.130.74
+Combinez votre bureau au design simple et épuré à des caissons à tiroirs de la série MICKE, pour agrandir votre espace de travail. Le passage de câbles à l’arrière est idéal pour cacher les prises et câbles encombrants.
+Designer Henrik Preutz
+En savoir plus
+Matériaux et entretien
+L'ouverture pratiquée dans le panneau arrière assure la ventilation de l'ordinateur ou de tout autre équipement.
+Tiroir avec arrêt pour l'empêcher de sortir entièrement de son emplacement.
+Vous pouvez étendre votre surface de travail en combinant des bureaux et des caissons à tiroirs de la série MICKE, qui sont tous de la même hauteur.
+Vous pouvez régler les tablettes pour y placer différents objets et les ajuster à nouveau si besoin pour optimiser ainsi l'espace disponible.
+Designer Henrik Preutz
+Afficher plus
+Notice de montage
+MICKE Bureau 802.130.74
+Dimensions
+Charge max. 50 kg
+Charge max. petit tiroir 1 kg
+Charge maxi/tiroir 31 kg
+Charge max./tablette 8 kg
+Largeur 105 cm
+Profondeur 50 cm
+Hauteur 75 cm
+Emballage
+1 × MICKE
+Bureau
+802.130.74
+Largeur: 74 cm
+Hauteur: 11 cm
+Longueur: 112 cm
+Poids: 28.00 kg
+Avis
+Parfait Agathe Parfait, montage simple et rapide 5
+Assez de volume de rangement pour toutes les affaires scolaires 4
+Bureau solide et compact Jerome Cherchant un bureau compact pour ne pas trop encombrer notre salon, le bureau micke est facile a assembler, solide et dispose de bon nombre de rangements très utiles.
+Son seul défaut est sa hauteur qui aurait mérité quelques centimètres de plus afin que les chaises de bureau standard soient utilisables sans que nos cuisses touchent le tiroir principal. 5
+Impeccable Lisa Un bureau simple efficace prix abordable et montage facile moins de 2 heures je l’est fait toute seule et de très bonne qualité. 5
+Jolie mais fragile Isabelle Beau bureau , mais avait des petits coups dans la carton et la plaque du tiroir est fragile il va falloir consolider. 4
+Bureau idéal étudiant Delphine Parfait mon mon travail au quotidien 5

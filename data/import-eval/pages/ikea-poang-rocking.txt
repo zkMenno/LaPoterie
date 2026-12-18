@@ -1,0 +1,161 @@
+{"@context":"https://schema.org/","@type":"Product","aggregateRating":{"@type":"AggregateRating","ratingValue":"3","reviewCount":"1"},"brand":{"@type":"Brand","name":"IKEA"},"color":"beige","depth":"91 cm","description":"POÄNG Structure chaise à bascule - plaqué bouleau. Structure en multiplis de bouleau, un matériau très solide et résistant à l'usure. Dossier haut vous offrant un bon soutien de la nuque.","height":"90 cm","image":[{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/poaeng-structure-chaise-a-bascule-plaque-bouleau__0094381_pe232243_s5.jpg","height":"2000px","width":"2000px"},{"@type":"ImageObject","contentUrl":"https://www.ikea.com/fr/fr/images/products/poaeng-structure-chaise-a-bascule-plaque-bouleau__1517351_pe1012255_s5.jpg","height":"2000px","width":"2000px"}],"mpn":"104.860.58","name":"POÄNG Structure chaise à bascule - plaqué bouleau","offers":{"@type":"Offer","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","priceSpecification":[{"@type":"UnitPriceSpecification","price":"95","priceCurrency":"EUR","validFrom":"2026-10-01Z","validThrough":"2027-08-31Z"},{"@type":"UnitPriceSpecification","price":"125","priceCurrency":"EUR","priceType":"https://schema.org/StrikethroughPrice"}],"seller":{"@type":"Organization","name":"IKEA","url":"https://www.ikea.com/fr/fr/"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}},"url":"https://www.ikea.com/fr/fr/p/poaeng-structure-chaise-a-bascule-plaque-bouleau-10486058/"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Véronique"},"datePublished":"2025-06-06","name":"POANG CHAISE A BASCULE","reviewBody":"Très confortable.. j'adore le mode bascule \nJe recommande vivement ","reviewRating":{"@type":"Rating","ratingValue":3}}],"sku":"104.860.58","url":"https://www.ikea.com/fr/fr/p/poaeng-structure-chaise-a-bascule-plaque-bouleau-10486058/","width":"68 cm"}
+Structure de chaise à bascule POÄNG, placage bouleau - IKEA
+Aller au contenu principal
+FR FR français
+Saisir le code postal
+Choisir un magasin
+Produits Pièces Bonnes affaires Conception Services
+Effacer le champ de recherche
+Rechercher
+Rechercher
+Mon compte
+Favoris
+Panier
+2 images de POÄNG
+Ignorer les images
+Tous
+Prix baissé
+POÄNG Structure chaise à bascule, plaqué bouleau
+125 € Ancien prix 125€ 95 € Prix 95€
+Ancien prix: 125€
+Prix valable depuis le 1 oct. 2026
+Dont Éco-part de 0,80€
+Vérifier: 3 sur 5 étoiles. Nombre total d'avis: 1 (1)
+Comment l'obtenir
+Vérification de la disponibilité...
+Services disponibles
+Parfois vous changez d'avis
+Vous pouvez rapporter et vous faire rembourser vos articles pendant 365 jours*.
+Aperçu Description produit Dimensions
+POÄNG
+104.860.58
+Structure en multiplis de bouleau, un matériau très solide et résistant à l'usure.
+Caractéristiques du produit
+10 Avantage IKEA Family : 10 ans de garantie dont 2 ans de garanties légales
+En savoir plus
+Matériaux et entretien
+Matériau
+Tissu:
+100 % polypropylène (min. 30 % recyclé)
+Traverse dossier/ Traverse assise/ Rail/ Structure dossier/ Structure assise/ Structure accoudoir:
+Placage bois lamellé-collé, placage bouleau, vernis incolore
+Entretien
+Structure Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Montage et documents
+Notice de montage
+POÄNG Structure chaise à bascule 104.860.58
+Conseils et conseils d’entretien
+POÄNG Structure chaise à bascule 104.860.58 POÄNG Structure chaise à bascule 104.860.58
+Dossier haut vous offrant un bon soutien de la nuque.
+Il existe un choix de coussins pour vous permettre de renouveler facilement l'aspect de votre canapé POÄNG et de votre salon.
+Le paquet compact ne prend pas beaucoup de place pendant le transport et vous pouvez plus facilement le rapporter chez vous car il est plat.
+Garantie 10 ans (dont 2 ans de garanties légales). Pour plus d'informations, veuillez vous reporter à la brochure de garantie.
+Designer Noboru Nakamura
+Fabricant : IKEA of Sweden AB SE-343 81 Älmhult, IKEA.com
+Bon à savoir
+Se démonte pour être recyclé ou servir à fournir de l'énergie, si vous disposez localement d'un système de gestion des déchets.
+Matériaux et entretien
+Matériau
+Tissu:
+100 % polypropylène (min. 30 % recyclé)
+Traverse dossier/ Traverse assise/ Rail/ Structure dossier/ Structure assise/ Structure accoudoir:
+Placage bois lamellé-collé, placage bouleau, vernis incolore
+Entretien
+Structure Nettoyer avec un chiffon imbibé d'un détergent doux.
+Essuyer avec un chiffon propre.
+Fiche produit : qualité et caractéristiques environnementales
+Selon le fournisseur, les caractéristiques environnementales de ce produit peuvent varier.
+Fournisseur 20976
+Produit Incorporation de matière recyclée
+produit comportant au moins 0.36 % de matières recyclées
+Dernière mise à jour
+6 août 2026
+Télécharger les dernières données (au format Excel)
+Où puis-je trouver les coordonnées du fournisseur ?
+Sécurité et conformité
+Ce meuble pour s'asseoir a été testé et répond aux normes en matière de solidité et de durabilité. Les tests imitent une utilisation normale du produit par des personnes pouvant peser jusqu'à 110 kg.
+Montage et documents
+Notice de montage
+POÄNG Structure chaise à bascule 104.860.58
+Conseils et conseils d’entretien
+POÄNG Structure chaise à bascule 104.860.58 POÄNG Structure chaise à bascule 104.860.58
+Dimensions
+Largeur 68 cm
+Profondeur 91 cm
+Hauteur 90 cm
+Larg. assise 55 cm
+Prof. assise 49 cm
+Haut. assise 38 cm
+Emballage
+1 × POÄNG
+Structure chaise à bascule
+104.860.58
+Largeur: 57 cm
+Hauteur: 13 cm
+Longueur: 85 cm
+Poids: 9.83 kg
+Avis
+POANG CHAISE A BASCULE Véronique Très confortable.. j'adore le mode bascule
+Je recommande vivement 3
+Avis clients
+3 Vérifier: 3 sur 5 étoiles. Nombre total d'avis: 1 Note globale
+1 Avis
+Afficher tous les avis
+Afficher tous les avis
+3 Vérifier: 3 sur 5 étoiles. Nombre total d'avis: 1 Note globale
+1 Avis
+Afficher tous les avis
+Votre intérieur nous inspire !
+Découvrez des idées d'aménagement basées sur les articles que vous avez récemment consultés.
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Produits associés
+Nous vous recommandons
+Faites le plein d'inspiration !
+Découvrez des idées à partir de produits que vous avez consultés
+Ignorer la liste
+Voir les articles précédents Voir les articles suivants
+Autres produits
+Pied de page
+Rejoindre IKEA Family
+Donnez vie à vos idées avec des remises spéciales, de l'inspiration et plein de bonnes choses en réserve grâce à la carte IKEA Family. Elle est gratuite !
+Découvrir IKEA Family
+Rejoindre ou se connecter
+Rejoindre le Réseau IKEA Pro
+Devenez membre du Réseau IKEA Pro, notre programme de fidélité avec des avantages, des services dédiés et des offres exclusives.
+Découvrir le Réseau IKEA Pro
+Rejoindre ou se connecter
+Liens utiles
+Outils de conception
+Notre app IKEA
+Demande de facture
+Demande de visserie
+Carte cadeau et cagnotte
+Objets trouvés en magasin
+À propos d'IKEA
+Nos magasins
+Manger chez IKEA
+Voici IKEA
+Espace de presse
+Travailler chez IKEA
+Aide et support
+Besoin d'aide
+FAQ
+Suivre et gérer ma commande
+Formulaire de rétractation
+Contactez-nous
+Signaler un problème de sécurité produit
+Paramètres des cookies
+FR FR français
+© Inter IKEA Systems B.V 1999-2026
+Documents juridiques et informations légales
+Charte de protection des données
+Politique relative aux cookies
+Vos droits liés à la garantie légale
+Mentions légales
+Alertes fraude
+Rappel produit
+Accessibilité : non conforme
+Garantie légale de conformité – vos droits
+Formulaire de rétractation – produits

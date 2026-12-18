@@ -1,0 +1,171 @@
+# On PRs: typecheck, build, and test natively on GitHub's Arm runner (no Docker push/deploy).
+# On push to main (or workflow_dispatch): test, build linux/arm64 image, push to GHCR tagged
+# with the commit SHA, deploy via forced-command SSH (`deploy lapoterie <sha>`), and check /health.
+#
+# Private site data: the real location, terrain, surroundings and drone photos live in a private repo.
+# Every job first checks that the public tree holds none of it, then merges it in
+# (scripts/private-overlay.mjs) when PRIVATE_REPO_TOKEN is set. PRs from forks get no secrets and
+# run on the public placeholder data. Deploys refuse to run without the private data.
+#
+# Secrets: PRIVATE_REPO_TOKEN (repository: read-only token for the private data repo);
+#          SSH_HOST, SSH_USER, SSH_KEY, SSH_KNOWN_HOSTS (`production` environment).
+# Variables: DOMAIN (or set PUBLIC_URL below); optional PRIVATE_REPO (default zkMenno/LaPoterie-private).
+name: Deploy
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+      - 'LICENSE'
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+      - 'LICENSE'
+  workflow_dispatch:
+
+env:
+  APP: lapoterie
+  IMAGE_NAME: lapoterie
+  PUBLIC_URL: ""
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions: {}
+
+jobs:
+  test:
+    # Native Arm runner matches the production server (no emulation).
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      HAS_PRIVATE: ${{ secrets.PRIVATE_REPO_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - name: Public tree holds no private site data
+        run: node scripts/private-overlay.mjs check
+      - name: Fetch private site data
+        if: env.HAS_PRIVATE == 'true'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          repository: ${{ vars.PRIVATE_REPO || 'zkMenno/LaPoterie-private' }}
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: .private
+          persist-credentials: false
+      - name: No private terms in the public files
+        if: env.HAS_PRIVATE == 'true'
+        run: |
+          if [ -f .private/public-denylist.txt ]; then
+            hits=$(git ls-files -z | xargs -0 grep -lIiEf .private/public-denylist.txt || true)
+            if [ -n "$hits" ]; then echo "Private terms found in:"; echo "$hits"; exit 1; fi
+          fi
+      - name: Merge private site data
+        if: env.HAS_PRIVATE == 'true'
+        run: node scripts/private-overlay.mjs apply .private
+      - name: Architecture
+        run: uname -m && node -p 'process.version + " " + process.arch'
+      - run: npm ci
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Build
+        run: npm run build
+      - name: Tests
+        run: npm test
+
+  build:
+    needs: test
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    env:
+      HAS_PRIVATE: ${{ secrets.PRIVATE_REPO_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Deploys need the private site data
+        run: |
+          if [ "$HAS_PRIVATE" != "true" ]; then echo "Set the PRIVATE_REPO_TOKEN secret."; exit 1; fi
+      - name: Public tree holds no private site data
+        run: node scripts/private-overlay.mjs check
+      - name: Fetch private site data
+        if: env.HAS_PRIVATE == 'true'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          repository: ${{ vars.PRIVATE_REPO || 'zkMenno/LaPoterie-private' }}
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: .private
+          persist-credentials: false
+      - name: No private terms in the public files
+        if: env.HAS_PRIVATE == 'true'
+        run: |
+          if [ -f .private/public-denylist.txt ]; then
+            hits=$(git ls-files -z | xargs -0 grep -lIiEf .private/public-denylist.txt || true)
+            if [ -n "$hits" ]; then echo "Private terms found in:"; echo "$hits"; exit 1; fi
+          fi
+      - name: Merge private site data
+        if: env.HAS_PRIVATE == 'true'
+        run: node scripts/private-overlay.mjs apply .private
+      - name: Image name (GHCR requires lower case)
+        run: |
+          echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/${IMAGE_NAME}" >> "$GITHUB_ENV"
+      - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3.12.0
+      - uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3.7.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6.19.2
+        with:
+          context: .
+          platforms: linux/arm64
+          push: true
+          tags: ${{ env.IMAGE }}:${{ github.sha }}
+          cache-from: type=gha,scope=${{ env.APP }}
+          cache-to: type=gha,mode=max,scope=${{ env.APP }}
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: production
+    permissions: {}
+    steps:
+      - name: Set up SSH
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.SSH_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+      - name: Deploy on the server
+        run: ssh "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" "deploy ${{ env.APP }} ${{ github.sha }}"
+      - name: Check it's up
+        env:
+          DOMAIN: ${{ vars.DOMAIN }}
+        run: |
+          url="${PUBLIC_URL:-https://${APP}.${DOMAIN}}"
+          if [ -z "$PUBLIC_URL" ] && [ -z "$DOMAIN" ]; then echo "Set the DOMAIN variable."; exit 1; fi
+          for _ in $(seq 1 20); do
+            curl -fsS "$url/health" && exit 0
+            sleep 6
+          done
+          echo "health check failed: $url/health"
+          exit 1
