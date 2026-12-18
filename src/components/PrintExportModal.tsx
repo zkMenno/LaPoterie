@@ -65,7 +65,7 @@ export function PrintExportModal({
     [house, houseItems]
   );
 
-  const { lat, lon, elevationNGF } = site.siteConfig.origin;
+  const { lat, lon } = site.siteConfig.origin;
   const summerBio = useMemo(
     () => computeBioclimaticSummary(172, lat, lon, house),
     [lat, lon, house]
@@ -331,7 +331,7 @@ export function PrintExportModal({
                   Solar Exposure &amp; Solstice Comparison — House #{house.id}
                 </h2>
                 <p className="text-xs text-stone-500">
-                  Site · {lat.toFixed(4)}°N, {lon.toFixed(4)}°E · Elevation {elevationNGF} m NGF
+                  Sun paths for the site's latitude (location not shown)
                 </p>
               </div>
               <div className="text-right text-xs text-stone-600">
