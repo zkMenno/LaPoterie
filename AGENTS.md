@@ -154,3 +154,9 @@ Dev accounts are in `README.md` and work locally only. Production accounts come 
 - Never commit secrets, real passwords or API keys. Keys live in server `.env` or the
   admin settings UI.
 - Mobile matters: check draw calls and VRAM (`scripts/perf-audit.mjs`) for heavy scene changes.
+
+## Guardrails that run by themselves
+`.claude/settings.json` denies reading `.env` files, discarding work (`reset --hard`, `clean`, `restore`, stash drops),
+force pushes, and edits to the guardrail files. In cloud sessions a Stop hook runs `.claude/check.sh` and sends you
+back while it fails, up to 3 tries. Hosts that don't read the settings: run `bash .claude/check.sh` yourself before
+you finish. If a guardrail blocks something the job really needs, stop and tell Menno; don't route around it.
